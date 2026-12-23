@@ -1,0 +1,677 @@
+{
+ "circuit_sha256": "02205cbae450b8fc18bbf0bb879ea1b273df595fd090e061060e4438199e4928",
+ "models": [
+  {
+   "part": "OPA4197IPWR and OPA2197IDR (the model covers OPAx197)",
+   "title": "TI OPAx197 PSpice Model (Rev. D), Final 1.3",
+   "url": "https://www.ti.com/lit/zip/SBOMA34",
+   "sha256": "9e55fcaa23d54cee025dda3fa9872b11c41c531f82e0802c2b93d51e943666e5"
+  },
+  {
+   "part": "SSI2164 and V2164",
+   "title": "Behavioural cell written from the data sheets in sim/run.py; not a maker's model"
+  }
+ ],
+ "conditions": "Digital simulation; nothing was measured. The op amps are a simple 10 MHz model except in the phase margin gates, where the amplifier under test uses the TI model. The diodes are fits to the data sheets.",
+ "gates": {
+  "cutoff_range": {
+   "limit": "cutoff with the FREQ knob and no CV: 20 Hz or less to 17 kHz or more, nominal parts, both chips; the spread over tolerances and pot ends is reported",
+   "status": "PASS",
+   "found": {
+    "lowest and highest cutoff, Hz": {
+     "SSI2164": [
+      19.6,
+      17838.0
+     ],
+     "V2164": [
+      18.9,
+      17331.4
+     ]
+    },
+    "with 500 ohm left at both ends of the pot, Hz": [
+     27.6,
+     12285.9
+    ],
+    "shift at mid knob by each tolerance, octaves": {
+     "180 pF, 5 %": 0.065,
+     "compensation resistor, 1 %": 0.044,
+     "resistors of the FREQ sum, 0.1 %": -0.015,
+     "gain of the cells at 0 V, 0.2 dB assumed": 0.033,
+     "die 10 K warmer or colder": 0.173
+    },
+    "sum of all, octaves": 0.33,
+    "sum of squares, octaves": 0.19
+   }
+  },
+  "slopes": {
+   "limit": "LP and HP fall by 11 to 12.5 dB per octave: from one octave beyond the cutoff with Q 0.7, from two octaves with RES at zero",
+   "status": "PASS",
+   "found": {
+    "SSI2164, Q 0.71, dB per octave": {
+     "LP": 11.8,
+     "HP": 11.8
+    },
+    "SSI2164, Q 0.50, dB per octave": {
+     "LP": 11.7,
+     "HP": 11.7
+    },
+    "V2164, Q 0.71, dB per octave": {
+     "LP": 11.8,
+     "HP": 11.8
+    },
+    "V2164, Q 0.50, dB per octave": {
+     "LP": 11.6,
+     "HP": 11.7
+    }
+   }
+  },
+  "res_zero": {
+   "limit": "RES at zero: Q 0.45 to 0.55 over tolerances and with 500 ohm left at the end of the pot",
+   "status": "PASS",
+   "found": {
+    "Q, nominal": 0.5,
+    "with 500 ohm left": 0.528,
+    "and 1 % resistors in the worst direction": 0.53,
+    "gain of the RES CV depth at its centre": "a CV can still open the resonance"
+   }
+  },
+  "res_full": {
+   "limit": "RES at full: oscillates and starts by itself in the worst case of tolerances with both chips, 5 to 45 C, 20 Hz to 17 kHz; g between 2.03 and 2.35",
+   "status": "PASS",
+   "found": {
+    "g, weakest and strongest": {
+     "SSI2164": [
+      2.171,
+      2.282
+     ],
+     "V2164": [
+      2.097,
+      2.205
+     ]
+    },
+    "lowest BP peak of 12 cases, V": 4.48,
+    "start": "from 1 mV to a steady level within 95 cycles in every case",
+    "note": "the spread of the cell gain at 0 V, 0.2 dB, is an assumption: no limit is printed"
+   }
+  },
+  "onset": {
+   "limit": "oscillation starts between 75 and 97 % of the RES travel over tolerances",
+   "status": "PASS",
+   "found": {
+    "nominal, %": {
+     "SSI2164": 82.1,
+     "V2164": 82.1
+    },
+    "over tolerances, %": [
+     79.3,
+     84.6
+    ],
+    "note": "electrical travel; the mechanical end stops add to it"
+   }
+  },
+  "level": {
+   "limit": "oscillation at full RES: 3.5 to 6.5 V peak at LP and BP, distortion of LP 5 % or less, 20 Hz to 17 kHz, over the corners of g",
+   "status": "PASS",
+   "found": {
+    "LP and BP at 1 kHz, V peak": {
+     "SSI2164": [
+      4.96,
+      4.85
+     ],
+     "V2164": [
+      4.77,
+      4.7
+     ]
+    },
+    "lowest and highest of all, V": [
+     4.56,
+     5.22
+    ],
+    "distortion of LP at 1 kHz, %": {
+     "SSI2164": 1.9,
+     "V2164": 1.4
+    },
+    "highest, %": 2.5
+   }
+  },
+  "resonance_flat": {
+   "limit": "at RES 0.7 the peak at BP changes by 2 dB or less between cutoffs of 50 Hz and 15 kHz; cell bandwidths of 250 kHz and 1 MHz are shown",
+   "status": "PASS",
+   "found": {
+    "peak at 50 Hz to 15 kHz, dB": [
+     13.4,
+     13.4,
+     13.5,
+     13.9,
+     14.4,
+     15.0
+    ],
+    "change, dB": {
+     "SSI2164": {
+      "500 kHz": 1.6,
+      "250 kHz": 4.7,
+      "1000 kHz": 0.3
+     },
+     "V2164": {
+      "500 kHz": 1.6,
+      "250 kHz": 4.6,
+      "1000 kHz": 0.3
+     }
+    }
+   }
+  },
+  "track": {
+   "limit": "oscillation follows FREQ CV within 10 cents from 55 Hz to 7 kHz and 40 cents at 14 kHz, SCALE set, nominal; cell bandwidths of 250 kHz and 1 MHz are shown",
+   "status": "PASS",
+   "found": {
+    "error in cents": {
+     "SSI2164": {
+      "55 Hz": 3.5,
+      "110 Hz": 0.7,
+      "220 Hz": -0.2,
+      "440 Hz": 0.0,
+      "880 Hz": 0.6,
+      "1760 Hz": 1.2,
+      "3520 Hz": 1.6,
+      "7040 Hz": 1.4,
+      "14080 Hz": 0.2
+     },
+     "V2164": {
+      "55 Hz": 3.5,
+      "110 Hz": 0.7,
+      "220 Hz": -0.2,
+      "440 Hz": 0.0,
+      "880 Hz": 0.6,
+      "1760 Hz": 1.2,
+      "3520 Hz": 1.6,
+      "7040 Hz": 1.4,
+      "14080 Hz": 0.1
+     }
+    },
+    "SSI2164 with another cell bandwidth": {
+     "250 kHz": {
+      "55 Hz": 2.1,
+      "110 Hz": 0.0,
+      "220 Hz": -0.3,
+      "440 Hz": 0.0,
+      "880 Hz": -0.2,
+      "1760 Hz": -1.9,
+      "3520 Hz": -7.2,
+      "7040 Hz": -19.3,
+      "14080 Hz": -42.5
+     },
+     "1000 kHz": {
+      "55 Hz": 4.3,
+      "110 Hz": 1.0,
+      "220 Hz": -0.1,
+      "440 Hz": 0.0,
+      "880 Hz": 1.0,
+      "1760 Hz": 2.8,
+      "3520 Hz": 6.2,
+      "7040 Hz": 12.3,
+      "14080 Hz": 23.7
+     }
+    },
+    "note": "simple models; the real slope and bandwidth of a chip are bench items"
+   }
+  },
+  "scale_range": {
+   "limit": "SCALE reaches one octave per volt for cells of 30 to 34 mV per dB with 1 % parts and a trimmer of its nominal value; a trimmer 25 % off is reported",
+   "status": "PASS",
+   "found": {
+    "range, mV per dB": [
+     29.94,
+     34.06
+    ],
+    "range that is left with the trimmer 25 % off, mV per dB": [
+     30.99,
+     34.06
+    ],
+    "travel for the assumed chip, %": 43.7,
+    "cents per octave for one degree of rotation": 0.85,
+    "inputs": "the 1 % resistors of the CV depth stage change the scale by up to 1 % more; SCALE takes that up at the same time",
+    "note": "the end resistance of the trimmer, 2 % at most, takes up to 0.1 mV per dB off the upper end"
+   }
+  },
+  "temperature": {
+   "limit": "1 cent per K or less at 440 Hz between 15 and 35 C, nominal; the limits of the compensation resistor and a plain resistor are reported",
+   "status": "PASS",
+   "found": {
+    "cents per K below and above 25 C": [
+     0.1,
+     -0.44
+    ],
+    "compensation resistor at +/-400 ppm/K, cents per K": [
+     [
+      -2.2,
+      -2.6
+     ],
+     [
+      2.4,
+      1.7
+     ]
+    ],
+    "without compensation, cents per K": [
+     23.2,
+     21.8
+    ],
+    "other cutoffs, cents per K": {
+     "55 Hz": [
+      0.15,
+      -0.66
+     ],
+     "1760 Hz": [
+      0.07,
+      -0.29
+     ],
+     "7040 Hz": [
+      0.03,
+      -0.14
+     ]
+    },
+    "cutoff at 15 and 35 C from the AC analysis, Hz": [
+     436.9,
+     436.1
+    ],
+    "note": "board and chip change by the same amount and the chip stays 20 K warmer; a different rise or a draught is not covered. 8 ppm/K of the reference is below 0.1 cent per K"
+   }
+  },
+  "extremes": {
+   "limit": "CV far above range: VCF at 0 V within 2 mV; far below: control pins inside their ratings; both recover within 1 ms",
+   "status": "PASS",
+   "found": {
+    "VCF at the highest cutoff, mV": [
+     -0.052,
+     -0.028
+    ],
+    "VCF at the lowest cutoff, V": [
+     4.06,
+     4.28
+    ],
+    "back to within 1 cent after, us": 19.1,
+    "note": "the control pin may go to the supplies"
+   }
+  },
+  "independence": {
+   "limit": "GAIN moves LP, BP and HP by 0.01 dB or less, and OUT is 80 dB or more down at zero",
+   "status": "PASS",
+   "found": {
+    "largest change of LP, BP or HP, dB": 0.00017,
+    "OUT with GAIN at zero, dB": -98.9,
+    "note": "the model has a floor of -100 dB, the listed maximum attenuation; stray coupling is not in it"
+   }
+  },
+  "gain_law": {
+   "limit": "gain follows GAIN + depth x CV, and RES the same way, within 0.5 % of full scale between 0.02 and 0.98, nominal parts; the tolerance of GAIN is reported",
+   "status": "PASS",
+   "found": {
+    "largest error, % of full scale": 0.0,
+    "GAIN, worst case of resistors and matching, % of full scale": {
+     "SSI2164": 2.06,
+     "V2164": 2.06
+    }
+   }
+  },
+  "limit_one": {
+   "limit": "GAIN 0.97 to 1.03 at full knob and far above the limit, over tolerances and pot end resistance",
+   "status": "PASS",
+   "found": {
+    "lowest and highest": {
+     "SSI2164": [
+      0.9999,
+      1.0254
+     ],
+     "V2164": [
+      0.9707,
+      0.9904
+     ]
+    },
+    "IN to OUT, nominal parts": {
+     "SSI2164": 1.0151,
+     "V2164": 0.9805
+    },
+    "control voltage at the limit, mV": 1.32
+   }
+  },
+  "silence": {
+   "limit": "OUT 80 dB or more down with GAIN at zero (1 % end resistance, depth centred) and with a CV that pulls below zero",
+   "status": "PASS",
+   "found": {
+    "GAIN at zero, dB": -97.6,
+    "CV below zero, dB": -97.9
+   }
+  },
+  "depth": {
+   "limit": "5 V of CV covers the full range at both ends of the GAIN CV and RES CV depth knobs; 0.01 or less of gain at the electrical centre",
+   "status": "PASS",
+   "found": {
+    "GAIN, depth right, gain at 0 and 5 V": [
+     0.0,
+     1.015
+    ],
+    "RES, depth right, gain at 0 and 5 V": [
+     0.0,
+     2.233
+    ],
+    "GAIN, depth left and knob full, gain at 0 and 5 V": [
+     1.015,
+     0.0
+    ],
+    "RES, depth left and knob full, gain at 0 and 5 V": [
+     2.233,
+     0.0
+    ],
+    "change at the centre": 0.0
+   }
+  },
+  "steps": {
+   "limit": "GAIN CV steps over the whole range, also from far below and above it, settle to 90 % within 100 us; gain never above 1.1, no oscillation",
+   "status": "PASS",
+   "found": {
+    "0 to 5 V, 90 %, us": 15.8,
+    "5 to 0 V, 90 %, us": 23.6,
+    "-5 to 10 V, 90 %, us": 10.5,
+    "10 to -5 V, 90 %, us": 12.6,
+    "highest gain": 1.024
+   }
+  },
+  "ramp": {
+   "limit": "a GAIN CV ramp of 0 to 5 V in 10 ms from silence is followed within 1 ms; the jump at the start is reported",
+   "status": "PASS",
+   "found": {
+    "SSI2164": {
+     "follows after, ms": 0.44,
+     "largest jump of gain within 20 us": 0.0167
+    },
+    "V2164": {
+     "follows after, ms": 0.44,
+     "largest jump of gain within 20 us": 0.0107
+    }
+   }
+  },
+  "response": {
+   "limit": "OUT within 1 dB of 1 kHz at 20 kHz with GAIN full",
+   "status": "PASS",
+   "found": {
+    "at 20 kHz, dB": -0.72,
+    "cell bandwidth halved, dB": -0.74
+   }
+  },
+  "large": {
+   "limit": "5 V peak at any RES and 10 V peak at RES 0: no node of the filter core latches; 10 V at full RES recovers within 20 cycles; where clipping starts is reported",
+   "status": "PASS",
+   "found": {
+    "peaks at LP, BP, HP and D while loud, V": {
+     "5 V, RES 0": [
+      4.8,
+      2.6,
+      2.5,
+      0.0
+     ],
+     "5 V, RES 0.7": [
+      8.1,
+      7.7,
+      9.0,
+      9.3
+     ],
+     "5 V, RES 1": [
+      9.7,
+      8.2,
+      11.2,
+      9.9
+     ],
+     "10 V, RES 0": [
+      9.6,
+      5.2,
+      5.0,
+      0.0
+     ],
+     "10 V, RES 1": [
+      11.4,
+      11.2,
+      11.4,
+      10.7
+     ]
+    },
+    "largest LP, BP or HP 20 cycles after the input stops, V": {
+     "RES 0": 0.0,
+     "RES 0.7": 0.0,
+     "RES 1": 5.086
+    },
+    "largest mean value then, V": 0.126,
+    "the peak at BP loses 1 % from this input at the cutoff, V peak": {
+     "RES 0": 11,
+     "RES 0.5": 4,
+     "RES 0.7": 1
+    }
+   }
+  },
+  "dc_offset": {
+   "limit": "stated, no limit: DC at the outputs with inputs grounded over the cutoff range",
+   "status": "PASS",
+   "found": {
+    "LP, BP, HP in mV, if the offset current falls with the gain": {
+     "SSI2164": {
+      "FREQ 0": [
+       4.3,
+       4.4,
+       4.4
+      ],
+      "FREQ 0.5": [
+       4.4,
+       4.5,
+       4.5
+      ],
+      "FREQ 1": [
+       4.4,
+       4.5,
+       4.5
+      ]
+     },
+     "V2164": {
+      "FREQ 0": [
+       1.4,
+       1.5,
+       1.5
+      ],
+      "FREQ 0.5": [
+       1.4,
+       1.5,
+       1.5
+      ],
+      "FREQ 1": [
+       1.4,
+       1.5,
+       1.5
+      ]
+     }
+    },
+    "LP, BP, HP in mV for each constant 1 nA": {
+     "FREQ 0": [
+      40.3,
+      40.3,
+      40.3
+     ],
+     "FREQ 0.5": [
+      1.5,
+      1.5,
+      1.5
+     ],
+     "FREQ 1": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "OUT with GAIN full, mV": [
+     7.5,
+     2.5
+    ],
+    "note": "the makers list the offset current at gain 1 only, 150 nA and 50 nA typical. How much is left at low gain decides the DC at low cutoffs: bench item"
+   }
+  },
+  "noise": {
+   "limit": "stated, no limit: noise at the outputs, 20 Hz to 20 kHz, cutoff at 1 kHz",
+   "status": "PASS",
+   "found": {
+    "RES at zero, LP, BP, HP, uV": {
+     "SSI2164": [
+      219.2,
+      126.4,
+      225.5
+     ],
+     "V2164": [
+      195.6,
+      112.7,
+      201.3
+     ]
+    },
+    "Q 10, LP, BP, HP, uV": {
+     "SSI2164": [
+      413.3,
+      409.4,
+      418.5
+     ],
+     "V2164": [
+      368.8,
+      365.3,
+      373.5
+     ]
+    },
+    "OUT with GAIN full and at zero, uV": {
+     "SSI2164": [
+      30.2,
+      28.8
+     ],
+     "V2164": [
+      27.3,
+      25.8
+     ]
+    },
+    "note": "every cell is counted with its listed noise at unity gain, although it works at a lower gain: the makers list no other value, so this is cautious"
+   }
+  },
+  "servo_loops": {
+   "limit": "45 degrees or more around both servos: 5 to 60 pF at the summing node, gain 0.002 to 0.99, both chips, cell bandwidth 500 and 250 kHz",
+   "status": "PASS",
+   "found": {
+    "lowest, degrees": 69.2,
+    "at": "GAIN, V2164, 500 kHz, 5 pF, gain 0.99",
+    "highest, degrees": 76.1,
+    "cases": 96
+   }
+  },
+  "signal_loops": {
+   "limit": "45 degrees or more around every other op amp, outputs with 0 to 10 nF, the FREQ amplifier from 0 to 2 V; the amplifier under test uses the TI model",
+   "status": "PASS",
+   "found": {
+    "INN": 73.8,
+    "HP": 79.4,
+    "BP": 59.3,
+    "LP": 59.1,
+    "D": 79.2,
+    "HP at the highest cutoff": 79.5,
+    "BP at the highest cutoff": 59.3,
+    "LP at the highest cutoff": 59.1,
+    "HP with 10 nF at the jacks": 85.2,
+    "BP with 10 nF at the jacks": 62.6,
+    "LP with 10 nF at the jacks": 62.4,
+    "D, RES full": 79.2,
+    "D, limiter on": 65.5,
+    "D, limiter on, other half": 65.5,
+    "FREQ CV depth, knob at 0%": 74.2,
+    "FREQ CV depth, knob at 50%": 75.9,
+    "FREQ CV depth, knob at 100%": 76.5,
+    "RES CV depth, knob at 0%": 74.2,
+    "RES CV depth, knob at 50%": 76.0,
+    "RES CV depth, knob at 100%": 76.5,
+    "GAIN CV depth, knob at 0%": 74.2,
+    "GAIN CV depth, knob at 50%": 75.9,
+    "GAIN CV depth, knob at 100%": 76.5,
+    "FREQ sum, knob at 0%": 67.0,
+    "FREQ sum, knob at 50%": 67.0,
+    "FREQ sum, knob at 100%": 67.0,
+    "FREQ amplifier, SSI2164, knob at 0%": 129.4,
+    "FREQ amplifier, SSI2164, knob at 50%": 130.1,
+    "FREQ amplifier, SSI2164, knob at 90%": 132.0,
+    "FREQ amplifier, SSI2164, knob at 100%": 135.5,
+    "FREQ amplifier, V2164, knob at 0%": 131.9,
+    "FREQ amplifier, V2164, knob at 50%": 132.0,
+    "FREQ amplifier, V2164, knob at 90%": 133.1,
+    "FREQ amplifier, V2164, knob at 100%": 135.2,
+    "OUT, 0 nF": 72.0,
+    "OUT, 0.1 nF": 75.6,
+    "OUT, 1 nF": 75.8,
+    "OUT, 10 nF": 75.8,
+    "OUT into 1 k": 74.4,
+    "-5 V reference": 74.6
+   }
+  },
+  "whole": {
+   "limit": "no oscillation of the whole circuit above the audio range: RES 0.7 and full, cutoff 1 kHz and the highest, both chips",
+   "status": "PASS",
+   "found": {
+    "largest line above 2 MHz at any op amp or control node, mV": 0.084,
+    "note": "simple op amp models"
+   }
+  },
+  "reference": {
+   "limit": "5 V reference: load within +/-10 mA and capacitor inside the 1 to 50 uF and 0 to 1.5 ohm of its data sheet",
+   "status": "PASS",
+   "found": {
+    "load, mA": [
+     1.21,
+     2.24
+    ],
+    "capacitor with tolerances, uF": [
+     6.1,
+     12.6
+    ],
+    "series resistance, ohm": 1.2,
+    "note": "the maker gives these limits instead of a phase margin; there is no model of the output stage in this simulation"
+   }
+  },
+  "ramps": {
+   "limit": "power-up and power-down with ramps of 1, 10 and 100 ms: the filter settles, no latch-up",
+   "status": "PASS",
+   "found": {
+    "largest difference from the settled state, mV": 0.0,
+    "settled after the end of the ramp, ms": 1.2,
+    "lowest control voltage, mV": -4.6,
+    "note": "the models of the chips are ideal below their supply range: real start-up, brown-out and one missing rail stay bench items"
+   }
+  },
+  "faults": {
+   "limit": "outputs shorted and 12 V on every input and output, module on and off, 12.6 V bus: every part inside its ratings",
+   "status": "PASS",
+   "found": {
+    "output shorted, mA": 8.1,
+    "output against 12 V of the other sign, mA": 15.7,
+    "output resistor then, mW": 364,
+    "output with the module off and 12 V at the jack, mA": 8.1,
+    "control pins, highest and lowest V": [
+     5.87,
+     -0.0001
+    ],
+    "cell outputs, largest V": 0.55,
+    "into an op amp input, module off, mA": 1.2,
+    "into a cell input, mA": 0.41,
+    "depth pot, mW": 1.44
+   }
+  },
+  "supply_current": {
+   "limit": "70 mA or less per rail by data sheet maxima, below the 120 mA hold current of the fuse at 50 C",
+   "status": "PASS",
+   "found": {
+    "+12 V, mA": 40.2,
+    "-12 V, mA": 38.0,
+    "typical, mA": [
+     28.7,
+     27.0
+    ],
+    "fuse and Schottky at the highest fuse resistance, V": 0.53,
+    "note": "without signal and load current; each shorted output adds up to 12 mA to one rail"
+   }
+  }
+ }
+}
