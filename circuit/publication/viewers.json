@@ -2,5 +2,16 @@
   "schema_version": 1,
   "site": "https://tzdm-vcf.zudolab.dev",
   "three": "0.180.0",
-  "variants": []
+  "variants": [
+    {
+      "id": "tzdm-vcf-3u",
+      "sha256": "2447d82f7fb47b61cde48e1877a27b8ca179c185e2795d3ed9fb2d932f59ed15",
+      "bytes": 3697176,
+      "sources": {
+        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u.kicad_pcb": "6b54e271ab4b5aa2d302badaf661ac65155b0dd1cb4832f9e91d28703c81acb6",
+        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u-panel.kicad_pcb": "89f33e2a69f5b8db1c8fa534fd59dd48900ff94df842993aed6b5782366b0683",
+        "hardware/shared/gen/model_geometry.py": "d339ca6fa84c07a96b2bb32de0f1c2ff8020752153b368d58bd147b3eb108a7d"
+      }
+    }
+  ]
 }
