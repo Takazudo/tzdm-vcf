@@ -102,7 +102,7 @@
         "-40C_1mA": 0.745
       },
       "unit": "V",
-      "conditions": "Typical curve, read from the vector drawing; hardware/shared/sim/diodes.lib holds the fit. The clamp voltage at the servo input follows this curve.",
+      "conditions": "Typical curve, read from the vector drawing.",
       "locator": "Figure 1, physical PDF index 3",
       "provenance": "UNVERIFIED",
       "verdict": "UNSOURCED",

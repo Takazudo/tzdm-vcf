@@ -29,7 +29,7 @@
         "taper_resistance": "B103 linear 10 kOhm"
       },
       "unit": "NONE",
-      "conditions": "Decoded from the How To Order key; differs from the fitted 4020F only in the shaft length code.",
+      "conditions": "Decoded from the How To Order key.",
       "locator": "src-ptv09a-4025f-b103-ds How To Order figure rows, physical PDF index 0",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",
@@ -62,7 +62,7 @@
       "record_id": "rec-ptv09a-4025f-b103",
       "source_id": "src-ptv09a-4025f-b103-ds",
       "class": "PROJECT_STATE",
-      "value": "Terminals 1, 2 (wiper), 3 as the fitted part; terminal 1-2 output rises with rotation from full CCW.",
+      "value": "Terminal 2 is the wiper. The output between terminals 1 and 2 rises with clockwise rotation from the full counter-clockwise position, seen from the shaft.",
       "unit": "NONE",
       "conditions": "Same schematic and taper chart as PTV09A-4020F.",
       "locator": "src-ptv09a-4025f-b103-ds Schematic figure (index 0) and B Series Tapers chart (index 3)",

@@ -1,0 +1,1674 @@
+{
+  "schema_version": 1,
+  "central": "https://github.com/Takazudo/tzdm-central",
+  "commit": "dd509f2f5a1a166d0414fc0d5d9ae257ca2f2a7a",
+  "parts": [
+    {
+      "manufacturer": "Bourns",
+      "mpn": "PTV09A-4025F-B103",
+      "record": "rec-ptv09a-4025f-b103",
+      "facts": {
+        "end-resistance": {
+          "digest": "653629c4fe802f18",
+          "conditions": "Residual resistance at either end stop, as printed."
+        },
+        "lcsc-identity": {
+          "digest": "638b7f79b1486b8a",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "ae0fff0f0b8a24c5",
+          "conditions": "Manufacturer."
+        },
+        "orderable-identity": {
+          "digest": "f0f5d158d01d48e8",
+          "conditions": "Decoded from the How To Order key."
+        },
+        "pcb-layout": {
+          "digest": "1971623ad746a2a9",
+          "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
+        },
+        "pinout-rotation": {
+          "digest": "aa03143089287978",
+          "conditions": "Same schematic and taper chart as PTV09A-4020F."
+        },
+        "ratings": {
+          "digest": "f1542e495d23ba2a",
+          "conditions": "Linear taper."
+        },
+        "shaft": {
+          "digest": "9895735dea349d3f",
+          "conditions": "F-type shaft; L from the rear seating datum."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Bourns",
+      "mpn": "PTV09A-4025F-B104",
+      "record": "rec-ptv09a-4025f-b104",
+      "facts": {
+        "end-resistance": {
+          "digest": "653629c4fe802f18",
+          "conditions": "Residual resistance at either end stop, as printed. For 100 k the 1 % is the larger figure; the depth then reaches 98 % of the CV."
+        },
+        "lcsc-identity": {
+          "digest": "976013b0174a22b3",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "ae0fff0f0b8a24c5",
+          "conditions": "Manufacturer."
+        },
+        "orderable-identity": {
+          "digest": "d1cf897b83005017",
+          "conditions": "Decoded from the How To Order key."
+        },
+        "pcb-layout": {
+          "digest": "1971623ad746a2a9",
+          "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
+        },
+        "pinout-rotation": {
+          "digest": "aa03143089287978",
+          "conditions": "Linear taper chart and schematic of the series data sheet."
+        },
+        "ratings": {
+          "digest": "f1542e495d23ba2a",
+          "conditions": "Linear taper."
+        },
+        "residual": {
+          "digest": "33c994d0543f875a",
+          "conditions": "Residual resistance at both ends. The gain gate includes it."
+        },
+        "shaft": {
+          "digest": "9895735dea349d3f",
+          "conditions": "F-type shaft; L from the rear seating datum."
+        }
+      },
+      "not_copied": [
+        "end-resistance"
+      ]
+    },
+    {
+      "manufacturer": "Bourns",
+      "mpn": "TC33X-2-103E",
+      "record": "rec-tc33x-2-103e",
+      "facts": {
+        "body": {
+          "digest": "43e1638e93138455",
+          "conditions": "TC33X-2 drawing dimensions; tool/assembled envelope not included."
+        },
+        "identity": {
+          "digest": "9c07609557b96e7c",
+          "conditions": "Built from the How To Order key and the standard resistance table; not land-pattern approval."
+        },
+        "lcsc-identity": {
+          "digest": "87dc987b415a7c12",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "ae0fff0f0b8a24c5",
+          "conditions": "Exact manufacturer identity; manufacturer capitalization normalized to existing project convention."
+        },
+        "nominal": {
+          "digest": "d2fe5b5319f06301",
+          "conditions": "Total resistance +/-25 %. Absolute minimum resistance 2 % max of total. Contact resistance variation 5 % max."
+        },
+        "operating-temperature": {
+          "digest": "66f8b55b469dbbd7",
+          "conditions": "Printed for the TC33 series under Environmental Characteristics."
+        },
+        "pinout": {
+          "digest": "ee4b06e63a5903c5",
+          "conditions": "Manufacturer terminal diagram. The rheostat positions join the wiper to one end, as listed in the pin map."
+        },
+        "power": {
+          "digest": "7552d86b5180f9c4",
+          "conditions": "0.15W at70C,50VDC maximum; partial-track/rheostat dissipation and installed temperature require application review."
+        },
+        "tcr": {
+          "digest": "2e6707ca1d54c470",
+          "conditions": "±250ppm/C per family data; not pitch-accuracy acceptance."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "CoolAudio",
+      "mpn": "V2164D",
+      "record": "rec-v2164d",
+      "facts": {
+        "control-impedance": {
+          "digest": "859da8a65612ba33",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "feedthrough": {
+          "digest": "6294e1b48d9cf1ca",
+          "conditions": "0 to -40 dB, 30 k resistors. Copy served by the shop Akizuki Denshi."
+        },
+        "gain-law": {
+          "digest": "f2322be418cc3148",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "input-output-current": {
+          "digest": "2d13f1f5846a0bc7",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "lcsc-identity": {
+          "digest": "b4a7d75f09f557dc",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "e68e257b73748dae",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "orderable-identity": {
+          "digest": "b039790eb91a6936",
+          "conditions": "Copy served by the shop Akizuki Denshi. The sheet has no ordering table; the listing names the exact part."
+        },
+        "package": {
+          "digest": "9b3c2dd25bf8c3c9",
+          "conditions": "Copy served by the shop Akizuki Denshi. The dimension page has no readable text."
+        },
+        "pinout": {
+          "digest": "974a1760ad5cf3a2",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "supply-absolute": {
+          "digest": "2b4973a138aff6bf",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        },
+        "supply-current": {
+          "digest": "0e2ec3d3808f114f",
+          "conditions": "Class AB. Copy served by the shop Akizuki Denshi."
+        },
+        "supply-recommended": {
+          "digest": "5d170025448796e9",
+          "conditions": "Copy served by the shop Akizuki Denshi."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "1N4148W-7-F",
+      "record": "rec-diodes-1n4148w-7-f",
+      "facts": {
+        "ir-ct": {
+          "digest": "2a85b971d16fc780",
+          "conditions": "As stated per row, TA = 25 C unless shown"
+        },
+        "lcsc-identity": {
+          "digest": "a3b7ec92fab16b16",
+          "conditions": ""
+        },
+        "limits": {
+          "digest": "3537755bab751614",
+          "conditions": "TA = 25 C; PD and RthJA for 2 in x 2 in pads with 3 oz copper (Note 5)"
+        },
+        "manufacturer": {
+          "digest": "1b7b4f6b9c22411b",
+          "conditions": "Exact orderable 1N4148W-7-F in the manufacturer ordering table"
+        },
+        "orderable-identity": {
+          "digest": "5eaf97870f47ba57",
+          "conditions": "Commercial grade; 1N4148WQ-7-F is the automotive variant and -N suffixes fix the fab site"
+        },
+        "package-land": {
+          "digest": "2a53de2da13cca78",
+          "conditions": "The project pad is the same 0.90 mm long and 0.25 mm wider; its centres sit 0.075 mm further out than Diodes suggest. Worst-case leads (toe 1.925, heel 1.375 mm from centre) land fully on the project pads (1.20-2.10 mm). Solder-joint quality stays a bench item."
+        },
+        "pinout": {
+          "digest": "f27d4d3539ae22ce",
+          "conditions": "Polarity from the Mechanical Data row; pad numbering is the convention of all tzdm boards"
+        },
+        "vf": {
+          "digest": "cdfade91b2d64300",
+          "conditions": "TA = 25 C, short pulse; no guaranteed VF below 1 mA (bridge runs near 0.5 mA)"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Littelfuse",
+      "mpn": "1206L016WR",
+      "record": "rec-littelfuse-1206l016wr",
+      "facts": {
+        "current": {
+          "digest": "431b53de5e631793",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host. Still air."
+        },
+        "dimensions": {
+          "digest": "4805ac38a856fbb2",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host."
+        },
+        "exact-identity": {
+          "digest": "b763feed1094f84e",
+          "conditions": "Ordering table of the distributor copy."
+        },
+        "lcsc-identity": {
+          "digest": "2879db3ebe1614f4",
+          "conditions": ""
+        },
+        "limits": {
+          "digest": "e15d939877f2d513",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host."
+        },
+        "manufacturer": {
+          "digest": "621a2dfd508b7d17",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host."
+        },
+        "pinout": {
+          "digest": "a3b985a5177f51bd",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host."
+        },
+        "resistance": {
+          "digest": "48dc0ebde72c8e9b",
+          "conditions": "LCSC copy of the Littelfuse data sheet revised 03/22/17; not read on a Littelfuse host. R1max is one hour after a trip or reflow at 20 C."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Nexperia",
+      "mpn": "BAV99,215",
+      "record": "rec-bav99-215",
+      "facts": {
+        "forward-curve": {
+          "digest": "c58b0b0ddf621aa5",
+          "conditions": "Typical curve, read from the vector drawing."
+        },
+        "forward-voltage": {
+          "digest": "7c74a398c176de98",
+          "conditions": "Pulsed, Tamb = 25 C."
+        },
+        "lcsc-identity": {
+          "digest": "b1e7be6f98d77d68",
+          "conditions": ""
+        },
+        "limits": {
+          "digest": "13875aee6f0a27c1",
+          "conditions": "Tamb = 25 C."
+        },
+        "manufacturer": {
+          "digest": "c253f36b50a873dd",
+          "conditions": "Copy served by the JLCPCB listing; Nexperia answered HTTP 403 to a direct request."
+        },
+        "pinout": {
+          "digest": "7d0fbdbe5d6117b0",
+          "conditions": "SOT23. With pins 1 and 2 on GND the part is one diode each way from pin 3 to GND."
+        },
+        "reverse": {
+          "digest": "10cd00b9faf13ada",
+          "conditions": "Tamb = 25 C."
+        },
+        "type-identity": {
+          "digest": "b09c3ce57714ed8a",
+          "conditions": "The data sheet lists the type number only; the \",215\" packing suffix is named by the listing alone."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Qingpu",
+      "mpn": "WQP518MA",
+      "record": "rec-wqp518ma",
+      "facts": {
+        "body": {
+          "digest": "9b212328e9f25d84",
+          "conditions": "Nut, washer and panel hole are not on the drawing; panel thickness range unknown."
+        },
+        "exact-identity": {
+          "digest": "c6f29d400a32da4d",
+          "conditions": "No manufacturer-hosted part list."
+        },
+        "manufacturer": {
+          "digest": "f06cb4b717c3f681",
+          "conditions": "Title block names Wenzhou Qingpu Electronics Co., Ltd; the spec string \"Qingpu\" is retained for inventory parity."
+        },
+        "panel-hardware": {
+          "digest": "7dc26b9f92d10e1b",
+          "conditions": "Needed for panel fit. Nut and washer sections in the models are trial values."
+        },
+        "pinout": {
+          "digest": "4361f161dab2707c",
+          "conditions": "From the SCHEMATIC and PCB LAYOUT figures of the mirror drawing."
+        },
+        "rating": {
+          "digest": "8362d1d8bd221e5c",
+          "conditions": "Drawing SPECIFICATION list."
+        },
+        "sleeve-tab": {
+          "digest": "41043608029513dd",
+          "conditions": "Front view of src-wqp518ma-drawing (manufacturer mirror), PDF index 0: the sleeve terminal (1) at the body bottom face before its bend. The section at the PCB plane is not dimensioned."
+        },
+        "terminals": {
+          "digest": "b39fb159c8dc964b",
+          "conditions": "PCB LAYOUT (TOP VIEW) callouts, src-wqp518ma-drawing PDF index 0 (same numbers on the corroborating src-wqp518ma-drawing-tayda copy). The drawing does not say whether they are terminal sections or board openings. The front view dimensions the sleeve tab as 0.8 wide where the pin-1 callout is 1.3, and the side view draws terminals 2/3 about 0.25 thick (scaled, undimensioned) where the callouts are 0.6/0.5, so the callouts are not usable as guaranteed maximum blade sizes. Long side drawn tangential (perpendicular to the pin row). Fit decided by the bench measurement on the tzdm-ao coupon hardware/coupons/wqp518ma-fit."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10A105KB8NNNC",
+      "record": "rec-cl10a105kb8nnnc",
+      "facts": {
+        "capacitance": {
+          "digest": "9686a12987987a44",
+          "conditions": "nominal capacitance at the manufacturer measurement condition"
+        },
+        "dc-bias-rail": {
+          "digest": "1cb888899be1f99c",
+          "conditions": "typical capacitance change at 11.5 V DC, 25 C, 1 kHz; design reference only, not a guaranteed minimum"
+        },
+        "dc-bias-rail-max": {
+          "digest": "0b0177dc6c3f7f58",
+          "conditions": "typical capacitance change at 12.6 V DC, 25 C, 1 kHz; design reference only, not a guaranteed minimum"
+        },
+        "dimensions": {
+          "digest": "1349d066ad20892c",
+          "conditions": "0603 body"
+        },
+        "lcsc-identity": {
+          "digest": "1370c5c0842e54b2",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "caaa77eeee66bd2e",
+          "conditions": "exact orderable CL10A105KB8NNNC"
+        },
+        "min-eff-rail": {
+          "digest": "9c66b0143593631e",
+          "conditions": "screening lower estimate at 11.5 V: typical bias curve combined with -10% tolerance and -15% temperature limit; aging and lot spread not included"
+        },
+        "min-eff-rail-max": {
+          "digest": "379e6e46b9ee1394",
+          "conditions": "screening lower estimate at 12.6 V: typical bias curve combined with -10% tolerance and -15% temperature limit; aging and lot spread not included"
+        },
+        "tcc": {
+          "digest": "7b6bce90cd4f4a2c",
+          "conditions": "X5R plus/minus capacitance change from -55 to 85 C, no DC bias"
+        },
+        "tolerance": {
+          "digest": "b8987c197a4b29da",
+          "conditions": "plus/minus capacitance tolerance code K"
+        },
+        "typ-eff-rail": {
+          "digest": "8c55b546ae4b40a6",
+          "conditions": "typical effective capacitance at 11.5 V DC, 25 C"
+        },
+        "typ-eff-rail-max": {
+          "digest": "30b8ecd66b75d0c5",
+          "conditions": "typical effective capacitance at 12.6 V DC, 25 C"
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "rated voltage"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL31A106KBHNNNE",
+      "record": "rec-cl31a106kbhnnne",
+      "facts": {
+        "capacitance": {
+          "digest": "8ba427d060779856",
+          "conditions": "nominal capacitance at the manufacturer measurement condition"
+        },
+        "dc-bias-rail": {
+          "digest": "da0601926788a4cd",
+          "conditions": "typical capacitance change at 11.5 V DC, 25 C, 1 kHz; design reference only, not a guaranteed minimum"
+        },
+        "dc-bias-rail-max": {
+          "digest": "58ad5a79fe704599",
+          "conditions": "typical capacitance change at 12.6 V DC, 25 C, 1 kHz; design reference only, not a guaranteed minimum"
+        },
+        "dc-bias-ref-out": {
+          "digest": "3881794cb9652762",
+          "conditions": "typical capacitance change at 5.0 V DC, 25 C, 1 kHz; design reference only, not a guaranteed minimum"
+        },
+        "dimensions": {
+          "digest": "ea5444bdb99ddb6c",
+          "conditions": "1206 body"
+        },
+        "lcsc-identity": {
+          "digest": "39e23ac85c228c54",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "caaa77eeee66bd2e",
+          "conditions": "exact orderable CL31A106KBHNNNE"
+        },
+        "min-eff-rail": {
+          "digest": "d6cf6ef24a73e6f5",
+          "conditions": "screening lower estimate at 11.5 V: typical bias curve combined with -10% tolerance and -15% temperature limit; aging and lot spread not included"
+        },
+        "min-eff-rail-max": {
+          "digest": "7d83ac1680c36c4f",
+          "conditions": "screening lower estimate at 12.6 V: typical bias curve combined with -10% tolerance and -15% temperature limit; aging and lot spread not included"
+        },
+        "min-eff-ref-out": {
+          "digest": "096cb0c7bf900d1f",
+          "conditions": "screening lower estimate at 5.0 V: typical bias curve combined with -10% tolerance and -15% temperature limit; aging and lot spread not included"
+        },
+        "tcc": {
+          "digest": "7b6bce90cd4f4a2c",
+          "conditions": "X5R plus/minus capacitance change from -55 to 85 C, no DC bias"
+        },
+        "tolerance": {
+          "digest": "b8987c197a4b29da",
+          "conditions": "plus/minus capacitance tolerance code K"
+        },
+        "typ-eff-rail": {
+          "digest": "d5a028dc5dd0d7c7",
+          "conditions": "typical effective capacitance at 11.5 V DC, 25 C"
+        },
+        "typ-eff-rail-max": {
+          "digest": "3737f54de3687b48",
+          "conditions": "typical effective capacitance at 12.6 V DC, 25 C"
+        },
+        "typ-eff-ref-out": {
+          "digest": "ed760105500b0a52",
+          "conditions": "typical effective capacitance at 5.0 V DC, 25 C"
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "rated voltage"
+        }
+      },
+      "not_copied": [
+        "dc-bias-ref-out",
+        "min-eff-ref-out",
+        "typ-eff-ref-out"
+      ]
+    },
+    {
+      "manufacturer": "Sound Semiconductor",
+      "mpn": "SSI2164S-TU",
+      "record": "rec-ssi2164s-tu",
+      "facts": {
+        "attenuation": {
+          "digest": "cd908ef3d971e6b4",
+          "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "control-impedance": {
+          "digest": "17c1872c5bfa2c94",
+          "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "control-pin": {
+          "digest": "26bd845c290e5210",
+          "conditions": "Pins 3, 6, 11 and 14. The documented gain range ends at +3.3 V."
+        },
+        "feedthrough": {
+          "digest": "2f26e6b5da1c321c",
+          "conditions": "Gain 0 to -40 dB. VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "gain-accuracy": {
+          "digest": "05bc4d0710ad6843",
+          "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "gain-law": {
+          "digest": "3ab4914cc4320421",
+          "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "input-network": {
+          "digest": "4ea1ed8227dc9a05",
+          "conditions": "Series RC from every used current input to GND."
+        },
+        "input-output-current": {
+          "digest": "70c3cea30777378d",
+          "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits."
+        },
+        "manufacturer": {
+          "digest": "437282deccb7198f",
+          "conditions": "Manufacturer of the exact orderable."
+        },
+        "orderable-identity": {
+          "digest": "592f22655c08441d",
+          "conditions": "Exact orderable row; not stock."
+        },
+        "package": {
+          "digest": "7d502a0ae56428c5",
+          "conditions": "The sheet names the JEDEC outline; the mechanical drawing is a separate document that was not read. The body size is that of the outline."
+        },
+        "pinout": {
+          "digest": "eeb31af336b42917",
+          "conditions": "Equal to the SSM2164 and V2164."
+        },
+        "power-up": {
+          "digest": "4578df4c801edd72",
+          "conditions": "The SSM2164 and V2164 can fail destructively when only one supply is present."
+        },
+        "supply-absolute": {
+          "digest": "4f5dfbb947bced4e",
+          "conditions": "Stress rating only."
+        },
+        "supply-current": {
+          "digest": "2adc097f2f33a1f7",
+          "conditions": "Class AB, control pins at GND, +/-15 V."
+        },
+        "supply-recommended": {
+          "digest": "9060c4220e123b54",
+          "conditions": "Dual supply."
+        },
+        "unused-cells": {
+          "digest": "45c8a3b876de3cbb",
+          "conditions": "Per cell."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "OPA2197IDR",
+      "record": "rec-opa2197idr",
+      "facts": {
+        "bias-current": {
+          "digest": "cab380a98b881256",
+          "conditions": "TA = 25 C and TA = -40..125 C; the 15 nA row is for the PW package only and does not apply."
+        },
+        "common-mode-range": {
+          "digest": "c186f102ae768f25",
+          "conditions": "VS = +/-4..+/-18 V; CMRR degrades for VCM above (V+) - 3 V."
+        },
+        "input-absolute": {
+          "digest": "1ee3b7d7bda612e7",
+          "conditions": "Signal input pins; stress rating."
+        },
+        "lcsc-identity": {
+          "digest": "ddd6d54c5516a247",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "4ec5c77d565ff896",
+          "conditions": "Manufacturer of the exact orderable."
+        },
+        "offset-voltage": {
+          "digest": "52289e28f0de52cb",
+          "conditions": "VS = +/-18 V, TA = 25 C, VCM = VS/2."
+        },
+        "orderable-identity": {
+          "digest": "fd8ec95db9cd7dff",
+          "conditions": "Exact orderable row; not stock."
+        },
+        "output-swing": {
+          "digest": "dfdc4326ec67a977",
+          "conditions": "TA = 25 C, RLOAD to VS/2."
+        },
+        "package-land": {
+          "digest": "e72659211537431d",
+          "conditions": "TI D0008A drawing 4214825/C; project footprint SOIC-8_3.9x4.9mm_P1.27mm (KiCad IPC family land), whose longer pads reach further under the lead heel."
+        },
+        "pinout": {
+          "digest": "b5a3b628db0b43ab",
+          "conditions": "OPA2197, D (SOIC) and DGK (VSSOP) package column."
+        },
+        "quiescent-current": {
+          "digest": "73bd2d7cd6a8ef0a",
+          "conditions": "IO = 0, TA = -40..125 C; 1.3 mA max at 25 C."
+        },
+        "supply-absolute": {
+          "digest": "83512a48d5ca4086",
+          "conditions": "VS = (V+) - (V-); stress rating only."
+        },
+        "supply-recommended": {
+          "digest": "b9a254c27141091c",
+          "conditions": "TA -40..125 C."
+        },
+        "thermal-d": {
+          "digest": "d7d8b1e29a99877b",
+          "conditions": "RthetaJA, OPA2197 in D (SOIC) 8 pins, JEDEC board."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "OPA4197IPWR",
+      "record": "rec-opa4197ipwr",
+      "facts": {
+        "bias-current": {
+          "digest": "4735eff68764089d",
+          "conditions": "TA = 25 C and TA = -40..125 C; the 15 nA row is PW package only."
+        },
+        "common-mode-range": {
+          "digest": "c186f102ae768f25",
+          "conditions": "VS = +/-4..+/-18 V; CMRR degrades for VCM above (V+) - 3 V."
+        },
+        "input-absolute": {
+          "digest": "1ee3b7d7bda612e7",
+          "conditions": "Signal input pins; stress rating."
+        },
+        "lcsc-identity": {
+          "digest": "ce8b97540276c031",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "4ec5c77d565ff896",
+          "conditions": "Manufacturer of the exact orderable."
+        },
+        "offset-voltage": {
+          "digest": "52289e28f0de52cb",
+          "conditions": "VS = +/-18 V, TA = 25 C, VCM = VS/2."
+        },
+        "orderable-identity": {
+          "digest": "5baf9d597e4298b3",
+          "conditions": "Exact orderable row; not stock."
+        },
+        "output-swing": {
+          "digest": "dfdc4326ec67a977",
+          "conditions": "TA = 25 C, RLOAD to VS/2."
+        },
+        "package-land": {
+          "digest": "e24801e420e27813",
+          "conditions": "TI PW0014A drawing 4220202/B; project footprint TSSOP-14_4.4x5mm_P0.65mm (KiCad IPC family land)."
+        },
+        "pinout": {
+          "digest": "91fcf10377c73bea",
+          "conditions": "PW (TSSOP) package column."
+        },
+        "quiescent-current": {
+          "digest": "73bd2d7cd6a8ef0a",
+          "conditions": "IO = 0, TA = -40..125 C; 1.3 mA max at 25 C."
+        },
+        "supply-absolute": {
+          "digest": "83512a48d5ca4086",
+          "conditions": "VS = (V+) - (V-); stress rating only."
+        },
+        "supply-recommended": {
+          "digest": "b9a254c27141091c",
+          "conditions": "TA -40..125 C."
+        },
+        "thermal-pw": {
+          "digest": "fc8d4379ed19bbb5",
+          "conditions": "RthetaJA, PW (TSSOP) 14 pins, JEDEC board."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "REF5050AIDGKR",
+      "record": "rec-ref5050aidgkr",
+      "facts": {
+        "accuracy-drift": {
+          "digest": "7f1649a70e5fd32c",
+          "conditions": "Standard grade (AI), TA = 25 C for accuracy; -40..125 C drift."
+        },
+        "lcsc-identity": {
+          "digest": "b5a50d2a6465d312",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "4ec5c77d565ff896",
+          "conditions": "Manufacturer."
+        },
+        "orderable-identity": {
+          "digest": "8a89630fd6bce09e",
+          "conditions": "Exact orderable row."
+        },
+        "output-cap": {
+          "digest": "32a16102bd3737f4",
+          "conditions": "REF50xxI/AI basic connection."
+        },
+        "package-land": {
+          "digest": "2df32c7a445dac5e",
+          "conditions": "DGK0008A 4214862/A; no exposed pad."
+        },
+        "pinout": {
+          "digest": "d4a8f035c0a58205",
+          "conditions": "REF50xxAI. The library symbol is copied from the OSC REF5050AIDR (SOIC) symbol; Figure 5-1 shows the DGK pin map is identical."
+        },
+        "quiescent": {
+          "digest": "bd194e067256a63a",
+          "conditions": "REF50xxI/AI."
+        },
+        "regulation": {
+          "digest": "fbb7ad135a82fa6f",
+          "conditions": "TA = 25 C; load -10..10 mA at VIN = VOUT + 0.75 V."
+        },
+        "thermal-dgk": {
+          "digest": "61970885ef187f7b",
+          "conditions": "RthetaJA DGK 8 pins."
+        },
+        "vin-absolute": {
+          "digest": "ee57849c8d2e0ff5",
+          "conditions": "REF50xxI/AI VIN -0.3..18 V; VOUT -0.3..5.5 V."
+        },
+        "vin-recommended": {
+          "digest": "8993d9a30da88915",
+          "conditions": "REF50xxI/AI; IOUT -10..10 mA; TA -40..125 C."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "Vishay",
+      "mpn": "SS14-E3/61T",
+      "record": "rec-ss14-e3-61t",
+      "facts": {
+        "electrical": {
+          "digest": "9a436e5acaa56393",
+          "conditions": "Pulse tests; IR at rated DC blocking voltage."
+        },
+        "lcsc-identity": {
+          "digest": "7ce2e63b7f276917",
+          "conditions": ""
+        },
+        "limits": {
+          "digest": "e86e93030ccfc723",
+          "conditions": "TA = 25 C."
+        },
+        "manufacturer": {
+          "digest": "97bf15f96809c5db",
+          "conditions": "Vishay General Semiconductor."
+        },
+        "orderable-identity": {
+          "digest": "c3eb8ade7c1d736b",
+          "conditions": "The ordering table shows the pattern with SS16-E3/61T as the example."
+        },
+        "pinout": {
+          "digest": "e525a53bf16d4fa0",
+          "conditions": "Two-terminal SMA."
+        },
+        "polarity-land": {
+          "digest": "cf83a29d04b27a5d",
+          "conditions": "Project land satisfies the Vishay minima."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "XUNPU",
+      "mpn": "IDC2.54-01-05PZS",
+      "record": "rec-idc2-54-01-05pzs",
+      "facts": {
+        "body": {
+          "digest": "a86741fae49b2b6d",
+          "conditions": "P/N table row IDC2.54-01-10PZS (10 pins), which the LCSC listing's 05PZS is assumed to be; listing Height Above Board 8.9mm agrees."
+        },
+        "cable": {
+          "digest": "37eb43f68774db0b",
+          "conditions": "Cable socket identity and mated height are not recorded in this repository."
+        },
+        "exact-identity": {
+          "digest": "b1fd9416c5742769",
+          "conditions": "Exact orderable variant needs a manufacturer-hosted document"
+        },
+        "land": {
+          "digest": "9f51719ecfd789dd",
+          "conditions": "Recommended P.C.B layout Ø1.02, PCB tolerance +/-0.05; KiCad stock IDC-Header_2x05_P2.54mm_Vertical pattern, not checked on a board here."
+        },
+        "lcsc-identity": {
+          "digest": "c079c01dd6b42e10",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "d5ca85cd8f2ec682",
+          "conditions": "Mirror copy only; the drawing does not name this manufacturer or MPN"
+        },
+        "pinout": {
+          "digest": "264e40f2be7c74e3",
+          "conditions": "Stripe-to-pin-1 convention, pin-1 marking and key orientation need a mated check with a real Eurorack cable."
+        },
+        "ratings": {
+          "digest": "515f783c60efb3ff",
+          "conditions": "XunPu family specification list; the LCSC listing adds 250V not on the drawing."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603JRNPO9BN101",
+      "record": "rec-cc0603jrnpo9bn101",
+      "facts": {
+        "capacitance": {
+          "digest": "6c6ec3f03bc9b2ad",
+          "conditions": "Nominal capacitance."
+        },
+        "dielectric": {
+          "digest": "dd763b70f4564142",
+          "conditions": "As printed on the part sheet."
+        },
+        "dimensions": {
+          "digest": "6232acf7a2bfc6c2",
+          "conditions": "0603 case."
+        },
+        "identity": {
+          "digest": "e8375fd3309478b9",
+          "conditions": "Part-specific manufacturer sheet names the complete MPN."
+        },
+        "lcsc-identity": {
+          "digest": "72b02ab955cfe41f",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Manufacturer of the exact orderable CC0603JRNPO9BN101."
+        },
+        "tolerance": {
+          "digest": "644cc41d401cf8c9",
+          "conditions": "Capacitance tolerance (J)."
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "Rated DC voltage."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603JRNPO9BN220",
+      "record": "rec-cc0603jrnpo9bn220",
+      "facts": {
+        "capacitance": {
+          "digest": "61397a1586264ac4",
+          "conditions": "Nominal capacitance."
+        },
+        "dielectric": {
+          "digest": "dd763b70f4564142",
+          "conditions": "As printed on the part sheet."
+        },
+        "dimensions": {
+          "digest": "6232acf7a2bfc6c2",
+          "conditions": "0603 case."
+        },
+        "identity": {
+          "digest": "15bc9e7d17b4e474",
+          "conditions": "Part-specific manufacturer sheet names the complete MPN."
+        },
+        "lcsc-identity": {
+          "digest": "40e11f88c98e93aa",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Manufacturer of the exact orderable CC0603JRNPO9BN220."
+        },
+        "tolerance": {
+          "digest": "644cc41d401cf8c9",
+          "conditions": "Capacitance tolerance (J)."
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "Rated DC voltage."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603JRNPO9BN470",
+      "record": "rec-cc0603jrnpo9bn470",
+      "facts": {
+        "capacitance": {
+          "digest": "768e4f865a219248",
+          "conditions": "Nominal capacitance."
+        },
+        "dielectric": {
+          "digest": "dd763b70f4564142",
+          "conditions": "As printed on the part sheet."
+        },
+        "dimensions": {
+          "digest": "6232acf7a2bfc6c2",
+          "conditions": "0603 case."
+        },
+        "identity": {
+          "digest": "7c0642892ae622da",
+          "conditions": "Part-specific manufacturer sheet names the complete MPN."
+        },
+        "lcsc-identity": {
+          "digest": "2c919e826c6ef4e5",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Manufacturer of the exact orderable CC0603JRNPO9BN470."
+        },
+        "tolerance": {
+          "digest": "644cc41d401cf8c9",
+          "conditions": "Capacitance tolerance (J)."
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "Rated DC voltage."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603JRNPO9BN561",
+      "record": "rec-cc0603jrnpo9bn561",
+      "facts": {
+        "capacitance": {
+          "digest": "db1ebd80e5e7bfc6",
+          "conditions": "Nominal capacitance."
+        },
+        "dielectric": {
+          "digest": "dd763b70f4564142",
+          "conditions": "As printed on the part sheet."
+        },
+        "dimensions": {
+          "digest": "6232acf7a2bfc6c2",
+          "conditions": "0603 case."
+        },
+        "identity": {
+          "digest": "9ec3fe3d94960ab3",
+          "conditions": "Part-specific manufacturer sheet names the complete MPN."
+        },
+        "lcsc-identity": {
+          "digest": "e2b4d206dc704883",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Manufacturer of the exact orderable CC0603JRNPO9BN561."
+        },
+        "tolerance": {
+          "digest": "644cc41d401cf8c9",
+          "conditions": "Capacitance tolerance (J)."
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "Rated DC voltage."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603KRX7R9BB104",
+      "record": "rec-cc0603krx7r9bb104",
+      "facts": {
+        "capacitance": {
+          "digest": "20060f5a1edec83b",
+          "conditions": "nominal capacitance (0.1 uF)"
+        },
+        "dc-bias-rail-max": {
+          "digest": "cf6949b43b0f2838",
+          "conditions": "typical capacitance change near 12.5 V DC read from the K-SIM simulation chart (reading resolution about +/-1 %); simulated typical data, explicitly not a specification"
+        },
+        "dielectric": {
+          "digest": "7d9b53522ce331d2",
+          "conditions": "temperature coefficient as stated; the sheet gives no numeric capacitance-change limit"
+        },
+        "dimensions": {
+          "digest": "903d7bda0d6ef2cd",
+          "conditions": "Fits the project C_0603_1608Metric land (pads 0.90 x 0.95 at +/-0.775 mm)."
+        },
+        "lcsc-identity": {
+          "digest": "46442a8cdf820515",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable CC0603KRX7R9BB104 on the YAGEO-generated specification sheet"
+        },
+        "tolerance": {
+          "digest": "b8987c197a4b29da",
+          "conditions": "plus/minus capacitance tolerance"
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "rated DC voltage"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-07100KL",
+      "record": "rec-rc0603fr-07100kl",
+      "facts": {
+        "code": {
+          "digest": "17e2cbf1baddcccf",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "48c648af36755d3e",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-07100KL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "a570c455d5e40088",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "c6442c2a64d739e1",
+          "conditions": "nominal resistance from value code 100K"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-0710KL",
+      "record": "rec-rc0603fr-0710kl",
+      "facts": {
+        "code": {
+          "digest": "626a640f9ae47814",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "472784648773d441",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-0710KL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "8bf0827cc1334384",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "f1b8c4326e1ff0aa",
+          "conditions": "nominal resistance from value code 10K"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-0715KL",
+      "record": "rec-rc0603fr-0715kl",
+      "facts": {
+        "code": {
+          "digest": "5b51dd3b552bc318",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "d093cdedc0167117",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-0715KL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "854ab7724919bf45",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "4b7ce10493b88f6e",
+          "conditions": "nominal resistance from value code 15K"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-071R2L",
+      "record": "rec-rc0603fr-071r2l",
+      "facts": {
+        "code": {
+          "digest": "e319a2ffaf949dee",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "ea22923dcb9a5c50",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-071R2L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "2c60b826c66804b3",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "12569b65343139b1",
+          "conditions": "nominal resistance from value code 1R2"
+        },
+        "tcr": {
+          "digest": "7e65df246537782f",
+          "conditions": "1% grade, 1 Ohm <= R <= 10 Ohm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-073M32L",
+      "record": "rec-rc0603fr-073m32l",
+      "facts": {
+        "code": {
+          "digest": "55590fec9507c683",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "94c925cbd531cb21",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-073M32L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "07d410a82bf0cb56",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "fc3654483f13dcd8",
+          "conditions": "nominal resistance from value code 3M32"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-0746K4L",
+      "record": "rec-rc0603fr-0746k4l",
+      "facts": {
+        "code": {
+          "digest": "61d2c68232949939",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "66a4e92b8b935c5f",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-0746K4L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "cf2a571c3700e319",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "61b253696c79401b",
+          "conditions": "nominal resistance from value code 46K4"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-07470RL",
+      "record": "rec-rc0603fr-07470rl",
+      "facts": {
+        "code": {
+          "digest": "3fa27af6b9922646",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "deb7853f393a1f31",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-07470RL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "e2c59fea6172be1f",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "a9408a8cc93c6851",
+          "conditions": "nominal resistance from value code 470R"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-07499KL",
+      "record": "rec-rc0603fr-07499kl",
+      "facts": {
+        "code": {
+          "digest": "78b8f3907e0a3ddd",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "83e15893d50707ab",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-07499KL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "a42a4450a912e96b",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "17d17f2bb8826665",
+          "conditions": "nominal resistance from value code 499K"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-07499RL",
+      "record": "rec-rc0603fr-07499rl",
+      "facts": {
+        "code": {
+          "digest": "f46636c0a901687a",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "dfeef4d12b6aca41",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-07499RL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "fcfbdd1863a013ad",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "bb82460bd0275f11",
+          "conditions": "nominal resistance from value code 499R"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-074K7L",
+      "record": "rec-rc0603fr-074k7l",
+      "facts": {
+        "code": {
+          "digest": "8b69c35bae8db4a5",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "b84f481c58f59ad4",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-074K7L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "e59b035e82029a99",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "db75c326f5e04a65",
+          "conditions": "nominal resistance from value code 4K7"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-075K6L",
+      "record": "rec-rc0603fr-075k6l",
+      "facts": {
+        "code": {
+          "digest": "78838d3d7b48b1ee",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "78f1fd1e864d1d30",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-075K6L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "9320867b37d49879",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "bba6a4fee4c5a788",
+          "conditions": "nominal resistance from value code 5K6"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RT0603BRD071KL",
+      "record": "rec-rt0603brd071kl",
+      "facts": {
+        "dimensions": {
+          "digest": "53f4055f4f379f55",
+          "conditions": "RT0603."
+        },
+        "lcsc-identity": {
+          "digest": "754f75ccbd1d185c",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Title block of the series data sheet."
+        },
+        "orderable-identity": {
+          "digest": "8c260c3eec63ed99",
+          "conditions": "Decoded through the series ordering key; the part-specific sheet was not read for this value."
+        },
+        "ratings": {
+          "digest": "2e1c7c96f4fc399f",
+          "conditions": "RT0603; power at 70 C."
+        },
+        "resistance": {
+          "digest": "ece430178c449f57",
+          "conditions": "nominal resistance from value code 1K"
+        },
+        "stability": {
+          "digest": "07d88a551998fd26",
+          "conditions": "Qualification test limits; larger than the 0.1% initial tolerance."
+        },
+        "tolerance-tcr": {
+          "digest": "4d7cd99b64ba7147",
+          "conditions": "RT0603 25 ppm/C row, 0.1% column."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RT0603BRD0750KL",
+      "record": "rec-rt0603brd0750kl",
+      "facts": {
+        "dimensions": {
+          "digest": "53f4055f4f379f55",
+          "conditions": "RT0603."
+        },
+        "lcsc-identity": {
+          "digest": "e7fd46927909f82f",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Title block of the series data sheet."
+        },
+        "orderable-identity": {
+          "digest": "b5187f5ed3f4a6a7",
+          "conditions": "Decoded through the series ordering key; the part-specific sheet was not read for this value."
+        },
+        "ratings": {
+          "digest": "2e1c7c96f4fc399f",
+          "conditions": "RT0603; power at 70 C."
+        },
+        "resistance": {
+          "digest": "a1c37afdab6da646",
+          "conditions": "nominal resistance from value code 50K"
+        },
+        "stability": {
+          "digest": "07d88a551998fd26",
+          "conditions": "Qualification test limits; larger than the 0.1% initial tolerance."
+        },
+        "tolerance-tcr": {
+          "digest": "4d7cd99b64ba7147",
+          "conditions": "RT0603 25 ppm/C row, 0.1% column."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RT0603BRD0751KL",
+      "record": "rec-rt0603brd0751kl",
+      "facts": {
+        "dimensions": {
+          "digest": "53f4055f4f379f55",
+          "conditions": "RT0603."
+        },
+        "lcsc-identity": {
+          "digest": "becf278904a4147c",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Title block of the series data sheet."
+        },
+        "orderable-identity": {
+          "digest": "297a6b1b80fec3a3",
+          "conditions": "Decoded through the series ordering key; the part-specific sheet was not read for this value."
+        },
+        "ratings": {
+          "digest": "2e1c7c96f4fc399f",
+          "conditions": "RT0603; power at 70 C."
+        },
+        "resistance": {
+          "digest": "e252bd91d9ca2175",
+          "conditions": "nominal resistance from value code 51K"
+        },
+        "stability": {
+          "digest": "07d88a551998fd26",
+          "conditions": "Qualification test limits; larger than the 0.1% initial tolerance."
+        },
+        "tolerance-tcr": {
+          "digest": "4d7cd99b64ba7147",
+          "conditions": "RT0603 25 ppm/C row, 0.1% column."
+        }
+      },
+      "not_copied": []
+    }
+  ],
+  "deviations": []
+}
