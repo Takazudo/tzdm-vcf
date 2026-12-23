@@ -125,7 +125,7 @@
         "max": "V+"
       },
       "unit": "V",
-      "conditions": "Pins 3, 6, 11 and 14. The documented gain range ends at +3.3 V; this board reaches 5.9 V with a closed amplifier.",
+      "conditions": "Pins 3, 6, 11 and 14. The documented gain range ends at +3.3 V. This board reaches 5.9 V with a closed amplifier.",
       "locator": "Page 2 (index 1), table Absolute Maximum Ratings, Control Pin Voltage row",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",

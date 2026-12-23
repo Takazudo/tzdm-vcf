@@ -104,7 +104,7 @@
       "class": "PROJECT_STATE",
       "value": "Cathode band marks the cathode; the project SOD-123 land and symbol use pin 1 = cathode, pin 2 = anode",
       "unit": "NONE",
-      "conditions": "Polarity from the Mechanical Data row; pad numbering is the project convention already used by the fitted 1N4148W",
+      "conditions": "Polarity from the Mechanical Data row; pad numbering is the convention of all tzdm boards",
       "locator": "Page 1 (index 0) Mechanical Data row Polarity: Cathode Band",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",
@@ -129,7 +129,7 @@
         "project_land": "tzdm-vcf:SOD-123 pads 0.90 x 1.20 at +/-1.65 mm (outer span 4.20, inner gap 2.40)"
       },
       "unit": "mm",
-      "conditions": "Same SOD123 outline as the fitted 1N4148W. The project pad is the same 0.90 mm long and 0.25 mm wider; its centres sit 0.075 mm further out than Diodes suggest. Worst-case leads (toe 1.925, heel 1.375 mm from centre) land fully on the project pads (1.20-2.10 mm). Solder-joint quality stays a bench item.",
+      "conditions": "The project pad is the same 0.90 mm long and 0.25 mm wider; its centres sit 0.075 mm further out than Diodes suggest. Worst-case leads (toe 1.925, heel 1.375 mm from centre) land fully on the project pads (1.20-2.10 mm). Solder-joint quality stays a bench item.",
       "locator": "Page 4 (index 3) SOD123 Package Outline Dimensions table and Suggested Pad Layout table",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",

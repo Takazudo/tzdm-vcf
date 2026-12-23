@@ -1,5 +1,7 @@
 # tzdm-vcf
 
+**Look at [tzdm-central](https://github.com/Takazudo/tzdm-central#readme) first.** It has the index of all tzdm modules, the shared parts and circuits, the common dimensions and rules, and the combined holds. This repository holds only what belongs to tzdm-vcf.
+
 Voltage-controlled filter with low-pass, band-pass and high-pass outputs, and a separate voltage-controlled amplifier for the dry signal. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
 
 The circuit, the board and the panel are designed and pass their simulated and digital checks. **Physical hold:** nothing is ordered, built or measured.
