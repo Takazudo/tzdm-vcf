@@ -6,7 +6,7 @@ Voltage-controlled filter with low-pass, band-pass and high-pass outputs, and a 
 
 The circuit, the board and the panel are designed and pass their simulated and digital checks. **Physical hold:** nothing is ordered, built or measured.
 
-- [Documentation source](doc/src/content/docs/project/index.mdx). The site is not published yet ([deployment](circuit/WORKFLOW.md#deployment)).
+- [Documentation site with 3D viewer](https://tzdm-vcf.zudolab.dev/) ([source](doc/src/content/docs/project/index.mdx), [deployment](circuit/WORKFLOW.md#deployment))
 - [Board and panel](hardware/tzdm-vcf-3u/README.md)
 - [Shared hardware and tools](hardware/shared/README.md), with the temperature-compensated FREQ control that other modules can copy
 - [Workflow](circuit/WORKFLOW.md)
