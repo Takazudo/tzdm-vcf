@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-ssi2164s-tu-offset",
+      "record_ids": [
+        "rec-ssi2164s-tu"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-input-output-current",
+        "fact-ssi2164s-tu-feedthrough"
+      ],
+      "conditions": "The output offset has no printed limit and is listed at gain 1 only. How much is left at low gain decides the DC voltage at LP, BP and HP at low cutoffs.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ssi2164s-tu-limit",
+      "record_ids": [
+        "rec-ssi2164s-tu"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-gain-accuracy"
+      ],
+      "conditions": "At the limit the control pins are at 0 V, so the gain error of the chip at 0 dB counts in full. 51 k at the inputs and 50 k in the feedback centre both chips.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ssi2164s-tu-closed",
+      "record_ids": [
+        "rec-ssi2164s-tu"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-control-pin",
+        "fact-ssi2164s-tu-gain-law"
+      ],
+      "conditions": "A closed amplifier drives the control pins above the documented +3.3 V, inside the pin rating. Measure the DC voltage at OUT with GAIN closed, and at LP with the lowest cutoff.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ssi2164s-tu-slope",
+      "record_ids": [
+        "rec-ssi2164s-tu"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-gain-law",
+        "fact-ssi2164s-tu-supply-current"
+      ],
+      "conditions": "The slope is proportional to the absolute temperature of the die. The FREQ control follows it with a nickel resistor beside U1 and assumes a die 20 K warmer than the board. SCALE covers 29.9 to 34.1 mV per dB.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ssi2164s-tu-power-up",
+      "record_ids": [
+        "rec-ssi2164s-tu"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-power-up",
+        "fact-ssi2164s-tu-supply-absolute"
+      ],
+      "conditions": "D3 keeps the -12 V rail near GND when only +12 V is present. The SSI2164 does not need it; the V2164 does.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

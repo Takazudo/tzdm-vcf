@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-ref5050aidgkr-ds",
+      "record_id": "rec-ref5050aidgkr",
+      "document_title": "REF50xx Low-Noise, Very Low Drift, Wide VIN Precision Voltage Reference",
+      "document_number": "SBOS410O",
+      "revision": "O",
+      "document_date": "October 2025",
+      "authoritative_url": "https://www.ti.com/lit/ds/symlink/ref50.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-17",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "33b13191ad54693f9a4f52e226b354757ad092d2cec6b2c31dba2fecb710d0c6",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 3,
+      "printed_page_label": "4",
+      "locator": "Section 5 Pin Configuration and Functions, Figure 5-1 REF50xxAI 8-Pin SOIC, VSSOP and Table 5-1",
+      "evidence_extract": "Revision O (October 2025), newer than the revision-O-era hash retained by zudo-osc-hole-field (different bytes), inspected here. Figure 5-1 covers both SOIC and VSSOP for REF50xxAI: DNC 1, VIN 2, TEMP 3, GND 4, TRIM/NR 5, VOUT 6, NC 7, DNC 8."
+    },
+    {
+      "source_id": "src-ref5050aidgkr-jlcpcb",
+      "record_id": "rec-ref5050aidgkr",
+      "document_title": "JLCPCB part detail C194571",
+      "document_number": "C194571",
+      "revision": "live listing read 2026-12-23",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C194571",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C194571.html",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "8667e25a5a17dd02e23da7fd062c1cd464a2e04db8f2746cb780a47192ca30ee",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C194571 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Texas Instruments\", \"componentCode\": \"C194571\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"REF5050AIDGKR\", \"componentSpecificationEn\": \"VSSOP-8-0.65mm\", \"overseasStockCount\": 170}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "3f103414c9f4b29ecf157821b0a2ae6290b240e1774fd34daa4b410388c3347e",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-ref5050aidgkr-project",
+      "record_id": "rec-ref5050aidgkr",
+      "document_title": "Filter circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "64c2f27855a27b251b13cec60bd143de1c4701bc",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "cc213df92efe0fe1020c322837f817c6925e47796dfd572d05e75748bb681463",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

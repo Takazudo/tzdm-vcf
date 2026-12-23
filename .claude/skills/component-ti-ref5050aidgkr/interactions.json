@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-ref5050aidgkr-output-capacitor",
+      "record_ids": [
+        "rec-ref5050aidgkr"
+      ],
+      "fact_ids": [
+        "fact-ref5050aidgkr-output-cap"
+      ],
+      "conditions": "1.2 ohm in series with 10 uF at the output keeps the capacitor inside the required range of value and series resistance.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ref5050aidgkr-load",
+      "record_ids": [
+        "rec-ref5050aidgkr"
+      ],
+      "fact_ids": [
+        "fact-ref5050aidgkr-regulation",
+        "fact-ref5050aidgkr-accuracy-drift"
+      ],
+      "conditions": "The load stays below 3 mA in simulation. The drift of 8 ppm/C moves the cutoff by less than 0.1 cent per degree.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+---
+title: "Architecture"
+description: "Signal path, control path, nets and supplies of the filter and VCA."
+sidebar_position: 1
+---
+
+## One loop makes three outputs
+
+```mermaid
+flowchart LR
+  IN((IN)) --> S["Sum"] --> HP((HP))
+  S --> I1["Integrator 1"] --> BP((BP))
+  I1 --> I2["Integrator 2"] --> LP((LP))
+  I2 -- "minus" --> S
+  I1 -- "damping and resonance" --> S
+  IN --> G["GAIN amplifier"] --> OUT((OUT))
+```
+
+This is a state-variable filter. FREQ sets the speed of both integrators, and with it the cutoff. The sum makes **HP = IN − LP + 2 × BP + D**, and the resonance amplifier makes **D = −g × BP**. Each integrator inverts, so more BP means more damping and D takes damping away:
+
+| RES | g | Result |
+| --- | --- | --- |
+| Zero | 0 | Q 0.5: soft, no peak |
+| Middle and up | below 2 | Q = 1 ÷ (2 − g): a rising peak at the cutoff |
+| Above about 82 % | above 2 | The filter oscillates by itself: a sine wave at the cutoff |
+
+The unfiltered signal takes its own way to OUT, through the [linear 2164 amplifier](/docs/architecture/linear-amplifier/). The [FREQ control](/docs/architecture/frequency-control/) turns knob and CV into the cutoff.
+
+![Simulated response of LP, BP and HP at a cutoff of 1 kHz](/simulation/response.svg)
+
+![Simulated response of BP for several settings of RES](/simulation/resonance.svg)
+
+The curves are simulated, not measured.
+
+## A soft limiter sets the level of the oscillation
+
+Without a limit, high resonance would drive the op amps into the supply. Two diodes at the resonance amplifier bend its gain down when D reaches about 9 V. The oscillation settles at about 5 V peak with at most 2.5 % distortion. A loud input at high resonance is rounded in the same way: at RES 0.7, about 1 V peak at the cutoff frequency already starts to bend.
+
+## Values
+
+| Block | Values |
+| --- | --- |
+| Input | Inverting, 100 kΩ and 100 kΩ with 22 pF |
+| Sum | 30 kΩ from IN, LP and HP, with 4.7 pF; BP through 30.1 kΩ; D through 60.4 kΩ and 15 pF |
+| Integrator, twice | 30 kΩ into a 2164 cell. 180 pF with 1.5 kΩ in series, and 22 pF directly. Highest cutoff of the parts alone: 26 kHz at a control voltage of 0 V |
+| Resonance | 51 kΩ into a 2164 cell, 110 kΩ and 4.7 pF at its op amp: g up to 2.157 with nominal parts |
+| Limiter | 15 kΩ and 10 kΩ to −5 V and to +5 V, one BAV99 |
+| Outputs | 1.5 kΩ, 0.5 W. OUT takes its feedback from the jack side, so a load does not lower its level |
+| CV depth, three times | 100 kΩ pot between the CV and ground, two 100 kΩ resistors, 22 pF. Gain 2w − 1 for the pot position w |
+
+The 15 pF and the 1.5 kΩ correct the delay of the 2164 cells. They keep the resonance and the tuning nearly equal from 50 Hz to 15 kHz.
+
+## Chips
+
+| Chip | Use |
+| --- | --- |
+| U1, 2164 | Both integrators, both cells of the RES amplifier |
+| U2, 2164 | Both cells of the GAIN amplifier; two cells are unused and grounded |
+| U3, OPA4197 | Sum, integrator BP, integrator LP, resonance |
+| U4, OPA4197 | Input, output, GAIN servo, GAIN CV depth |
+| U5, OPA4197 | FREQ and RES CV depth, RES servo, −5 V |
+| U6, OPA2197 | FREQ control |
+| U7, REF5050 | +5 V for the knobs, the limiter and the 2164 references |
+
+## Nets
+
+| Net | Pins | Note |
+| --- | --- | --- |
+| `IN`, `FREQ_CV`, `RES_CV`, `GAIN_CV` | Tips of J1 to J4 | An input without a plug reads 0 V |
+| `INN` | U4.1 | The input, inverted. Feeds the filter and the GAIN amplifier |
+| `SH`, `PH` | U3.2, U3.3 | The two inputs of the sum |
+| `HP`, `BP`, `LP` | U3.1, U3.7, U3.8 | Filter outputs before the 1.5 kΩ resistors |
+| `IBP`, `ILP` | U1.2, U1.7 | Current inputs of the integrator cells |
+| `MBP`, `MLP` | U1.4 with U3.6, U1.5 with U3.9 | **Integrator inputs. Very sensitive:** at the lowest cutoff 1 nA moves the outputs by 40 mV |
+| `D` | U3.14 | Resonance signal |
+| `SD` | U1.12, U3.13 | Summing node of the resonance |
+| `SF`, `PTC_A`, `FSUM` | U6.2, PTC resistor, U6.1 | FREQ sum, about −0.2 V at the lowest cutoff |
+| `VCF` | U1.3, U1.6 | Control voltage of both integrators. 0 V is the highest cutoff, 193 mV more is one octave less |
+| `SR`, `SG` | Servo inputs of RES and GAIN | Summing nodes of the control, held at 0 V |
+| `VCR`, `VCG` | U1.14 with U1.11, U2.3 with U2.6 | Control voltage of RES and GAIN. 0 V is the maximum |
+| `MOUT`, `DRIVE`, `OUT` | U2.5 with U4.6, U4.7, J8 | GAIN output |
+| `VCC`, `VEE` | Supply pins | Rails behind the diodes and fuses |
+| `+5V`, `-5V` | U7.6, U5.14 | References |
+| none | MODE of U1 and U2, U7 pins 1, 3, 7, 8, switch contacts of J5 to J8 | Explicit no-connects. MODE open is class AB |
+
+`hardware/shared/gen/spec.py` is the complete list.
+
+## Power entry and references
+
+```mermaid
+flowchart TB
+  P9["P1 pins 9, 10: +12 V"] --> D1["SS14"] --> F1["160 mA fuse"] --> VCC["VCC, 10 µF"]
+  P1["P1 pins 1, 2: −12 V"] --> D2["SS14"] --> F2["160 mA fuse"] --> VEE["VEE, 10 µF"]
+  VCC --> U7["REF5050"] --> V5["+5 V, 10 µF with 1.2 Ω"] --> U5["Inverter"] --> N5["−5 V"]
+```
+
+| | +12 V | −12 V |
+| --- | --- | --- |
+| Current, from data sheet maxima | 40.2 mA | 38.0 mA |
+| Typical | 28.7 mA | 27.0 mA |
+
+- The resettable fuse holds 160 mA at 20 °C and 120 mA at 50 °C.
+- The diodes in the rails block a reversed power cable.
+- A third SS14 between ground and `VEE` protects a V2164. Its data sheet warns that the chip can be destroyed when +12 V is present and −12 V is missing.
+- The +5 V is a precision reference, because its drift would move the cutoff.

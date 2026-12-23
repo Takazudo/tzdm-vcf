@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-diodes-1n4148w-7-f-leakage",
+      "record_ids": [
+        "rec-diodes-1n4148w-7-f"
+      ],
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-ir-ct",
+        "fact-diodes-1n4148w-7-f-vf"
+      ],
+      "conditions": "The reverse leakage flows through the control pins, 5.5 k or less to GND for a pair of cells. The listed 25 nA lowers the control voltage by about 0.14 mV, or 0.004 dB. The leakage grows with temperature.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

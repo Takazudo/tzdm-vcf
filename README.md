@@ -1,3 +1,18 @@
 # tzdm-vcf
 
-Voltage-controlled filter and amplifier for Takazudo Modular (tzdm), Eurorack 3U. Work in progress.
+Voltage-controlled filter with low-pass, band-pass and high-pass outputs, and a separate voltage-controlled amplifier for the dry signal. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
+
+The circuit is designed and passes its simulated and digital checks. The board and the panel are being designed. Nothing is ordered, built or measured.
+
+- [Documentation source](doc/src/content/docs/project/index.mdx). The site is not published yet ([deployment](circuit/WORKFLOW.md#deployment)).
+- [Shared hardware and tools](hardware/shared/README.md), with the temperature-compensated FREQ control that other modules can copy
+- [Workflow](circuit/WORKFLOW.md)
+
+```sh
+pnpm install
+pnpm dev                       # documentation site
+bash verification/validate.sh  # offline checks
+bash verification/kicad.sh     # KiCad 10.0.9 checks
+python3 hardware/shared/sim/run.py  # simulation: ngspice 42 and numpy, downloads one model
+node verification/browser.mjs  # page screenshots, after pnpm build; needs Playwright
+```

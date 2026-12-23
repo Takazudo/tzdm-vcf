@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-cc0603crnpo9bn4r7",
+      "record_id": "rec-cc0603crnpo9bn4r7",
+      "aliases": {
+        "mpn": [
+          "CC0603CRNPO9BN4R7"
+        ],
+        "lcsc": [
+          "C282071"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "4.7 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603CRNPO9BN4R7 pinout",
+        "review the 4.7 pF C0G capacitor CC0603CRNPO9BN4R7",
+        "audit C282071"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn150",
+      "record_id": "rec-cc0603jrnpo9bn150",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN150"
+        ],
+        "lcsc": [
+          "C107037"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "15 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN150 pinout",
+        "review the 15 pF C0G capacitor CC0603JRNPO9BN150",
+        "audit C107037"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn220",
+      "record_id": "rec-cc0603jrnpo9bn220",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN220"
+        ],
+        "lcsc": [
+          "C105620"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "22 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN220 pinout",
+        "review the 22 pF C0G capacitor CC0603JRNPO9BN220",
+        "audit C105620"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn470",
+      "record_id": "rec-cc0603jrnpo9bn470",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN470"
+        ],
+        "lcsc": [
+          "C105622"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "47 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN470 pinout",
+        "review the 47 pF C0G capacitor CC0603JRNPO9BN470",
+        "audit C105622"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn101",
+      "record_id": "rec-cc0603jrnpo9bn101",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN101"
+        ],
+        "lcsc": [
+          "C14665"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "100 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN101 pinout",
+        "review the 100 pF C0G capacitor CC0603JRNPO9BN101",
+        "audit C14665"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn181",
+      "record_id": "rec-cc0603jrnpo9bn181",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN181"
+        ],
+        "lcsc": [
+          "C107041"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "180 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN181 pinout",
+        "review the 180 pF C0G capacitor CC0603JRNPO9BN181",
+        "audit C107041"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn561",
+      "record_id": "rec-cc0603jrnpo9bn561",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN561"
+        ],
+        "lcsc": [
+          "C107054"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "560 pF C0G capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN561 pinout",
+        "review the 560 pF C0G capacitor CC0603JRNPO9BN561",
+        "audit C107054"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603krx7r9bb104",
+      "record_id": "rec-cc0603krx7r9bb104",
+      "aliases": {
+        "mpn": [
+          "CC0603KRX7R9BB104"
+        ],
+        "lcsc": [
+          "C14663"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "100 nF decoupling capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603KRX7R9BB104 pinout",
+        "review the 100 nF decoupling capacitor CC0603KRX7R9BB104",
+        "audit C14663"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

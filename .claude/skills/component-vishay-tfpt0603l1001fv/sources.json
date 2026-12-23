@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "record_id": "rec-tfpt0603l1001fv",
+      "document_title": "TFPT temperature dependent nickel thin film chip resistor (RTD)",
+      "document_number": "33017",
+      "revision": "15-Apr-2026",
+      "document_date": "2026-04-15",
+      "authoritative_url": "https://www.vishay.com/docs/33017/tfpt.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "2ea08bc915ab34b003851718400b52dd2a5c7e15b94d5dd443df89cb60d6d501",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "1",
+      "locator": "Page 1 table Quick Reference Data and section Application Information; page 2 part number key, dimensions and tests; page 3 resistance against temperature",
+      "evidence_extract": "TFPT0603: 100 ohm to 1 k, 0.5, 1 or 5 %; TCR 4110 +/-400 ppm/K at 25 C; dissipation factor 1.8 mW/K; 75 mW at 70 C; 30 V; 1.55 x 0.80 x 0.45 mm; 250 K/W on FR4; ESD sensitive. R / R25 = 0.959 at 15 C and 1.042 at 35 C."
+    },
+    {
+      "source_id": "src-tfpt0603l1001fv-jlcpcb",
+      "record_id": "rec-tfpt0603l1001fv",
+      "document_title": "JLCPCB part detail C143724",
+      "document_number": "C143724",
+      "revision": "live listing read 2026-12-23",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C143724",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C143724.html",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "91b52277453d06c3b6e75249f341973a43d1de2941aaee26e15e778b9d9c4d9e",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C143724 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Vishay Intertech\", \"componentCode\": \"C143724\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"TFPT0603L1001FV\", \"componentSpecificationEn\": \"0603\", \"overseasStockCount\": 528}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "4a1c01e45be252cda7a65ddf5a6651575a31465edc81a0adea5270bec34faefc",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-tfpt0603l1001fv-project",
+      "record_id": "rec-tfpt0603l1001fv",
+      "document_title": "Filter circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "64c2f27855a27b251b13cec60bd143de1c4701bc",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "cc213df92efe0fe1020c322837f817c6925e47796dfd572d05e75748bb681463",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

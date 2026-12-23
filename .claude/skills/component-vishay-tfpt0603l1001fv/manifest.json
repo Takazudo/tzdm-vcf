@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "skill": "component-vishay-tfpt0603l1001fv",
+  "records": [
+    {
+      "record_id": "rec-tfpt0603l1001fv",
+      "line_id": "line-tfpt0603l1001fv",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "TFPT0603L1001FV",
+      "manufacturer": "Vishay",
+      "lcsc": "C143724",
+      "package": "0603",
+      "source_ids": [
+        "src-tfpt0603l1001fv-ds",
+        "src-tfpt0603l1001fv-jlcpcb",
+        "src-tfpt0603l1001fv-project"
+      ],
+      "fact_ids": [
+        "fact-tfpt0603l1001fv-manufacturer",
+        "fact-tfpt0603l1001fv-orderable-identity",
+        "fact-tfpt0603l1001fv-pinout",
+        "fact-tfpt0603l1001fv-package",
+        "fact-tfpt0603l1001fv-resistance",
+        "fact-tfpt0603l1001fv-temperature-coefficient",
+        "fact-tfpt0603l1001fv-resistance-curve",
+        "fact-tfpt0603l1001fv-self-heating",
+        "fact-tfpt0603l1001fv-ratings",
+        "fact-tfpt0603l1001fv-stability",
+        "fact-tfpt0603l1001fv-lcsc-identity",
+        "fact-tfpt0603l1001fv-application",
+        "fact-tfpt0603l1001fv-procurement",
+        "fact-tfpt0603l1001fv-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-tfpt0603l1001fv-law",
+        "int-tfpt0603l1001fv-heat"
+      ],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

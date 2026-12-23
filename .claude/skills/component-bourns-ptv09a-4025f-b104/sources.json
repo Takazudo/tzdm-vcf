@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-ptv09a-4025f-b104-ds",
+      "record_id": "rec-ptv09a-4025f-b104",
+      "document_title": "PTV09 Series - 9 mm Potentiometer",
+      "document_number": "PTV09",
+      "revision": "REV.70 01/25",
+      "document_date": "2025-01",
+      "authoritative_url": "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-19",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "411cdb6a62e61f9c5bc2df76ed64ee21d7bcfbee035c1ba36beff08c43f28558",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "1 (not printed)",
+      "locator": "Page 1 characteristics, How To Order key and RECOMMENDED PCB LAYOUT (index 0); PTV09A-4 drawing and Shaft Styles F-Type L/F table (index 1); B Series Tapers (index 3)",
+      "evidence_extract": "How To Order: Standard Shaft Length 15 = 15 mm, 20 = 20 mm, 25 = 25 mm, 30 = 30 mm; F = flat type insulated shaft. F-Type table: L 15/20/25/30, F 6/7/12/12 mm, L +/-0.5. PTV09A-4 horizontal/rear mount bushingless: body 10.0, depth 6.0 +/-0.5, shaft dia 6.0 +0.0/-0.1, flat 4.5. Characteristics: 0.05 W, 20 VDC, +/-20 %, -10..+50 C, 280 deg mechanical, 10000 cycles."
+    },
+    {
+      "source_id": "src-ptv09a-4025f-b104-jlcpcb",
+      "record_id": "rec-ptv09a-4025f-b104",
+      "document_title": "JLCPCB part detail C5830005",
+      "document_number": "C5830005",
+      "revision": "live listing read 2026-12-23",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C5830005",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C5830005.html",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "de093aa3f33577cf711ec7458c1aa76ed18656648b0b0b67312db9d07a00b2ce",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C5830005 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"BOURNS\", \"componentCode\": \"C5830005\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"PTV09A-4025F-B104\", \"componentSpecificationEn\": \"Plugin\", \"overseasStockCount\": 59}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "f4d2351976682eb28540c21a21cdd4f9d4acae4e44c8ad46047e1580328ba0eb",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-ptv09a-4025f-b104-project",
+      "record_id": "rec-ptv09a-4025f-b104",
+      "document_title": "Filter circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "64c2f27855a27b251b13cec60bd143de1c4701bc",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "cc213df92efe0fe1020c322837f817c6925e47796dfd572d05e75748bb681463",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

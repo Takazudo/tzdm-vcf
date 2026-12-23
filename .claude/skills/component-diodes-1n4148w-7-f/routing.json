@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-diodes-1n4148w-7-f",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "aliases": {
+        "mpn": [
+          "1N4148W-7-F"
+        ],
+        "lcsc": [
+          "C83528"
+        ],
+        "manufacturer": [
+          "Diodes Incorporated"
+        ],
+        "function": [
+          "servo diode"
+        ]
+      },
+      "positive": [
+        "check 1N4148W-7-F pinout",
+        "review the servo diode 1N4148W-7-F",
+        "audit C83528"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

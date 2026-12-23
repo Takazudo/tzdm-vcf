@@ -1,0 +1,62 @@
+---
+title: "Decisions"
+description: "Accepted choices for the filter and VCA, their reasons, and what changed from the original draft."
+sidebar_position: 1
+---
+
+## Function
+
+| Decision | Reason |
+| --- | --- |
+| GAIN acts on the dry OUT only | Owner's decision |
+| A depth knob from −1 to +1 for every CV | Same behaviour as the other tzdm modules |
+| LP, BP and HP at the same time | The circuit makes all three anyway, and no switch is needed |
+| No separate 1 V/oct jack | FREQ CV at full depth is 1 V per octave. The panel stays at 8HP |
+| No fine tuning knob | An oscillator can be tuned at its own knob. The filter is approximate as an oscillator |
+| DC-coupled from input to outputs | It also filters slow control voltages |
+
+## Circuit
+
+| Decision | Reason |
+| --- | --- |
+| 2164 chips, not the LM13700 of the original | A decibel law is what a cutoff needs. The maker describes this filter in its application note AN701. Little voltage gets into the signal when a CV steps |
+| The linear amplifier of tzdm-mix4 for GAIN and RES | No trimmers, an exact maximum |
+| One trimmer, SCALE | The slope of the chips has no printed tolerance |
+| A nickel resistor against temperature | Without it the pitch would drift by about 22 cents per degree |
+| A soft limiter in the resonance path | The oscillation gets a steady level, and loud inputs do not latch the filter |
+| REF5050 instead of a 5 V regulator | Its drift would move the cutoff |
+
+## Values that the simulation and the data sheets changed
+
+| Part | First value | Now | Reason |
+| --- | --- | --- | --- |
+| Integrator capacitors | 220 pF with 1.2 kΩ | 180 pF with 1.5 kΩ, and 22 pF directly | The op amp loop had only 36 degrees of phase margin |
+| Capacitor at the HP sum | none | 4.7 pF | 38 degrees of phase margin before |
+| Output resistors | 1 kΩ, 0.5 W | 1.5 kΩ, 0.5 W | 1 kΩ would carry 0.55 W if a jack meets a 12 V rail |
+| RES control resistors and dead zone | 46.4 kΩ, 3.32 MΩ | 41.2 kΩ, 499 kΩ | A 10 kΩ pot may keep 500 Ω at its end, and RES at zero must stay at Q 0.5 |
+| Resistor in series with the nickel resistor | 301 Ω | 300 Ω 0.1 % | 301 Ω was not in stock with 0.1 % |
+| Resistors of the FREQ control and the filter core | 1 % | 0.1 % | They move the cutoff and the resonance |
+
+## Form
+
+| Decision | Reason |
+| --- | --- |
+| 3U, 8HP, one board | Three rows of one jack and two knobs, and five jacks below. At 6HP the knobs would be only about 2 mm apart |
+| Shrouded power header | The board has room, and a shroud stops a shifted cable |
+| Jacks left, knobs right | Hanging cables stay off the knobs |
+| 2164 chips soldered by hand | Neither version was in JLCPCB stock |
+| Jack pad drills carried over unchanged | They wait for one jack measurement that applies to all tzdm modules |
+| Mechanical panel without artwork | The panel design is planned separately, across several modules |
+
+## What changed from the original draft
+
+The function comes from the filter in [zudo-osc-hole-field](https://github.com/Takazudo/zudo-osc-hole-field/blob/f0d2a768dd39ee04a81b7d758b6b84bf25c6390f/doc/src/content/docs/architecture/osc-block-vcf.mdx), a paused design that was never built. None of its circuit is used.
+
+| Original | Here |
+| --- | --- |
+| LM13700 cells and an exponential converter with transistors | 2164 cells, which are exponential by themselves |
+| Signals reduced to 1/501 before each cell, so more noise | Signals at full level |
+| Several trimmers for offset, resonance and cutoff | One trimmer, SCALE |
+| No temperature compensation of the cutoff slope | A nickel resistor beside the chip |
+| Level lamps at the jacks and protection switches at the inputs | No lamps; the input resistors limit the current |
+| Three filters inside one large instrument | One separate module |

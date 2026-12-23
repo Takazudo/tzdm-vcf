@@ -543,7 +543,7 @@ def mutate() -> int:
     # The same rules on edited schematic files, to prove that the KiCad export path reaches them.
     files = {
         'a schematic with an open net': (r'summing node RES', 'resonance', '(label "SR"', '(label "OPEN"'),
-        'a schematic with another resistor': (r'differ from the inventory', 'core', '"RC1206FR-7W1KL"', '"RC0603FR-0710KL"'),
+        'a schematic with another resistor': (r'differ from the inventory', 'core', '"RC1206FR-7W1K5L"', '"RC0603FR-0710KL"'),
     }
     for label, (pattern, sheet, old, new) in files.items():
         with tempfile.TemporaryDirectory() as d:

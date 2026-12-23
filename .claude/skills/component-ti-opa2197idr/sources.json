@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-opa2197idr-ds",
+      "record_id": "rec-opa2197idr",
+      "document_title": "OPAx197 36-V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifiers",
+      "document_number": "SBOS737C",
+      "revision": "C",
+      "document_date": "March 2018",
+      "authoritative_url": "https://www.ti.com/lit/ds/symlink/opa2197.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "27653a7d5e965cbb2d23f7998919ebd774efd5cd3e126b8f0881469ae91166fd",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 3,
+      "printed_page_label": "4",
+      "locator": "Section 5 Pin Configuration and Functions, table Pin Functions: OPA2197 and OPA4197, OPA2197 column",
+      "evidence_extract": "The OPA2197 download has the same bytes as the OPA4197 one: both are SBOS737C. OPA2197 D pins: OUT A 1, -IN A 2, +IN A 3, V- 4, +IN B 5, -IN B 6, OUT B 7, V+ 8."
+    },
+    {
+      "source_id": "src-opa2197idr-jlcpcb",
+      "record_id": "rec-opa2197idr",
+      "document_title": "JLCPCB part detail C139363",
+      "document_number": "C139363",
+      "revision": "live listing read 2026-12-23",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C139363",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C139363.html",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "8c7998fa94d3f4fb867ffdd4524ee53117de30a93e4b0458306547d22a98dfee",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C139363 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Texas Instruments\", \"componentCode\": \"C139363\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"OPA2197IDR\", \"componentSpecificationEn\": \"SOIC-8\", \"overseasStockCount\": 167}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "f06647554bbaed1a21bf92b4b6a2991ea938feb6a75a1f907feb0ffc83f6e985",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-opa2197idr-project",
+      "record_id": "rec-opa2197idr",
+      "document_title": "Filter circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "64c2f27855a27b251b13cec60bd143de1c4701bc",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "cc213df92efe0fe1020c322837f817c6925e47796dfd572d05e75748bb681463",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

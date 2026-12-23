@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-tc33x-2-103e-manufacturer",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "PROJECT_STATE",
+      "value": "Bourns",
+      "unit": "NONE",
+      "conditions": "Exact manufacturer identity; manufacturer capitalization normalized to existing project convention.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-identity",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "PROJECT_STATE",
+      "value": {
+        "manufacturer": "Bourns",
+        "mpn": "TC33X-2-103E",
+        "package": "3 mm SMD"
+      },
+      "unit": "NONE",
+      "conditions": "Built from the How To Order key and the standard resistance table; not land-pattern approval.",
+      "locator": "Resistance table and ordering section, physical page index 1",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-nominal",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": 10000,
+      "unit": "ohm",
+      "conditions": "Total resistance +/-25 %. Absolute minimum resistance 2 % max of total. Contact resistance variation 5 % max.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-power",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "THERMAL_SOA",
+      "value": 0.15,
+      "unit": "W",
+      "conditions": "0.15W at70C,50VDC maximum; partial-track/rheostat dissipation and installed temperature require application review.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-tcr",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": 250,
+      "unit": "ppm/degC",
+      "conditions": "±250ppm/C per family data; not pitch-accuracy acceptance.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-body",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "PROJECT_STATE",
+      "value": {
+        "width": 3.6,
+        "length": 3.8,
+        "height": 1.2,
+        "general_tolerance": 0.3
+      },
+      "unit": "mm",
+      "conditions": "TC33X-2 drawing dimensions; tool/assembled envelope not included.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-pinout",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "PROJECT_STATE",
+      "value": "1=CCW,2=WIPER,3=CW, each maps to same numbered footprint pad.",
+      "unit": "NONE",
+      "conditions": "Manufacturer terminal diagram. The rheostat positions join the wiper to one end, as listed in the pin map.",
+      "locator": "Physical page0 Electrical/Physical characteristics and TC33X-2 drawing; physical page1 resistance table and ordering",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-operating-temperature",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-datasheet",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "minimum": -40,
+        "maximum": 100
+      },
+      "unit": "degC",
+      "conditions": "Printed for the TC33 series under Environmental Characteristics.",
+      "locator": "Section Environmental Characteristics, row Temperature Range, physical page 0 (no printed page label)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-lcsc-identity",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C719176",
+        "manufacturer": "Bourns",
+        "mpn": "TC33X-2-103E",
+        "variant": "listed model TC33X-2-103E, brand BOURNS, package SMD-3P,3.8x3.6mm; JLCPCB library Extended; stock 17652 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C719176 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-application",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-project",
+      "class": "PROJECT_STATE",
+      "value": "SCALE, a series resistor in the FREQ CV path. Clockwise makes it smaller and gives more octaves per volt. Placed as tzdm-vcf-3u: RV7.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-procurement",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C719176: 1 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tc33x-2-103e-mechanical-fit",
+      "record_id": "rec-tc33x-2-103e",
+      "source_id": "src-tc33x-2-103e-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

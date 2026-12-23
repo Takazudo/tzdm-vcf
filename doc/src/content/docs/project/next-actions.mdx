@@ -1,0 +1,40 @@
+---
+title: "Next actions"
+description: "What is done, what is open, and what holds a prototype order."
+sidebar_position: 5
+---
+
+## The circuit is done, the board is next
+
+| Step | State |
+| --- | --- |
+| [Circuit, netlist checks, simulation, parts evidence](https://github.com/Takazudo/tzdm-vcf/issues/2) | Done |
+| [Board, panel and 3D model](https://github.com/Takazudo/tzdm-vcf/issues/3) | Next |
+| [Viewer, parts list, complete documentation](https://github.com/Takazudo/tzdm-vcf/issues/4) | After the board |
+
+The [build epic](https://github.com/Takazudo/tzdm-vcf/issues/1) has the record. This site is not live yet: the owner has the settings for all tzdm modules made together.
+
+## Holds before any prototype order
+
+| Hold | Settled by |
+| --- | --- |
+| Jack pad drills are held: the drawing callouts are not proven terminal sizes | Measure jacks from the fitted lot on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
+| Jack nut, washer, plug and knob sizes have no source | Measure the supplied hardware |
+| WQP518MA has no adopted order code | Choose a supplier and an exact orderable string |
+| The 2164 chips are not in JLCPCB stock | Buy two SSI2164 for each module and solder them by hand |
+| The side of the header key against pin 1 | Compare one header with a real cable |
+| The BAV99 and fuse data sheets were read from distributor copies only | Read the originals |
+
+## Bench checks on the first board
+
+- Tracking over FREQ CV, and the real slope of the chips
+- Drift of the pitch from switching on until it is warm, and with a warmer case
+- DC at LP, BP and HP at the lowest cutoffs. The makers list the offset of the 2164 only at full gain
+- Level and sound of the oscillation, and of a loud input at high resonance
+- How much of a FREQ, RES or GAIN voltage step gets into the outputs
+- Noise, hum, crosstalk between OUT and the filter
+- Behaviour at power-on and power-off, and with only one rail present
+
+## Later work
+
+- Panel artwork.

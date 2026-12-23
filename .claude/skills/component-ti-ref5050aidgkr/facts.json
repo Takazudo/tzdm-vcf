@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-ref5050aidgkr-manufacturer",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "PROJECT_STATE",
+      "value": "Texas Instruments",
+      "unit": "NONE",
+      "conditions": "Manufacturer.",
+      "locator": "src-ref5050aidgkr-ds title block, physical PDF index 0, printed 1",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-orderable-identity",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "REF5050AIDGKR",
+        "package": "VSSOP (DGK) 8",
+        "packing": "2500 LARGE T&R",
+        "grade": "AI = standard grade"
+      },
+      "unit": "NONE",
+      "conditions": "Exact orderable row.",
+      "locator": "Package option addendum row REF5050AIDGKR, physical PDF index 38; device comparison table REF50xxAI Standard row, physical PDF index 2",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-pinout",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "PROJECT_STATE",
+      "value": "DNC 1; VIN 2; TEMP 3; GND 4; TRIM/NR 5; VOUT 6; NC 7; DNC 8 (same for SOIC and VSSOP)",
+      "unit": "NONE",
+      "conditions": "REF50xxAI. The library symbol is copied from the OSC REF5050AIDR (SOIC) symbol; Figure 5-1 shows the DGK pin map is identical.",
+      "locator": "Figure 5-1 and Table 5-1 Pin Functions, physical PDF index 3, printed 4",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-vin-absolute",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": 18,
+      "unit": "V",
+      "conditions": "REF50xxI/AI VIN -0.3..18 V; VOUT -0.3..5.5 V.",
+      "locator": "Section 6.1 Absolute Maximum Ratings, Input voltage row note (2), physical PDF index 4, printed 5",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-vin-recommended",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "min": "VOUT + 0.2 V",
+        "max_V": 18
+      },
+      "unit": "V",
+      "conditions": "REF50xxI/AI; IOUT -10..10 mA; TA -40..125 C.",
+      "locator": "Section 6.3 Recommended Operating Conditions, VIN and IOUT rows, physical PDF index 4, printed 5",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-accuracy-drift",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "initial_pct": 0.1,
+        "drift_max_ppm_per_C": 8,
+        "vout_V": 5.0
+      },
+      "unit": "% / ppm/C / V",
+      "conditions": "Standard grade (AI), TA = 25 C for accuracy; -40..125 C drift.",
+      "locator": "Section 6.5 Electrical Characteristics REF50xxI and REF50xxAI, Initial Accuracy Standard Grade and dVOUT/dT Standard grade rows, physical PDF index 6, printed 7",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-regulation",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "line_max_ppm_per_V": 3,
+        "load_max_ppm_per_mA": 30,
+        "isc_typ_mA": 25
+      },
+      "unit": "ppm",
+      "conditions": "TA = 25 C; load -10..10 mA at VIN = VOUT + 0.75 V.",
+      "locator": "Section 6.5 table, LINE/LOAD REGULATION and SHORT-CIRCUIT rows, physical PDF index 6, printed 7",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-quiescent",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "max_25C_mA": 1.0,
+        "max_full_mA": 1.2
+      },
+      "unit": "mA",
+      "conditions": "REF50xxI/AI.",
+      "locator": "Section 6.5 (continued) POWER SUPPLY Quiescent current row, physical PDF index 7, printed 8",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-output-cap",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "CL_uF": "1 to 50",
+        "ESR_max_ohm": 1.5,
+        "ESR_low_noise_ohm": "1 to 1.5",
+        "bypass_uF": "1 to 10",
+        "NR_1uF_corner_Hz": "10 to 20"
+      },
+      "unit": "uF / ohm",
+      "conditions": "REF50xxI/AI basic connection.",
+      "locator": "Section 8.4.1 Basic Connections text and Figure 8-6, and Section 8.3.6 TRIM/NR text, physical PDF index 25, printed 26",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-thermal-dgk",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "THERMAL_SOA",
+      "value": 160.9,
+      "unit": "C/W",
+      "conditions": "RthetaJA DGK 8 pins.",
+      "locator": "Section 6.4 Thermal Information table, DGK column, physical PDF index 5, printed 6",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-package-land",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "body_mm": "2.9-3.1 x 2.9-3.1",
+        "height_max_mm": 1.1,
+        "span_mm": "4.75-5.05",
+        "ti_land": "8x 1.4 x 0.45, (4.4) row dim",
+        "kicad_land": "MSOP-8_3x3mm_P0.65mm 1.625 x 0.4 at +/-2.1125"
+      },
+      "unit": "mm",
+      "conditions": "DGK0008A 4214862/A; no exposed pad.",
+      "locator": "Package outline DGK0008A and Example board layout figures, physical PDF index 48-49",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-lcsc-identity",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C194571",
+        "manufacturer": "Texas Instruments",
+        "mpn": "REF5050AIDGKR",
+        "variant": "listed model REF5050AIDGKR, brand Texas Instruments, package VSSOP-8-0.65mm; JLCPCB library Extended; stock 170 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C194571 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-application",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-project",
+      "class": "PROJECT_STATE",
+      "value": "U7 feeds the three knobs, both reference cells through the -5 V inverter, and the constant part of the FREQ sum. FREQ covers ten octaves in 5 V, so a drift of the supply would be heard as pitch. Placed as tzdm-vcf-3u: U7.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-procurement",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C194571: 1 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ref5050aidgkr-mechanical-fit",
+      "record_id": "rec-ref5050aidgkr",
+      "source_id": "src-ref5050aidgkr-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "component-soundsemi-ssi2164s-tu",
+  "records": [
+    {
+      "record_id": "rec-ssi2164s-tu",
+      "line_id": "line-ssi2164s-tu",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "SSI2164S-TU",
+      "manufacturer": "Sound Semiconductor",
+      "lcsc": "",
+      "package": "16-lead SOP, 150 mil",
+      "source_ids": [
+        "src-ssi2164s-tu-ds",
+        "src-ssi2164s-tu-project"
+      ],
+      "fact_ids": [
+        "fact-ssi2164s-tu-manufacturer",
+        "fact-ssi2164s-tu-orderable-identity",
+        "fact-ssi2164s-tu-pinout",
+        "fact-ssi2164s-tu-package",
+        "fact-ssi2164s-tu-supply-absolute",
+        "fact-ssi2164s-tu-supply-recommended",
+        "fact-ssi2164s-tu-supply-current",
+        "fact-ssi2164s-tu-control-pin",
+        "fact-ssi2164s-tu-control-impedance",
+        "fact-ssi2164s-tu-gain-law",
+        "fact-ssi2164s-tu-gain-accuracy",
+        "fact-ssi2164s-tu-attenuation",
+        "fact-ssi2164s-tu-feedthrough",
+        "fact-ssi2164s-tu-input-output-current",
+        "fact-ssi2164s-tu-input-network",
+        "fact-ssi2164s-tu-unused-cells",
+        "fact-ssi2164s-tu-power-up",
+        "fact-ssi2164s-tu-application",
+        "fact-ssi2164s-tu-procurement",
+        "fact-ssi2164s-tu-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-ssi2164s-tu-offset",
+        "int-ssi2164s-tu-limit",
+        "int-ssi2164s-tu-closed",
+        "int-ssi2164s-tu-slope",
+        "int-ssi2164s-tu-power-up"
+      ],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

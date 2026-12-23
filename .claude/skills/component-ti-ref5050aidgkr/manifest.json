@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "skill": "component-ti-ref5050aidgkr",
+  "records": [
+    {
+      "record_id": "rec-ref5050aidgkr",
+      "line_id": "line-ref5050aidgkr",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "REF5050AIDGKR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C194571",
+      "package": "VSSOP-8 (DGK)",
+      "source_ids": [
+        "src-ref5050aidgkr-ds",
+        "src-ref5050aidgkr-jlcpcb",
+        "src-ref5050aidgkr-project"
+      ],
+      "fact_ids": [
+        "fact-ref5050aidgkr-manufacturer",
+        "fact-ref5050aidgkr-orderable-identity",
+        "fact-ref5050aidgkr-pinout",
+        "fact-ref5050aidgkr-vin-absolute",
+        "fact-ref5050aidgkr-vin-recommended",
+        "fact-ref5050aidgkr-accuracy-drift",
+        "fact-ref5050aidgkr-regulation",
+        "fact-ref5050aidgkr-quiescent",
+        "fact-ref5050aidgkr-output-cap",
+        "fact-ref5050aidgkr-thermal-dgk",
+        "fact-ref5050aidgkr-package-land",
+        "fact-ref5050aidgkr-lcsc-identity",
+        "fact-ref5050aidgkr-application",
+        "fact-ref5050aidgkr-procurement",
+        "fact-ref5050aidgkr-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-ref5050aidgkr-output-capacitor",
+        "int-ref5050aidgkr-load"
+      ],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

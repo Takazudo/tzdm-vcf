@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-tc33x-2-103e",
+      "record_id": "rec-tc33x-2-103e",
+      "aliases": {
+        "mpn": [
+          "TC33X-2-103E"
+        ],
+        "lcsc": [
+          "C719176"
+        ],
+        "manufacturer": [
+          "Bourns"
+        ],
+        "function": [
+          "10 k SCALE trimmer"
+        ]
+      },
+      "positive": [
+        "check TC33X-2-103E pinout",
+        "review the 10 k SCALE trimmer TC33X-2-103E",
+        "audit C719176"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

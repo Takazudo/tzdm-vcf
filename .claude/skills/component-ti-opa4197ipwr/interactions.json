@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-opa4197ipwr-capacitive-load",
+      "record_ids": [
+        "rec-opa4197ipwr"
+      ],
+      "fact_ids": [
+        "fact-opa4197ipwr-output-swing"
+      ],
+      "conditions": "OUT takes its DC feedback from the jack, behind 1.5 k. LP, BP and HP have 1.5 k in series, outside their loops. The simulated phase margins with cables up to 10 nF are in hardware/shared/sim/results.json.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

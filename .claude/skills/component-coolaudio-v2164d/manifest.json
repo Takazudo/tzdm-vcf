@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "skill": "component-coolaudio-v2164d",
+  "records": [
+    {
+      "record_id": "rec-v2164d",
+      "line_id": null,
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "V2164D",
+      "manufacturer": "CoolAudio",
+      "lcsc": "C7558095",
+      "package": "16-pin SOIC",
+      "candidate_id": "candidate-v2164d",
+      "source_ids": [
+        "src-v2164d-ds",
+        "src-v2164d-jlcpcb",
+        "src-v2164d-project"
+      ],
+      "fact_ids": [
+        "fact-v2164d-manufacturer",
+        "fact-v2164d-orderable-identity",
+        "fact-v2164d-pinout",
+        "fact-v2164d-package",
+        "fact-v2164d-supply-absolute",
+        "fact-v2164d-supply-recommended",
+        "fact-v2164d-supply-current",
+        "fact-v2164d-control-impedance",
+        "fact-v2164d-feedthrough",
+        "fact-v2164d-input-output-current",
+        "fact-v2164d-gain-law",
+        "fact-v2164d-lcsc-identity",
+        "fact-v2164d-application",
+        "fact-v2164d-procurement",
+        "fact-v2164d-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-v2164d-power-up"
+      ],
+      "open_domains": [
+        "exact orderable identity",
+        "pinout",
+        "package and land",
+        "electrical limits",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

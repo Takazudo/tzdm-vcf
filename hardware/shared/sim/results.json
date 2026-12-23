@@ -1,5 +1,5 @@
 {
- "circuit_sha256": "02205cbae450b8fc18bbf0bb879ea1b273df595fd090e061060e4438199e4928",
+ "circuit_sha256": "34fe243bb750518b51a70f4b93eb2c794f89eacd1f1558ffa959cf9274034344",
  "models": [
   {
    "part": "OPA4197IPWR and OPA2197IDR (the model covers OPAx197)",
@@ -670,7 +670,7 @@
      27.0
     ],
     "fuse and Schottky at the highest fuse resistance, V": 0.53,
-    "note": "without signal and load current; each shorted output adds up to 12 mA to one rail"
+    "note": "without signal and load current; each shorted output adds up to 8 mA to one rail"
    }
   }
  }

@@ -1,0 +1,59 @@
+---
+title: "Linear 2164 amplifier"
+description: "The GAIN and RES amplifiers: straight-line law, exact stop at the maximum, no trimmers. Values, simulated results and weaknesses."
+sidebar_position: 2
+---
+
+GAIN and RES use the same circuit. It comes from [tzdm-mix4](https://github.com/Takazudo/tzdm-mix4/blob/206954c946e6b12f65245ddc3a856bcd42a0e29d/doc/src/content/docs/architecture/linear-amplifier.mdx), whose page explains it in full and lists the files to copy.
+
+**It is simulated, not built.** The results below belong to the values of this module.
+
+## One cell measures, its twin does the work
+
+```mermaid
+flowchart TB
+  C["Knob and CV, one resistor each"] --> S["Node S, held at 0 V"]
+  R["−5 V through 51 kΩ"] --> X["Reference cell"] --> S
+  S --> Q["Servo op amp"] --> D["Diode, 4.7 kΩ"] --> VC["Control voltage VC"]
+  VC --> X
+  VC --> Y["Audio cell"]
+  I["Signal, 51 kΩ"] --> Y --> O["Current output"]
+```
+
+The servo turns the reference cell until its current equals what knob and CV ask for. The audio cell is on the same chip and gets the same control voltage, so it has the same gain. The decibel law and its change with temperature cancel.
+
+The diode lets the servo push VC up only. At 0 V both cells are at their maximum, and that is the exact upper limit. A negative sum closes the cells: that is silence, or no resonance.
+
+## GAIN and RES differ in two resistors
+
+| | GAIN | RES |
+| --- | --- | --- |
+| Signal | The inverted input | BP |
+| Pot | 100 kΩ | 10 kΩ, with 5.6 kΩ from the wiper to +5 V to spread the upper range |
+| Control resistors | 46.4 kΩ | 41.2 kΩ |
+| Dead zone at zero | 3.32 MΩ | 499 kΩ, because a 10 kΩ pot may keep up to 500 Ω at its end |
+| At full | Gain 1 | g 2.10 to 2.28 over tolerances; oscillation starts above 2 |
+
+## Results
+
+| Gate | Result |
+| --- | --- |
+| Error of the law, equal parts | below 0.001 % of full scale |
+| GAIN with 1 % resistors and typical matching, worst case | 2.1 % of full scale |
+| GAIN at the limit, over tolerances | 1.000 to 1.025 (SSI2164), 0.971 to 0.990 (V2164) |
+| OUT with GAIN at zero | −97.6 dB; the model itself stops at −100 dB |
+| Phase margin of both servos, worst of 96 cases | 69 degrees |
+| GAIN CV step over the full range, 90 % settled | 24 µs or less |
+| Slow ramp from silence | follows after 0.44 ms, first jump 1.7 % |
+
+## Known weaknesses
+
+- **It starts late from silence.** A slow opening starts about 0.4 ms late.
+- **Offset current.** The makers list 150 nA (SSI2164) and 50 nA (V2164) as typical, without a limit. At OUT that is 7.5 or 2.5 mV.
+- **High VC with the SSI2164.** VC reaches 5.9 V when closed. This is inside the rating of the pin, but the maker draws its curves only up to 3.3 V.
+- **The matching decides the accuracy.** Both cells of an amplifier must be in one chip.
+- **No maker's model.** The simulation uses a model written from data sheet figures.
+
+## A V2164 fits without other changes
+
+The V2164D has the same pins and package. Every gate runs with both chips. Fit the same type in both places, and fit the diode from ground to the −12 V rail, which the V2164 needs.

@@ -1,0 +1,91 @@
+---
+title: "Verification"
+description: "Which digital checks exist, what they prove, and the physical checks that have not been run."
+sidebar_position: 1
+---
+
+All results are checks on committed files and simulations. There are no bench measurements and no fit results.
+
+## The circuit meets all simulation limits
+
+`python3 hardware/shared/sim/run.py` simulates the circuit in ngspice 42, with the figures of the SSI2164 and of the V2164. "Reported" means that the brief set no limit.
+
+### Filter
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Range of FREQ without CV | 20 Hz or less to 17 kHz or more | 19.6 Hz to 17.8 kHz (SSI2164), 18.9 Hz to 17.3 kHz (V2164) |
+| Slopes of LP and HP | 11 to 12.5 dB per octave | 11.6 to 11.8 |
+| RES at zero, with tolerances | Q 0.45 to 0.55 | 0.50 to 0.53 |
+| RES at full, 12 worst cases, 5 to 45 °C | oscillates and starts by itself, g 2.03 to 2.35 | starts from 1 mV in every case, g 2.10 to 2.28 |
+| Where oscillation starts on the knob | 75 to 97 % of the travel | 79 to 85 % |
+| Level and distortion of the oscillation | 3.5 to 6.5 V peak, 5 % or less | 4.56 to 5.22 V, 2.5 % |
+| Peak at RES 0.7 from 50 Hz to 15 kHz | changes by 2 dB or less | 1.6 dB |
+| 10 V at the input at full RES | no latch-up, recovers within 20 cycles | back to its normal oscillation |
+
+### Tuning
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Tracking of the oscillation after SCALE is set | 10 cents from 55 Hz to 7 kHz, 40 cents at 14 kHz | 3.5 cents |
+| Range of SCALE | 30 to 34 mV per dB | 29.9 to 34.1 |
+| Drift at 440 Hz, 15 to 35 °C | 1 cent per degree or less | 0.4 |
+| CV far above the range | `VCF` within 2 mV of 0 V | 0.05 mV |
+| Recovery from a CV far below the range | 1 ms | 19 µs |
+
+### GAIN and OUT
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Effect of GAIN on LP, BP and HP | 0.01 dB or less | 0.0002 dB |
+| OUT with GAIN at zero | 80 dB down or more | 97.6 dB |
+| Gain at the maximum, with tolerances | 0.97 to 1.03 | 0.971 to 1.025 |
+| CV steps over the full range | 90 % within 100 µs | 24 µs |
+| OUT at 20 kHz | within 1 dB | −0.7 dB |
+
+### Whole circuit
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Phase margin of both servos, 96 cases | 45 degrees or more | 69 degrees |
+| Phase margin of every other op amp, outputs with 0 to 10 nF | 45 degrees or more | 59 degrees |
+| DC at LP, BP and HP, typical offsets | reported | 4.5 mV (SSI2164), 1.5 mV (V2164), if the offset current falls with the gain |
+| Noise at LP, RES at zero and at Q 10 | reported | 219 µV and 413 µV RMS, cautious count |
+| Noise at OUT, GAIN at full | reported | 30 µV RMS |
+| An output against a 12 V rail | output resistor below 0.5 W | 0.36 W |
+| ±12 V on every input, module on or off | inside the ratings of all pins | 1.2 mA into an op amp, 0.41 mA into a cell |
+| Supply current, from data sheet maxima | 70 mA or less | 40.2 mA and 38.0 mA |
+
+## What the simulation does not cover
+
+- **The 2164 model is ours.** No maker's model was used. It is written from data sheet figures.
+- **Tracking depends on the bandwidth of the cells.** With 250 kHz instead of the typical 500 kHz, the error at 14 kHz grows to 42 cents and the resonance peak changes by 4.7 dB instead of 1.6.
+- **The offset current at low gain is not published.** Each nanoampere that stays at the lowest cutoff moves LP, BP and HP by 40 mV.
+- **The chip is taken as 20 K warmer than the board,** at all times. Warming up and draughts are not covered.
+- **The op amps are a simple 10 MHz model**, except the amplifier under test in the phase margin checks, which uses the model of Texas Instruments.
+- **Start-up is idealised.** The models work at any supply voltage.
+
+`sim/plots.py` draws the curves on the [architecture](/docs/architecture/) pages from the same circuit. `run.py --check` confirms offline that the recorded results belong to the current circuit.
+
+## The schematics pass their checks
+
+`bash verification/kicad.sh` runs with KiCad 10.0.9:
+
+| Check | What it proves |
+| --- | --- |
+| Library and schematic regeneration | Committed files match their generators exactly |
+| Electrical rules | No finding |
+| Netlist | The whole circuit is traced from the jacks and the header by data sheet pin numbers, with every value, sign, diode direction, pot direction, supply and unused pin |
+
+77 deliberately broken copies must be rejected, such as swapped inputs of the sum, integrators in two chips, a reversed limiter diode, or feedback of the FREQ amplifier taken before the diode.
+
+`bash verification/validate.sh` checks the simulation record, component evidence, generated pages, links and what the site publishes. It needs no KiCad.
+
+## Physical checks: NOT RUN
+
+| Check | Reason |
+| --- | --- |
+| Tracking, drift, warm-up, DC, oscillation, noise, supply current, power-on | No board exists |
+| Slope, bandwidth and matching of the cells in real chips | No chip measured |
+| Jack terminal fit in the held drills | No jack measured yet; use the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
+| Board, panel, knob and power cable fit | No board exists |

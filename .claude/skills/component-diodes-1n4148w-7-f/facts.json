@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-manufacturer",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "PROJECT_STATE",
+      "value": "Diodes Incorporated",
+      "unit": "NONE",
+      "conditions": "Exact orderable 1N4148W-7-F in the manufacturer ordering table",
+      "locator": "Page 1 (index 0) Ordering Information table and page footer (www.diodes.com)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-orderable-identity",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "1N4148W-7-F",
+        "package": "SOD123",
+        "packing": "3,000 tape and reel"
+      },
+      "unit": "NONE",
+      "conditions": "Commercial grade; 1N4148WQ-7-F is the automotive variant and -N suffixes fix the fab site",
+      "locator": "Page 1 (index 0) Ordering Information table row 1N4148W-7-F; Marking Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-limits",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "VRRM_VRWM_VR_V": 100,
+        "VR_RMS_V": 71,
+        "IFM_mA": 300,
+        "IFSM_A_1us": 2.0,
+        "IFSM_A_1s": 1.0,
+        "PD_mW": 400,
+        "RthJA_C_per_W": 315,
+        "TJ_C": "-55..+150"
+      },
+      "unit": "V / mA / A / mW / C/W / C",
+      "conditions": "TA = 25 C; PD and RthJA for 2 in x 2 in pads with 3 oz copper (Note 5), not this board",
+      "locator": "Page 2 (index 1) Maximum Ratings and Thermal Characteristics tables",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-vf",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "1mA_V": 0.715,
+        "10mA_V": 0.855,
+        "50mA_V": 1.0,
+        "150mA_V": 1.25
+      },
+      "unit": "V max",
+      "conditions": "TA = 25 C, short pulse; no guaranteed VF below 1 mA (bridge runs near 0.5 mA)",
+      "locator": "Page 2 (index 1) Electrical Characteristics table, Forward Voltage rows",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-ir-ct",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "IR_max_nA_20V_25C": 25,
+        "IR_max_uA_75V_25C": 1.0,
+        "IR_max_uA_25V_150C": 30,
+        "IR_max_uA_75V_150C": 50,
+        "CT_max_pF_0V_1MHz": 2.0,
+        "trr_max_ns": 4.0,
+        "VBR_min_V_1uA": 100
+      },
+      "unit": "nA / uA / pF / ns / V",
+      "conditions": "As stated per row, TA = 25 C unless shown",
+      "locator": "Page 2 (index 1) Electrical Characteristics table, Reverse Breakdown, Peak Reverse Current, Total Capacitance and trr rows",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-pinout",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "PROJECT_STATE",
+      "value": "Cathode band marks the cathode; the project SOD-123 land and symbol use pin 1 = cathode, pin 2 = anode",
+      "unit": "NONE",
+      "conditions": "Polarity from the Mechanical Data row; pad numbering is the project convention already used by the fitted 1N4148W",
+      "locator": "Page 1 (index 0) Mechanical Data row Polarity: Cathode Band",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-package-land",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "body_E_mm": "2.55-2.85",
+        "body_D_mm": "1.40-1.70",
+        "span_He_mm": "3.55-3.85",
+        "height_A_mm": "1.00-1.35",
+        "lead_b_mm": "0.52-0.62",
+        "lead_L_mm": "0.25-0.40",
+        "suggested_pad_X_mm": 0.9,
+        "suggested_X1_mm": 4.05,
+        "suggested_pad_Y_mm": 0.95,
+        "project_land": "tzdm-vcf:SOD-123 pads 0.90 x 1.20 at +/-1.65 mm (outer span 4.20, inner gap 2.40)"
+      },
+      "unit": "mm",
+      "conditions": "Same SOD123 outline as the fitted 1N4148W. The project pad is the same 0.90 mm long and 0.25 mm wider; its centres sit 0.075 mm further out than Diodes suggest. Worst-case leads (toe 1.925, heel 1.375 mm from centre) land fully on the project pads (1.20-2.10 mm). Solder-joint quality stays a bench item.",
+      "locator": "Page 4 (index 3) SOD123 Package Outline Dimensions table and Suggested Pad Layout table",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-lcsc-identity",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C83528",
+        "manufacturer": "Diodes Incorporated",
+        "mpn": "1N4148W-7-F",
+        "variant": "listed model 1N4148W-7-F, brand Diodes Incorporated, package SOD-123; JLCPCB library Extended; stock 552966 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C83528 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-application",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-project",
+      "class": "PROJECT_STATE",
+      "value": "One in each of the three control paths: FREQ, RES and GAIN. The op amp pushes the control voltage up through this diode. Below zero the diode blocks, the control pins rest at 0 V, and cutoff and gain stop at their highest value. Placed as tzdm-vcf-3u: D201, D301, D401.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-procurement",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C83528: 3 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-diodes-1n4148w-7-f-mechanical-fit",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "source_id": "src-diodes-1n4148w-7-f-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}
