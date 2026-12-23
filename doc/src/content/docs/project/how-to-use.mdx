@@ -28,6 +28,7 @@ sidebar_position: 2
 | A smoother control voltage | The CV into IN, take LP | FREQ and RES fully left |
 
 - 5 V at full depth covers the whole range of RES and GAIN, and five octaves of FREQ. A CV beyond the range does no harm.
+- **With ENV of [tzdm-ar](https://github.com/Takazudo/tzdm-ar) into GAIN CV or RES CV, set the CV depth to about 80 % of its travel**, with the GAIN or RES knob fully left. ENV reaches 8 V, so at full depth its top is cut flat. For GAIN, the [simulation of both modules together](https://tzdm.zudolab.dev/docs/verification/signals/) shows this.
 - The controls add up: GAIN = knob + depth × CV, limited to 0 and 1. RES works the same way.
 - GAIN follows its voltage in a straight line. An envelope with an exponential decay sounds natural that way.
 
