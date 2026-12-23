@@ -81,6 +81,12 @@ All results are checks on committed files and simulations. There are no bench me
 
 `bash verification/validate.sh` checks the simulation record, component evidence, generated pages, links and what the site publishes. It needs no KiCad.
 
+## The board and the panel pass their checks
+
+`verification/kicad.sh` also rebuilds the board and compares every file, runs the design rules with schematic parity, and traces the copper without trusting net names. `verification/validate.sh` reads the positions back from the KiCad files and checks clearances, tolerances, knob directions and the quiet nets. Together they reject 63 deliberate faults. The [board page](/docs/project/tzdm-vcf-3u/) lists the results.
+
+The simulation was repeated with the capacitance of the finished tracks. Tracking, resonance and phase margins stay inside their limits.
+
 ## Physical checks: NOT RUN
 
 | Check | Reason |

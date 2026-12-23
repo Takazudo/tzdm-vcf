@@ -1,0 +1,137 @@
+---
+title: "tzdm-vcf-3u"
+description: "Eurorack 3U, 8HP filter and VCA: size, layout, nets, power cable, checks and holds."
+sidebar_position: 4
+---
+
+Eurorack 3U filter with LP, BP and HP outputs and an amplifier for the dry signal. **Physical hold:** nothing is ordered, built or measured.
+
+## It fits 8HP on one two-layer board
+
+| Item | Value |
+| --- | --- |
+| Panel | 40.30 × 128.50 mm (8HP), drawn 1.6 mm thick |
+| Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm |
+| Parts | 134: eight jacks and six potentiometers on the front, everything else on the rear |
+| Control rows | FREQ, RES, GAIN, 20.00 mm apart: CV jack, knob, CV depth knob |
+| Lower rows | IN and OUT; then LP, BP and HP |
+| Depth behind the panel | 28.7 mm to the top of the plugged cable socket, about 39 mm with a cable bend |
+| Fixing | Four M3 holes, Ø3.2 mm |
+
+![Front and rear views of the board with eight jacks, six potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
+
+The bare panel names nothing; the later artwork must do that. The board names every jack, knob and the SCALE trimmer on its rear side.
+
+[Parts list](/docs/project/tzdm-vcf-3u/bom/)
+
+## 3D view
+
+<iframe src="/viewer/tzdm-vcf-3u/" title="tzdm-vcf-3u interactive 3D viewer" loading="lazy" width="100%" height="760" style={{ border: "0", display: "block" }} />
+
+## The integrators and the temperature sensor stay together
+
+U1 holds the four cells of the filter and stands in the middle of the board. Its op amp U3 is right below it, so the tracks at the integrator inputs are 5 to 15 mm long. The compensation resistor R308 stands beside U1 and follows its temperature. The fuses and power diodes are 37 mm or more away from both.
+
+| Net | Pins | Note |
+| --- | --- | --- |
+| `/core/IN` | J1.T, R101.1 | |
+| `/core/MBP` | U1.4, U3.6, C105.1, C106.1 | First integrator, 14.5 mm of track |
+| `/core/MLP` | U1.5, U3.9, C108.1, C109.1 | Second integrator, 11.2 mm of track |
+| `/frequency/PTC_A` | R307.2, R308.1 | R308 is the temperature compensation |
+| `VCF` | R309.2, R310.1, U1.3, U1.6 | Test point: control voltage of the cutoff, 0 V is the highest |
+| `/resonance/SD` | U1.12, U3.13, R213.2, C205.2, D203.3 | Resonance amplifier, 17.3 mm of track |
+| `D` | U3.14, R213.1, C205.1, R107.1, C103.1, R214.1, R216.1 | Test point |
+| `/resonance/VCR` | R210.2, U1.11, U1.14 | Test point |
+| `/gain/VCG` | R409.2, U2.3, U2.6 | Test point |
+| `/gain/MOUT` | U2.5, U4.6, R413.2, C405.2 | Output amplifier, 16.8 mm of track |
+| `/gain/OUT` | R412.2, R413.1, J8.T | |
+| `/power/NEG_RAW` | P1.1, P1.2, D2.1 | −12 V from the cable |
+| `/power/POS_RAW` | P1.9, P1.10, D1.2 | +12 V from the cable |
+| `GND` | All sleeves, TN of every input jack, P1.3 to P1.8, pin 1 of every knob, potentiometer tabs | Ground copper on both sides |
+| none | TN of J5, J6, J7 and J8 | |
+
+`VCC`, `VEE`, `+5V`, `-5V` and `GND` have marked test points too. The [architecture](/docs/architecture/) page explains the other nets.
+
+## The red stripe goes to the left
+
+Pin 1 and the red stripe are at the **left**, seen from the front of the installed module. From the rear that is the right side, marked `-12 V RED STRIPE`. Pins 1, 3, 5, 7 and 9 are the upper row.
+
+The header drawing shows the key slot in the middle of one long side but does not mark pin 1. The project assumes the slot is on the odd-pin side, so the key should face up. **Check the slot against pin 1 on the real part, and against your cable, before soldering the header.** The diodes block a reversed cable. The cable socket ends 11.2 mm above the lower panel edge.
+
+## SCALE is turned from the rear
+
+RV7 SCALE is the only trimmer. It is marked `SCALE` and `CW +`: clockwise gives more octaves per volt. It stands 61 mm above the plugged power cable, so it can be turned while the module runs outside the case.
+
+## 6HP is too narrow, 10HP is not needed
+
+| Width | Left on the board | Left in front with 8 mm plugs | Left in front with 10 mm plugs |
+| --- | --- | --- | --- |
+| 6HP | −6.20 mm | −3.72 mm | −5.72 mm |
+| **8HP, chosen** | +4.10 mm | +6.44 mm | +4.44 mm |
+| 10HP | +14.30 mm | +16.60 mm | +14.60 mm |
+
+The first figure counts the bodies and pads of a jack and two potentiometers side by side. The others count plugs and Ø12 mm knobs in front of the panel, up to the same module next door. The panel widths come from [Doepfer's construction details](https://doepfer.de/a100_man/a100m_e.htm).
+
+There is **8 mm between the knob rows**, and 2.8 mm between the two knobs of a row.
+
+## Digital checks pass
+
+| Check | Result |
+| --- | --- |
+| Design rules with schematic parity | 0 violations, 0 unconnected |
+| Copper traced without net names | Each of the 80 nets is one separate piece, and every open pin is alone |
+| Rebuild | Board, panel, drawings, review files, parts list, placement file and 3D model are identical |
+| Clockwise end of every knob and of SCALE | Seen from the front, clockwise is more |
+| Bodies, terminals, knobs and cable | No collision, also with the same module next door |
+| Pads to the board edge | 0.40 mm, 0.10 mm left after the edge rule |
+| Board edge in the 40.64 mm slot | 0.32 mm, 0.02 mm left after tolerances |
+| Rear parts to the pins of the 2164 chips | 0.9 mm or more from the keep-out |
+| 100 nF capacitors | 1.7 mm or less from the supply pins |
+| R308 to U1 | 1.1 mm between the keep-outs |
+| Quiet nets to tracks of other signals | 0.40 mm or more on the same side |
+| Thread in front of the jack nut | 1.8 mm with a 1.6 mm FR-4 panel, 1.4 mm with 2.0 mm aluminium |
+| Shaft in front of the panel | 14.4 and 14.0 mm |
+| Ø12 mm knob to a Ø8 mm plug | 2.6 mm in the same row, 3.2 mm to the same module next door |
+| Ø10 mm plugs, reported only | 3.0 mm between plugs, 1.6 mm to a knob in the same row, 2.2 mm to a knob next door |
+| 10 N on a depth knob | The board bends back 0.4 mm. The shaft stays inside its hole |
+
+The checks also reject 63 deliberate faults, such as swapped ends of a potentiometer, a cut integrator input, or the compensation resistor far from its chip.
+
+## The tracks do not change the tuning
+
+The simulation was repeated with the capacitance of every track, pad and via, estimated on the high side.
+
+| Check | Limit | With the tracks |
+| --- | --- | --- |
+| Tracking after SCALE is set, 55 Hz to 7 kHz | 10 cents | 3.5 cents |
+| Tracking at 14 kHz | 40 cents | 0.4 cents |
+| Peak at RES 0.7 from 50 Hz to 15 kHz | changes by 2 dB or less | 1.6 dB |
+| Phase margin of every op amp | 45 degrees or more | 58.7 degrees |
+| 5 V edge at a CV jack, coupled into OUT | reported | 11 mV at most |
+| Input and filter signals into OUT with GAIN at zero | reported | −87 dB at 10 kHz |
+
+These are simple models and estimates. Only a measurement on a real board settles tracking.
+
+## The right side is held by the jacks alone
+
+The eight jack nuts hold the board. The potentiometers have no nuts, so a firm push on a depth knob bends the board. **Hold the board from behind when you press the knobs on.** That takes more force than turning them.
+
+## Solder the 2164 chips before the panel parts
+
+1. Fit the rear surface-mount parts, except U1 and U2.
+2. Solder U1 and U2 by hand. Pin 1 is marked with a small triangle. Clean the flux off around U1 and U3.
+3. Fit the header on the rear and solder it from the front.
+4. Put the jacks and the potentiometers into the front of the board without solder. **RV1 and RV2 (FREQ and RES) are 10 kΩ, the other four are 100 kΩ.**
+5. Fit the panel and tighten the jack nuts. The jacks set the distance between the panel and the board, 9.0 mm.
+6. Press the potentiometers flat on the board. Solder all panel parts from the rear.
+
+## Holds
+
+| Hold | Settled by |
+| --- | --- |
+| Jack pad drills | Measure jacks on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
+| Stiffness at the depth knobs and at the header, 18.5 mm below the last jacks | Push knobs and plug the power cable on a real board |
+| Side of the key slot against pin 1, and the height of a plugged cable | Measure a real header and cable |
+| Nut, washer, knob, screw head and plug sizes | Measure the real parts |
+| Panel material and thickness | Choose with the panel artwork |
+| Tracking, drift, resonance, hum and noise | Bench tests, see [verification](/docs/verification/) |
