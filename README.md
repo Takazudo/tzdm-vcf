@@ -2,9 +2,10 @@
 
 Voltage-controlled filter with low-pass, band-pass and high-pass outputs, and a separate voltage-controlled amplifier for the dry signal. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
 
-The circuit is designed and passes its simulated and digital checks. The board and the panel are being designed. Nothing is ordered, built or measured.
+The circuit, the board and the panel are designed and pass their simulated and digital checks. **Physical hold:** nothing is ordered, built or measured.
 
 - [Documentation source](doc/src/content/docs/project/index.mdx). The site is not published yet ([deployment](circuit/WORKFLOW.md#deployment)).
+- [Board and panel](hardware/tzdm-vcf-3u/README.md)
 - [Shared hardware and tools](hardware/shared/README.md), with the temperature-compensated FREQ control that other modules can copy
 - [Workflow](circuit/WORKFLOW.md)
 
