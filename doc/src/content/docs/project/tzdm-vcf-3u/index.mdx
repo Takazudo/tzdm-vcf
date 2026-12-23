@@ -10,19 +10,25 @@ Eurorack 3U filter with LP, BP and HP outputs and an amplifier for the dry signa
 
 | Item | Value |
 | --- | --- |
-| Panel | 40.30 × 128.50 mm (8HP), drawn 1.6 mm thick |
+| Panel | 40.30 × 128.50 mm (8HP), 2.0 mm black anodised aluminium, white print |
 | Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm |
 | Parts | 134: eight jacks and six potentiometers on the front, everything else on the rear |
 | Control rows | FREQ, RES, GAIN, 20.00 mm apart: CV jack, knob, CV depth knob |
 | Lower rows | IN and OUT; then LP, BP and HP |
 | Depth behind the panel | 28.7 mm to the top of the plugged cable socket, about 39 mm with a cable bend |
-| Fixing | Four M3 holes, Ø3.2 mm |
+| Fixing | Two slots for M3, 5.7 × 3.2 mm: top right and bottom left |
 
 ![Front and rear views of the board with eight jacks, six potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
 
-The bare panel names nothing; the later artwork must do that. The board names every jack, knob and the SCALE trimmer on its rear side.
+The panel names every jack and knob. The board names every jack, knob and the SCALE trimmer on its rear side.
 
 [Parts list](/docs/project/tzdm-vcf-3u/bom/)
+
+## Black panel with white print
+
+![Front panel of tzdm-vcf-3u: white lines run round the parts and along the signal path on black metal](/img/tzdm-vcf-3u/panel.svg)
+
+The panel follows the [style of all tzdm panels](https://tzdm.zudolab.dev/docs/architecture/panels/). Black nuts mark inputs, red nuts outputs. Lines and names are drawn from the part positions: after a change, run [`cad/build.py`](https://github.com/Takazudo/tzdm-vcf/tree/main/hardware/tzdm-vcf-3u). **No panel has been made.**
 
 ## 3D view
 
@@ -89,8 +95,8 @@ There is **8 mm between the knob rows**, and 2.8 mm between the two knobs of a r
 | 100 nF capacitors | 1.7 mm or less from the supply pins |
 | R308 to U1 | 1.1 mm between the keep-outs |
 | Quiet nets to tracks of other signals | 0.40 mm or more on the same side |
-| Thread in front of the jack nut | 1.8 mm with a 1.6 mm FR-4 panel, 1.4 mm with 2.0 mm aluminium |
-| Shaft in front of the panel | 14.4 and 14.0 mm |
+| Thread in front of the jack nut | 1.4 mm |
+| Shaft in front of the panel | 14.0 mm |
 | Ø12 mm knob to a Ø8 mm plug | 2.6 mm in the same row, 3.2 mm to the same module next door |
 | Ø10 mm plugs, reported only | 3.0 mm between plugs, 1.6 mm to a knob in the same row, 2.2 mm to a knob next door |
 | 10 N on a depth knob | The board bends back 0.4 mm. The shaft stays inside its hole |
@@ -133,5 +139,5 @@ The eight jack nuts hold the board. The potentiometers have no nuts, so a firm p
 | Stiffness at the depth knobs and at the header, 18.5 mm below the last jacks | Push knobs and plug the power cable on a real board |
 | Side of the key slot against pin 1, and the height of a plugged cable | Measure a real header and cable |
 | Nut, washer, knob, screw head and plug sizes | Measure the real parts |
-| Panel material and thickness | Choose with the panel artwork |
+| Metal beside the screw slots (0.65 mm), print and tolerances of the panel | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |
 | Tracking, drift, resonance, hum and noise | Bench tests, see [verification](/docs/verification/) |

@@ -3,6 +3,7 @@
 Voltage-controlled filter and dry amplifier for Eurorack 3U, 8HP. J1 is IN, J2 FREQ CV, J3 RES CV, J4 GAIN CV, J5 LP, J6 BP, J7 HP and J8 OUT. RV1 to RV3 are FREQ, RES and GAIN, RV4 to RV6 their CV depth knobs. RV7 SCALE is a trimmer on the rear. The power header is shrouded. Digital work on physical hold.
 
 - `cad/layout.py` is the only source of the board and panel geometry, including every track and via. After a change, run `/usr/bin/python3 cad/build.py` (KiCad 10.0.9, trimesh), `python3 cad/width_study.py` and `/usr/bin/python3 test/stray.py` (ngspice 42, about a minute), then commit every file they write. `cad/build.py --renders DIR` also writes pictures to look at.
+- `cad/panel.py` holds the names on the panel and the signal path of its lines. Positions come from `layout.py`, the look from `hardware/shared/panel/`.
 - The schematics and `cad/tzdm-vcf-3u.kicad_pro` come from `hardware/shared/gen/`.
 - `cad/fab/` holds Gerbers, drill files, the parts list and the placement file for review only. `cad/assembly/` holds the 3D model.
 - `test/check.sh` (needs KiCad) covers the rebuild, design rules, nets and copper isolation, and checks that the record of the simulation with tracks belongs to the present tracks. `test/offline.sh` (Python standard library) covers the mechanical fit and the placement limits. Both include failing mutations. `python3 test/fit.py --report` prints every value.

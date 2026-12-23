@@ -7,6 +7,7 @@
 | `gen/library.py` | Symbols, footprints and package models (`--check` compares with the receipt; `--sources DIR` rebuilds from checkouts of tzdm-mix4, tzdm-ar and tzdm-osc) |
 | `gen/verify.py` | ERC and circuit rules (`--mutate` proves that faults are rejected) |
 | `gen/board_tools.py` | Board building: part placement on both sides, tracks, vias, ground pour, silk, panel holes, stable save, DRC |
+| `panel/` | Panel generator, an unchanged copy from [tzdm-central](https://github.com/Takazudo/tzdm-central/tree/main/panels). `python3 hardware/shared/panel/sync.py --check` compares it. Change it in central, not here |
 | `gen/exports.py` | Review Gerbers, parts list, placement file, assembly drawing, layer SVG, render |
 | `gen/model_geometry.py` | Jack, pot, header, socket and cable shapes from their drawings, clearance and conflict helpers, assembly GLB, CAD receipts |
 | `sim/run.py` | ngspice gates of the whole circuit; writes `sim/results.json`. Name gates to run only those |
