@@ -1,0 +1,45 @@
+---
+title: "1 V/oct calibration"
+description: "Set the SCALE trimmer with a tuner, so that FREQ CV follows 1 V per octave."
+sidebar_position: 3
+---
+
+SCALE is the only trimmer. It makes the cutoff follow FREQ CV at 1 V per octave. You need it only when the filter plays notes or must follow a keyboard exactly.
+
+**Tracking is approximate and has not been measured.** This procedure follows the simulation and has not been tried on a real module.
+
+## Prepare
+
+1. Let the module run for **20 minutes** in its normal position, without draughts.
+2. Turn **RES fully right**, FREQ CV depth **fully right**, and RES CV depth to the middle. Patch nothing into IN.
+3. Patch the source of your notes into FREQ CV, and LP into a tuner. LP is loud, up to about 5 V peak, so turn it down for a tuner made for instruments.
+4. Send the lowest note and turn FREQ until the tuner shows 110 Hz (A2).
+
+## Set the interval, not the pitch
+
+| Step | Do |
+| --- | --- |
+| 1 | Send the low note. Set 110 Hz with FREQ |
+| 2 | Send a note **three octaves higher**, 3 V more. It should be 880 Hz (A5) |
+| 3 | Too low: turn SCALE **clockwise**, marked `CW +`. Too high: turn it back. Correct only a part of the error, because the low note moves too |
+| 4 | Go back to step 1. Repeat until both notes are right |
+
+SCALE is on the rear, marked `SCALE`. It stays in reach with the power cable plugged in. One degree of rotation changes the interval by about 0.85 cents per octave, so 2.5 cents over the three octaves. Use a small insulated screwdriver.
+
+Then check one note in between and one above. If the middle fits and the top octave does not, that is the bandwidth of the chips. No trimmer corrects it.
+
+## The setting belongs to one source
+
+FREQ CV has an input resistance of about 100 kΩ. A source with 1 kΩ in series therefore reads about 1 % low, which is 12 cents per octave. SCALE corrects this as well, **but only for that source**. Calibrate again after a change of the source, or put a buffer in between.
+
+The CV depth knob must stay fully right. A few degrees less change the scale.
+
+## If SCALE reaches its end
+
+| Seen | Likely reason |
+| --- | --- |
+| The interval stays too small with SCALE fully clockwise | CV depth is not fully right, the source is weak, or the chip needs more than 34 mV per dB |
+| The interval stays too large with SCALE fully counter-clockwise | The chip needs less than 30 mV per dB |
+| The pitch keeps moving | The module is not warm yet, or air moves over it |
+
+Write down the chip type, the room temperature and the position of SCALE. The slope of the 2164 has no printed tolerance, so these notes are the first real data.

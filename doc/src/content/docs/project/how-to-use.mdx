@@ -1,0 +1,85 @@
+---
+title: "How to use it"
+description: "Patches for the filter and the amplifier, safe use, the power cable and the first power-up."
+sidebar_position: 2
+---
+
+## An envelope at FREQ CV shapes the sound
+
+| Patch | Set |
+| --- | --- |
+| A saw or pulse wave, for example from [tzdm-osc](https://github.com/Takazudo/tzdm-osc), into IN | GAIN does not matter for the filter |
+| LP to your output amplifier or mixer | FREQ in the lower half, RES to taste |
+| Envelope, for example from [tzdm-ar](https://github.com/Takazudo/tzdm-ar), into FREQ CV | FREQ CV depth to the right: the filter opens with the envelope. To the left: it closes |
+
+**GAIN does not control LP, BP or HP.** It is the volume of the unfiltered signal at OUT. To fade the filtered sound, use a separate amplifier such as [tzdm-mix4](https://github.com/Takazudo/tzdm-mix4).
+
+## More patches
+
+| To get | Patch | Set |
+| --- | --- | --- |
+| A plain VCA | Signal into IN, envelope into GAIN CV, take OUT | GAIN fully left, GAIN CV depth right |
+| A steeper low-pass, 24 dB per octave | LP into IN of a second tzdm-vcf, take its LP | The same FREQ on both, the same CV into both |
+| A notch | LP and HP into two inputs of a mixer, same level | FREQ moves the notch, RES makes it narrower |
+| A phase-like movement | The same, with a slow LFO into FREQ CV | FREQ in the middle, a little depth |
+| A dry and wet blend | LP and OUT into a mixer | GAIN sets the dry share |
+| A sine oscillator | Nothing into IN, take LP or BP | RES fully right. FREQ sets the pitch |
+| A drum-like ping | A short pulse into IN, take BP | RES just before it oscillates by itself |
+| A smoother control voltage | The CV into IN, take LP | FREQ and RES fully left |
+
+- 5 V at full depth covers the whole range of RES and GAIN, and five octaves of FREQ. A CV beyond the range does no harm.
+- The controls add up: GAIN = knob + depth × CV, limited to 0 and 1. RES works the same way.
+- GAIN follows its voltage in a straight line. An envelope with an exponential decay sounds natural that way.
+
+## High resonance needs a quieter input
+
+The peak at the cutoff gets louder than the input. A limiter keeps the level within bounds and rounds the wave. In the simulation, the peak starts to bend at about these input levels at the cutoff frequency:
+
+| RES | Input |
+| --- | --- |
+| Zero | 11 V peak |
+| Half | 4 V peak |
+| 70 % | 1 V peak |
+
+Bending is not a fault. For a clean peak, turn the input down.
+
+From about 82 % of the travel the filter oscillates by itself, at about 5 V peak. It starts without any input.
+
+## As an oscillator it is approximate
+
+FREQ CV at full depth is meant for 1 V per octave after [calibration](/docs/project/calibration/). There is no fine tuning knob, and the pitch moves while the module warms up. The simulation gives 3.5 cents of error over eight octaves; **nothing has been measured**.
+
+## Patch it safely
+
+- A short from any output to ground does no harm.
+- ±12 V on every input and output does no harm, also with the module off.
+
+These are results of the simulation and of data sheet limits.
+
+## Fit the power cable with the power off
+
+- The red stripe goes to the **−12 V** side, pins 1 and 2.
+- The shroud takes a keyed socket one way only. A fully reversed cable is also blocked by a diode in each rail.
+- The side of the key against pin 1 comes from a distributor copy of the drawing. Compare the first cable with the marking on the board.
+
+## Test a new board outside the case first
+
+The assembly order is on the [board page](/docs/project/tzdm-vcf-3u/#solder-the-2164-chips-before-the-panel-parts). Use a bench supply with a current limit of 100 mA for each rail. Turn FREQ, RES and GAIN left and all CV depth knobs to the middle. Stop at the first step that fails.
+
+| Step | Do | Expect |
+| --- | --- | --- |
+| 1. Shorts, no power | Measure header pins 1 and 9, `VCC`, `VEE`, `+5V` and `-5V` to ground | No short |
+| 2. Rails | Switch on ±12 V. Measure `VCC` and `VEE` | At least 11.3 V each way |
+| 3. Current | Read both rails with nothing patched | About 27 to 29 mA, at most 40 mA from +12 V and 38 mA from −12 V |
+| 4. References | Measure `+5V` and `-5V` | 4.99 to 5.01 V, and the same value negative within 1 % |
+| 5. Cutoff voltage | Measure `VCF` with FREQ left, in the middle, right | About 2.0 V, 1.1 V, and below 0.15 V. Never below 0 V |
+| 6. Amplifier voltages | Measure `VCR` and `VCG` with RES and GAIN left, then right | Right: 0 V within 10 mV. Left: `VCG` about 3 to 4 V (V2164) or 5 to 6 V (SSI2164), `VCR` about 0.8 V or more |
+| 7. OUT | ±5 V sine into IN, GAIN right | The same sine at OUT, same polarity, within 3 % |
+| 8. LP, BP, HP | 1 kHz sine, turn FREQ through its range | LP gets quieter to the left, HP to the right, BP is loudest in between |
+| 9. Resonance | Nothing at IN, turn RES right with FREQ in the middle | A steady sine at LP and BP, 3.5 to 6.5 V peak, about 500 Hz. `D` stays below about 11 V |
+| 10. Range | RES right, FREQ from left to right | It oscillates at every setting, from about 20 Hz to 17 kHz |
+| 11. CV, all three | 5 V into each CV, depth left, middle, right | Down, no change, up |
+| 12. DC | Inputs open, RES left. Measure LP, BP, HP over the range of FREQ | A few millivolts. Write down the values at the lowest cutoffs: they are not predicted reliably |
+| 13. Shorts | Short LP, BP, HP and OUT to ground, one after the other, with a signal | It recovers at once, and the 1.5 kΩ resistors stay cool |
+
+Then [set SCALE](/docs/project/calibration/). Write every result down; these are the first measurements of the design.
