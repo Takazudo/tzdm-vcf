@@ -49,7 +49,7 @@
         "TJ_C": "-55..+150"
       },
       "unit": "V / mA / A / mW / C/W / C",
-      "conditions": "TA = 25 C; PD and RthJA for 2 in x 2 in pads with 3 oz copper (Note 5), not this board",
+      "conditions": "TA = 25 C; PD and RthJA for 2 in x 2 in pads with 3 oz copper (Note 5). Not the copper of this board.",
       "locator": "Page 2 (index 1) Maximum Ratings and Thermal Characteristics tables",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",
