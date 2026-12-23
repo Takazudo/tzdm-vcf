@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "skill": "component-yageo-cc0603-capacitors",
+  "records": [
+    {
+      "record_id": "rec-cc0603crnpo9bn4r7",
+      "line_id": "line-cc0603crnpo9bn4r7",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603CRNPO9BN4R7",
+      "manufacturer": "YAGEO",
+      "lcsc": "C282071",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603crnpo9bn4r7-ds",
+        "src-cc0603crnpo9bn4r7-jlcpcb",
+        "src-cc0603crnpo9bn4r7-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603crnpo9bn4r7-manufacturer",
+        "fact-cc0603crnpo9bn4r7-identity",
+        "fact-cc0603crnpo9bn4r7-capacitance",
+        "fact-cc0603crnpo9bn4r7-tolerance",
+        "fact-cc0603crnpo9bn4r7-voltage",
+        "fact-cc0603crnpo9bn4r7-dielectric",
+        "fact-cc0603crnpo9bn4r7-dimensions",
+        "fact-cc0603crnpo9bn4r7-lcsc-identity",
+        "fact-cc0603crnpo9bn4r7-application",
+        "fact-cc0603crnpo9bn4r7-procurement",
+        "fact-cc0603crnpo9bn4r7-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn150",
+      "line_id": "line-cc0603jrnpo9bn150",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN150",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107037",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn150-ds",
+        "src-cc0603jrnpo9bn150-jlcpcb",
+        "src-cc0603jrnpo9bn150-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn150-manufacturer",
+        "fact-cc0603jrnpo9bn150-identity",
+        "fact-cc0603jrnpo9bn150-capacitance",
+        "fact-cc0603jrnpo9bn150-tolerance",
+        "fact-cc0603jrnpo9bn150-voltage",
+        "fact-cc0603jrnpo9bn150-dielectric",
+        "fact-cc0603jrnpo9bn150-dimensions",
+        "fact-cc0603jrnpo9bn150-lcsc-identity",
+        "fact-cc0603jrnpo9bn150-application",
+        "fact-cc0603jrnpo9bn150-procurement",
+        "fact-cc0603jrnpo9bn150-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn220",
+      "line_id": "line-cc0603jrnpo9bn220",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN220",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105620",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn220-ds",
+        "src-cc0603jrnpo9bn220-jlcpcb",
+        "src-cc0603jrnpo9bn220-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn220-manufacturer",
+        "fact-cc0603jrnpo9bn220-identity",
+        "fact-cc0603jrnpo9bn220-capacitance",
+        "fact-cc0603jrnpo9bn220-tolerance",
+        "fact-cc0603jrnpo9bn220-voltage",
+        "fact-cc0603jrnpo9bn220-dielectric",
+        "fact-cc0603jrnpo9bn220-dimensions",
+        "fact-cc0603jrnpo9bn220-lcsc-identity",
+        "fact-cc0603jrnpo9bn220-application",
+        "fact-cc0603jrnpo9bn220-procurement",
+        "fact-cc0603jrnpo9bn220-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn470",
+      "line_id": "line-cc0603jrnpo9bn470",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN470",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105622",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn470-ds",
+        "src-cc0603jrnpo9bn470-jlcpcb",
+        "src-cc0603jrnpo9bn470-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn470-manufacturer",
+        "fact-cc0603jrnpo9bn470-identity",
+        "fact-cc0603jrnpo9bn470-capacitance",
+        "fact-cc0603jrnpo9bn470-tolerance",
+        "fact-cc0603jrnpo9bn470-voltage",
+        "fact-cc0603jrnpo9bn470-dielectric",
+        "fact-cc0603jrnpo9bn470-dimensions",
+        "fact-cc0603jrnpo9bn470-lcsc-identity",
+        "fact-cc0603jrnpo9bn470-application",
+        "fact-cc0603jrnpo9bn470-procurement",
+        "fact-cc0603jrnpo9bn470-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn101",
+      "line_id": "line-cc0603jrnpo9bn101",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN101",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14665",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn101-ds",
+        "src-cc0603jrnpo9bn101-jlcpcb",
+        "src-cc0603jrnpo9bn101-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn101-manufacturer",
+        "fact-cc0603jrnpo9bn101-identity",
+        "fact-cc0603jrnpo9bn101-capacitance",
+        "fact-cc0603jrnpo9bn101-tolerance",
+        "fact-cc0603jrnpo9bn101-voltage",
+        "fact-cc0603jrnpo9bn101-dielectric",
+        "fact-cc0603jrnpo9bn101-dimensions",
+        "fact-cc0603jrnpo9bn101-lcsc-identity",
+        "fact-cc0603jrnpo9bn101-application",
+        "fact-cc0603jrnpo9bn101-procurement",
+        "fact-cc0603jrnpo9bn101-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn181",
+      "line_id": "line-cc0603jrnpo9bn181",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN181",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107041",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn181-ds",
+        "src-cc0603jrnpo9bn181-jlcpcb",
+        "src-cc0603jrnpo9bn181-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn181-manufacturer",
+        "fact-cc0603jrnpo9bn181-identity",
+        "fact-cc0603jrnpo9bn181-capacitance",
+        "fact-cc0603jrnpo9bn181-tolerance",
+        "fact-cc0603jrnpo9bn181-voltage",
+        "fact-cc0603jrnpo9bn181-dielectric",
+        "fact-cc0603jrnpo9bn181-dimensions",
+        "fact-cc0603jrnpo9bn181-lcsc-identity",
+        "fact-cc0603jrnpo9bn181-application",
+        "fact-cc0603jrnpo9bn181-procurement",
+        "fact-cc0603jrnpo9bn181-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn561",
+      "line_id": "line-cc0603jrnpo9bn561",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN561",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107054",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn561-ds",
+        "src-cc0603jrnpo9bn561-jlcpcb",
+        "src-cc0603jrnpo9bn561-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn561-manufacturer",
+        "fact-cc0603jrnpo9bn561-identity",
+        "fact-cc0603jrnpo9bn561-capacitance",
+        "fact-cc0603jrnpo9bn561-tolerance",
+        "fact-cc0603jrnpo9bn561-voltage",
+        "fact-cc0603jrnpo9bn561-dielectric",
+        "fact-cc0603jrnpo9bn561-dimensions",
+        "fact-cc0603jrnpo9bn561-lcsc-identity",
+        "fact-cc0603jrnpo9bn561-application",
+        "fact-cc0603jrnpo9bn561-procurement",
+        "fact-cc0603jrnpo9bn561-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603krx7r9bb104",
+      "line_id": "line-cc0603krx7r9bb104",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14663",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603krx7r9bb104-ds",
+        "src-cc0603krx7r9bb104-jlcpcb",
+        "src-cc0603krx7r9bb104-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603krx7r9bb104-manufacturer",
+        "fact-cc0603krx7r9bb104-capacitance",
+        "fact-cc0603krx7r9bb104-tolerance",
+        "fact-cc0603krx7r9bb104-voltage",
+        "fact-cc0603krx7r9bb104-dielectric",
+        "fact-cc0603krx7r9bb104-dimensions",
+        "fact-cc0603krx7r9bb104-dc-bias-rail-max",
+        "fact-cc0603krx7r9bb104-lcsc-identity",
+        "fact-cc0603krx7r9bb104-application",
+        "fact-cc0603krx7r9bb104-procurement",
+        "fact-cc0603krx7r9bb104-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "electrical limits",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

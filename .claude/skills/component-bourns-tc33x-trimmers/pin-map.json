@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-tc33x-2-103e",
+      "record_id": "rec-tc33x-2-103e",
+      "symbol": "TC33X",
+      "footprint": "Potentiometer_Bourns_TC33X_Vertical",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "CCW",
+          "footprint_pad": "1",
+          "function": "track end, counter-clockwise",
+          "net": "SCALE_A"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "WIPER",
+          "footprint_pad": "2",
+          "function": "wiper",
+          "net": "SCALE_A"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "CW",
+          "footprint_pad": "3",
+          "function": "track end, clockwise",
+          "net": "SF"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-v2164d",
+      "record_id": "rec-v2164d",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "MODE",
+          "footprint_pad": "1",
+          "function": "MODE",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "IIN1",
+          "footprint_pad": "2",
+          "function": "IIN1",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "VC1",
+          "footprint_pad": "3",
+          "function": "VC1",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "IOUT1",
+          "footprint_pad": "4",
+          "function": "IOUT1",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "IOUT2",
+          "footprint_pad": "5",
+          "function": "IOUT2",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "VC2",
+          "footprint_pad": "6",
+          "function": "VC2",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "7",
+          "name": "IIN2",
+          "footprint_pad": "7",
+          "function": "IIN2",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "8",
+          "name": "GND",
+          "footprint_pad": "8",
+          "function": "GND",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "9",
+          "name": "V-",
+          "footprint_pad": "9",
+          "function": "V-",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "10",
+          "name": "IIN3",
+          "footprint_pad": "10",
+          "function": "IIN3",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "11",
+          "name": "VC3",
+          "footprint_pad": "11",
+          "function": "VC3",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "12",
+          "name": "IOUT3",
+          "footprint_pad": "12",
+          "function": "IOUT3",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "13",
+          "name": "IOUT4",
+          "footprint_pad": "13",
+          "function": "IOUT4",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "14",
+          "name": "VC4",
+          "footprint_pad": "14",
+          "function": "VC4",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "15",
+          "name": "IIN4",
+          "footprint_pad": "15",
+          "function": "IIN4",
+          "net": "candidate, not fitted"
+        },
+        {
+          "symbol_pin": "16",
+          "name": "V+",
+          "footprint_pad": "16",
+          "function": "V+",
+          "net": "candidate, not fitted"
+        }
+      ],
+      "symbol": "SSI2164",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

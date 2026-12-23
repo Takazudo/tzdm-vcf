@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "generator_specs": [],
+  "assertions": {
+    "orderable_lines": 50,
+    "fitted_lines": 50,
+    "dnp_or_hand_fit_lines": 0,
+    "fitted_placements": 134,
+    "dnp_placements": 0
+  },
+  "exclusions": [],
+  "lines": [
+    {
+      "line_id": "line-wqp518ma",
+      "mpn": "WQP518MA",
+      "manufacturer": "Qingpu",
+      "lcsc": "",
+      "package": "3.5 mm mono panel jack, threaded bushing, 3 PCB terminals (THT)",
+      "dnp": false,
+      "owner_skill": "component-qingpu-wqp518ma",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "3.5 mm panel jack",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J7",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "J8",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ptv09a-4025f-b103",
+      "mpn": "PTV09A-4025F-B103",
+      "manufacturer": "Bourns",
+      "lcsc": "C7262626",
+      "package": "9 mm potentiometer, rear mount, 25 mm flat shaft (THT)",
+      "dnp": false,
+      "owner_skill": "component-bourns-ptv09a-4025f-b103",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k linear panel potentiometer",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ptv09a-4025f-b104",
+      "mpn": "PTV09A-4025F-B104",
+      "manufacturer": "Bourns",
+      "lcsc": "C5830005",
+      "package": "9 mm potentiometer, rear mount, 25 mm flat shaft (THT)",
+      "dnp": false,
+      "owner_skill": "component-bourns-ptv09a-4025f-b104",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 k linear panel potentiometer",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV6",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-tc33x-2-103e",
+      "mpn": "TC33X-2-103E",
+      "manufacturer": "Bourns",
+      "lcsc": "C719176",
+      "package": "3 mm SMD trimmer",
+      "dnp": false,
+      "owner_skill": "component-bourns-tc33x-trimmers",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k SCALE trimmer",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "RV7",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-idc2-54-01-05pzs",
+      "mpn": "IDC2.54-01-05PZS",
+      "manufacturer": "XUNPU",
+      "lcsc": "C7501626",
+      "package": "2x5 shrouded header, 2.54 mm (THT)",
+      "dnp": false,
+      "owner_skill": "component-xunpu-idc2-54-01-05pzs",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "shrouded Eurorack 10-pin power header",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "P1",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ssi2164s-tu",
+      "mpn": "SSI2164S-TU",
+      "manufacturer": "Sound Semiconductor",
+      "lcsc": "",
+      "package": "16-lead SOP, 150 mil",
+      "dnp": false,
+      "owner_skill": "component-soundsemi-ssi2164s-tu",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "quad voltage controlled amplifier",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-opa4197ipwr",
+      "mpn": "OPA4197IPWR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2057327",
+      "package": "TSSOP-14 (PW)",
+      "dnp": false,
+      "owner_skill": "component-ti-opa4197ipwr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "quad op amp",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U5",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-opa2197idr",
+      "mpn": "OPA2197IDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C139363",
+      "package": "SOIC-8 (D)",
+      "dnp": false,
+      "owner_skill": "component-ti-opa2197idr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "dual op amp of the FREQ control",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U6",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ref5050aidgkr",
+      "mpn": "REF5050AIDGKR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C194571",
+      "package": "VSSOP-8 (DGK)",
+      "dnp": false,
+      "owner_skill": "component-ti-ref5050aidgkr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "5 V reference",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U7",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-diodes-1n4148w-7-f",
+      "mpn": "1N4148W-7-F",
+      "manufacturer": "Diodes Incorporated",
+      "lcsc": "C83528",
+      "package": "SOD-123",
+      "dnp": false,
+      "owner_skill": "component-diodes-1n4148w-7-f",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "servo diode",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D201",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D401",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-bav99-215",
+      "mpn": "BAV99,215",
+      "manufacturer": "Nexperia",
+      "lcsc": "C2500",
+      "package": "SOT23",
+      "dnp": false,
+      "owner_skill": "component-nexperia-bav99-215",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "clamp and limiter diode pair",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D402",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ss14-e3-61t",
+      "mpn": "SS14-E3/61T",
+      "manufacturer": "Vishay",
+      "lcsc": "C47460",
+      "package": "SMA (DO-214AC)",
+      "dnp": false,
+      "owner_skill": "component-vishay-ss14-e3-61t",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "rail reverse-polarity Schottky",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-littelfuse-1206l016wr",
+      "mpn": "1206L016WR",
+      "manufacturer": "Littelfuse",
+      "lcsc": "C151161",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-littelfuse-1206l016wr",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "rail resettable fuse",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "F1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "F2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-tfpt0603l1001fv",
+      "mpn": "TFPT0603L1001FV",
+      "manufacturer": "Vishay",
+      "lcsc": "C143724",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-vishay-tfpt0603l1001fv",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "temperature compensation resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R308",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-071r2l",
+      "mpn": "RC0603FR-071R2L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C137771",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1.2 ohm 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R1",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd07300rl",
+      "mpn": "RT0603BRD07300RL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705763",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "300 ohm 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R307",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-07470rl",
+      "mpn": "RC0603FR-07470RL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114669",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "470 ohm 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R309",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-07499rl",
+      "mpn": "RC0603FR-07499RL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C137714",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "499 ohm 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R109",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R112",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R209",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R212",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R408",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R411",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd071kl",
+      "mpn": "RT0603BRD071KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C110776",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R311",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-071k5l",
+      "mpn": "RC0603FR-071K5L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114668",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1.5 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R110",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R113",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-074k7l",
+      "mpn": "RC0603FR-074K7L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C99782",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "4.7 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R210",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R409",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-075k6l",
+      "mpn": "RC0603FR-075K6L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114627",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "5.6 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R204",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd079k09l",
+      "mpn": "RT0603BRD079K09L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861611",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "9.09 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R310",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0710kl",
+      "mpn": "RC0603FR-0710KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C98220",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R215",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R217",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R303",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R403",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0715kl",
+      "mpn": "RC0603FR-0715KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114661",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "15 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R214",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R216",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0730kl",
+      "mpn": "RT0603BRD0730KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C723585",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "30 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R103",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R104",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R105",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R108",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R111",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0730k1l",
+      "mpn": "RT0603BRD0730K1L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705764",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "30.1 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R106",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0733kl",
+      "mpn": "RT0603BRD0733KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705768",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "33 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R305",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0734kl",
+      "mpn": "RT0603BRD0734KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705770",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "34 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R304",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0741k2l",
+      "mpn": "RC0603FR-0741K2L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C185330",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "41.2 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R205",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R206",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0746k4l",
+      "mpn": "RC0603FR-0746K4L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C165747",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "46.4 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R404",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R405",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0750kl",
+      "mpn": "RT0603BRD0750KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861451",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "50 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R413",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0751kl",
+      "mpn": "RT0603BRD0751KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861458",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "51 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R208",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R211",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R407",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R410",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0760k4l",
+      "mpn": "RT0603BRD0760K4L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861495",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "60.4 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R107",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0763k4l",
+      "mpn": "RT0603BRD0763K4L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C326723",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "63.4 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R306",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-07100kl",
+      "mpn": "RC0603FR-07100KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14675",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R101",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R102",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R201",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R302",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R401",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R402",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd07110kl",
+      "mpn": "RT0603BRD07110KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C326736",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "110 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R213",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-07499kl",
+      "mpn": "RC0603FR-07499KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C131054",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "499 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R207",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-073m32l",
+      "mpn": "RC0603FR-073M32L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C327396",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "3.32 M 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R406",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc1206fr-7w1k5l",
+      "mpn": "RC1206FR-7W1K5L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C4049550",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1.5 k 1206 1 % 0.5 W resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R114",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R115",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R116",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R412",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603crnpo9bn4r7",
+      "mpn": "CC0603CRNPO9BN4R7",
+      "manufacturer": "YAGEO",
+      "lcsc": "C282071",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "4.7 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C102",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C205",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn150",
+      "mpn": "CC0603JRNPO9BN150",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107037",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "15 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C103",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn220",
+      "mpn": "CC0603JRNPO9BN220",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105620",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "22 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C101",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C106",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C109",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C201",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C303",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C401",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn470",
+      "mpn": "CC0603JRNPO9BN470",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105622",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "47 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C405",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn101",
+      "mpn": "CC0603JRNPO9BN101",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14665",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C302",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C403",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn181",
+      "mpn": "CC0603JRNPO9BN181",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107041",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "180 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C105",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C108",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn561",
+      "mpn": "CC0603JRNPO9BN561",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107054",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "560 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C104",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C107",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C204",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C402",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C404",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603krx7r9bb104",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14663",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 nF decoupling capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C110",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C111",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C112",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C113",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C206",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C207",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C304",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C305",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C406",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C407",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C408",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C409",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl10a105kb8nnnc",
+      "mpn": "CL10A105KB8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C15849",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1 uF X5R capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C4",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl31a106kbhnnne",
+      "mpn": "CL31A106KBHNNNE",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C13585",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 uF X5R capacitor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C5",
+          "dnp": false
+        }
+      ]
+    }
+  ]
+}

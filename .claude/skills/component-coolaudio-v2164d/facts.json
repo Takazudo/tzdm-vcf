@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-v2164d-manufacturer",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "PROJECT_STATE",
+      "value": "CoolAudio",
+      "unit": "NONE",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 1 (index 0), title block",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-orderable-identity",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "PROJECT_STATE",
+      "value": "V2164D: the 16-pin SOIC version of the V2164M/D",
+      "unit": "NONE",
+      "conditions": "Copy served by the shop Akizuki Denshi. The sheet has no ordering table; the listing names the exact part.",
+      "locator": "Page 1 (index 0), section Overview",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-pinout",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "PROJECT_STATE",
+      "value": "pin 1 MODE; 2 IIN1; 3 VC1; 4 IOUT1; 5 IOUT2; 6 VC2; 7 IIN2; 8 GND; 9 V-; 10 IIN3; 11 VC3; 12 IOUT3; 13 IOUT4; 14 VC4; 15 IIN4; 16 V+",
+      "unit": "NONE",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Pages 1 and 2 (index 0 and 1), section 2.2 table Pin Description",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-package",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "PROJECT_STATE",
+      "value": "16-pin SOIC, 150 mil in the listing",
+      "unit": "NONE",
+      "conditions": "Copy served by the shop Akizuki Denshi. The dimension page has no readable text.",
+      "locator": "Page 10 (index 9), section Package Dimensions",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-supply-absolute",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": 18,
+      "unit": "V, per rail",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 2 (index 1), section 3.1 table Absolute Maximum Ratings",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-supply-recommended",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "min_V": 4,
+        "max_V": 18
+      },
+      "unit": "V, per rail",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 3 (index 2), section 3.2 table Electrical Characteristics, continued, Supply Voltage Range row",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-supply-current",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_mA": 6,
+        "max_mA": 8
+      },
+      "unit": "mA, per rail",
+      "conditions": "Class AB. Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 3 (index 2), section 3.2 table Electrical Characteristics, continued, Supply Current row",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-control-impedance",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "TYPICAL_CURVE",
+      "value": 5,
+      "unit": "kohm",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 2 (index 1), section 3.2 table Electrical Characteristics, Input Impedance row",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-feedthrough",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_mV": 1.5,
+        "max_mV": 8.5
+      },
+      "unit": "mV",
+      "conditions": "0 to -40 dB, 30 k resistors. Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 3 (index 2), section 3.2 table Electrical Characteristics, continued, Control Feedthrough row",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-input-output-current",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "TYPICAL_CURVE",
+      "value": {
+        "input_bias_nA": 10,
+        "output_offset_nA": 50,
+        "output_compliance_mV": 100
+      },
+      "unit": "nA, mV",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 2 (index 1), section 3.2 table Electrical Characteristics, Input Bias Current, Output Offset Current and Output Compliance rows",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-gain-law",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-ds",
+      "class": "TYPICAL_CURVE",
+      "value": {
+        "constant_mV_per_dB": -33,
+        "tempco_ppm_per_C": -3300,
+        "matching_0dB": 0.07,
+        "matching_minus40dB": 0.24,
+        "attenuation_dB": -100
+      },
+      "unit": "mV/dB, ppm/C, dB",
+      "conditions": "Copy served by the shop Akizuki Denshi.",
+      "locator": "Page 3 (index 2), section 3.2 table Electrical Characteristics, continued, Gain Constant, Gain Matching and Maximum Attenuation rows",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-lcsc-identity",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C7558095",
+        "manufacturer": "CoolAudio",
+        "mpn": "V2164D",
+        "variant": "listed model V2164D, brand Coolaudio, package SOIC-16-150mil; JLCPCB library Extended; stock 0 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C7558095 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-application",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-project",
+      "class": "PROJECT_STATE",
+      "value": "Second choice for U1 and U2. The pins are equal, the board needs no change, and the simulation runs every check with both chips.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-procurement",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C7558095: no stock on 2026-12-23. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-v2164d-mechanical-fit",
+      "record_id": "rec-v2164d",
+      "source_id": "src-v2164d-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

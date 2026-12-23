@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-v2164d-power-up",
+      "record_ids": [
+        "rec-v2164d"
+      ],
+      "fact_ids": [
+        "fact-v2164d-supply-absolute"
+      ],
+      "conditions": "This part has no internal protection against a missing -12 V supply. D3 keeps the rail near GND in that case.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

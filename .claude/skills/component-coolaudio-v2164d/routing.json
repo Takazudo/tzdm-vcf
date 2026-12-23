@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-v2164d",
+      "record_id": "rec-v2164d",
+      "aliases": {
+        "mpn": [
+          "V2164D"
+        ],
+        "lcsc": [
+          "C7558095"
+        ],
+        "manufacturer": [
+          "CoolAudio"
+        ],
+        "function": [
+          "second-source quad voltage controlled amplifier"
+        ]
+      },
+      "positive": [
+        "check V2164D pinout",
+        "review the second-source quad voltage controlled amplifier V2164D",
+        "audit C7558095"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

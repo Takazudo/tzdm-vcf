@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-opa2197idr-manufacturer",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "PROJECT_STATE",
+      "value": "Texas Instruments",
+      "unit": "NONE",
+      "conditions": "Manufacturer of the exact orderable.",
+      "locator": "src-opa2197idr-ds: title block, physical PDF index 0, printed 1",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-orderable-identity",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "OPA2197IDR",
+        "package": "SOIC (D) 8",
+        "packing": "2500 LARGE T&R",
+        "status": "Active",
+        "marking": "2197"
+      },
+      "unit": "NONE",
+      "conditions": "Exact orderable row; not stock.",
+      "locator": "Package option addendum table row OPA2197IDR, physical PDF index 33, printed label none (addendum page)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-pinout",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "PROJECT_STATE",
+      "value": "OUT A 1; -IN A 2; +IN A 3; V- 4; +IN B 5; -IN B 6; OUT B 7; V+ 8",
+      "unit": "NONE",
+      "conditions": "OPA2197, D (SOIC) and DGK (VSSOP) package column.",
+      "locator": "Pin Functions: OPA2197 and OPA4197 table, OPA2197 column, physical PDF index 3, printed 4",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-supply-absolute",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "dual_V": 20,
+        "single_V": 40
+      },
+      "unit": "V",
+      "conditions": "VS = (V+) - (V-); stress rating only.",
+      "locator": "Section 6.1 Absolute Maximum Ratings, Supply voltage row, physical PDF index 4, printed 5",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-input-absolute",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "common_mode_min": "(V-) - 0.5 V",
+        "common_mode_max": "(V+) + 0.5 V",
+        "differential_max": "(V+) - (V-) + 0.2 V",
+        "input_current_mA": 10
+      },
+      "unit": "V and mA",
+      "conditions": "Signal input pins; stress rating.",
+      "locator": "Section 6.1 Absolute Maximum Ratings, Signal input pins rows, physical PDF index 4, printed 5",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-supply-recommended",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "dual_min_V": 2.25,
+        "dual_max_V": 18,
+        "single_min_V": 4.5,
+        "single_max_V": 36
+      },
+      "unit": "V",
+      "conditions": "TA -40..125 C.",
+      "locator": "Section 6.3 Recommended Operating Conditions, Supply voltage row, physical PDF index 4, printed 5",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-offset-voltage",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_uV": 25,
+        "max_uV": 100
+      },
+      "unit": "uV",
+      "conditions": "VS = +/-18 V, TA = 25 C, VCM = VS/2.",
+      "locator": "Section 6.7 table, OFFSET VOLTAGE VOS row, physical PDF index 6, printed 7",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-bias-current",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "max_25C_pA": 20,
+        "max_full_temp_nA": 5
+      },
+      "unit": "pA / nA",
+      "conditions": "TA = 25 C and TA = -40..125 C; the 15 nA row is for the PW package only and does not apply.",
+      "locator": "Section 6.7 table, INPUT BIAS CURRENT IB rows, physical PDF index 6, printed 7",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-common-mode-range",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "min": "(V-) - 0.1 V",
+        "max": "(V+) + 0.1 V"
+      },
+      "unit": "V",
+      "conditions": "VS = +/-4..+/-18 V; CMRR degrades for VCM above (V+) - 3 V.",
+      "locator": "Section 6.7 table, INPUT VOLTAGE VCM row, physical PDF index 6, printed 7",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-output-swing",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "no_load_mV": 25,
+        "rl_10k_mV": 125,
+        "rl_2k_mV": 500
+      },
+      "unit": "mV from either rail, max",
+      "conditions": "TA = 25 C, RLOAD to VS/2.",
+      "locator": "Section 6.7 (continued) table, OUTPUT VO rows, physical PDF index 7, printed 8",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-quiescent-current",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": 1.5,
+      "unit": "mA per amplifier (max, full temperature)",
+      "conditions": "IO = 0, TA = -40..125 C; 1.3 mA max at 25 C.",
+      "locator": "Section 6.7 (continued) table, POWER SUPPLY IQ rows, physical PDF index 7, printed 8",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-thermal-d",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "THERMAL_SOA",
+      "value": 107.9,
+      "unit": "C/W",
+      "conditions": "RthetaJA, OPA2197 in D (SOIC) 8 pins, JEDEC board.",
+      "locator": "Section 6.5 Thermal Information: OPA2197 table, D column RthetaJA row, physical PDF index 5, printed 6",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-package-land",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "body_mm": "4.81-5.00 x 3.81-3.98",
+        "height_max_mm": 1.75,
+        "lead_span_mm": "5.80-6.19",
+        "pitch_mm": 1.27,
+        "ti_land_pad_mm": "1.55 x 0.6",
+        "ti_land_row_dim_mm": 5.4,
+        "kicad_pad_mm": "1.95 x 0.6",
+        "kicad_row_centres_mm": 4.95
+      },
+      "unit": "mm",
+      "conditions": "TI D0008A drawing 4214825/C; project footprint SOIC-8_3.9x4.9mm_P1.27mm (KiCad IPC family land), whose longer pads reach further under the lead heel.",
+      "locator": "Package outline D0008A and Example board layout figures, physical PDF index 49-50, printed label none (mechanical pages)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-lcsc-identity",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C139363",
+        "manufacturer": "Texas Instruments",
+        "mpn": "OPA2197IDR",
+        "variant": "listed model OPA2197IDR, brand Texas Instruments, package SOIC-8; JLCPCB library Extended; stock 167 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C139363 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-application",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-project",
+      "class": "PROJECT_STATE",
+      "value": "U6. One half sums FREQ and its CV through the temperature compensation, the other drives the control pins of both integrators. Placed as tzdm-vcf-3u: U6.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-procurement",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C139363: 1 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa2197idr-mechanical-fit",
+      "record_id": "rec-opa2197idr",
+      "source_id": "src-opa2197idr-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-tfpt0603l1001fv-law",
+      "record_ids": [
+        "rec-tfpt0603l1001fv"
+      ],
+      "fact_ids": [
+        "fact-tfpt0603l1001fv-temperature-coefficient",
+        "fact-tfpt0603l1001fv-resistance-curve"
+      ],
+      "conditions": "With 300 ohm in series the feedback grows by about 3150 ppm/K, the slope of a chip that is 20 K warmer than the board. The tolerance of the coefficient alone leaves up to 2.6 cents per degree at 440 Hz.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-tfpt0603l1001fv-heat",
+      "record_ids": [
+        "rec-tfpt0603l1001fv"
+      ],
+      "fact_ids": [
+        "fact-tfpt0603l1001fv-self-heating"
+      ],
+      "conditions": "At most 0.2 V stands across the feedback, so the part takes less than 0.03 mW and warms itself by less than 0.02 K.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

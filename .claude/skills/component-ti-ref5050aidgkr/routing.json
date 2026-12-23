@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-ref5050aidgkr",
+      "record_id": "rec-ref5050aidgkr",
+      "aliases": {
+        "mpn": [
+          "REF5050AIDGKR"
+        ],
+        "lcsc": [
+          "C194571"
+        ],
+        "manufacturer": [
+          "Texas Instruments"
+        ],
+        "function": [
+          "5 V reference"
+        ]
+      },
+      "positive": [
+        "check REF5050AIDGKR pinout",
+        "review the 5 V reference REF5050AIDGKR",
+        "audit C194571"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

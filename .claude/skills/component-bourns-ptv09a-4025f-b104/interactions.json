@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-ptv09a-4025f-b104-centre",
+      "record_ids": [
+        "rec-ptv09a-4025f-b104"
+      ],
+      "fact_ids": [
+        "fact-ptv09a-4025f-b104-ratings",
+        "fact-ptv09a-4025f-b104-pinout-rotation"
+      ],
+      "conditions": "A CV depth pot has no effect where both parts of the track are equal, which is not exactly the mechanical centre: this model has no detent.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-ptv09a-4025f-b104-ends",
+      "record_ids": [
+        "rec-ptv09a-4025f-b104"
+      ],
+      "fact_ids": [
+        "fact-ptv09a-4025f-b104-ratings",
+        "fact-ptv09a-4025f-b104-pinout-rotation"
+      ],
+      "conditions": "The remaining resistance at the end of GAIN leaves a small voltage. A 3.32 M resistor to -5 V moves the point of zero gain above it, so that a closed pot is silent.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

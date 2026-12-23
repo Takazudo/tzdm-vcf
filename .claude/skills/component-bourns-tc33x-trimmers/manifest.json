@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "component-bourns-tc33x-trimmers",
+  "records": [
+    {
+      "record_id": "rec-tc33x-2-103e",
+      "line_id": "line-tc33x-2-103e",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "TC33X-2-103E",
+      "manufacturer": "Bourns",
+      "lcsc": "C719176",
+      "package": "3 mm SMD trimmer",
+      "source_ids": [
+        "src-tc33x-2-103e-datasheet",
+        "src-tc33x-2-103e-jlcpcb",
+        "src-tc33x-2-103e-project"
+      ],
+      "fact_ids": [
+        "fact-tc33x-2-103e-manufacturer",
+        "fact-tc33x-2-103e-identity",
+        "fact-tc33x-2-103e-nominal",
+        "fact-tc33x-2-103e-power",
+        "fact-tc33x-2-103e-tcr",
+        "fact-tc33x-2-103e-body",
+        "fact-tc33x-2-103e-pinout",
+        "fact-tc33x-2-103e-operating-temperature",
+        "fact-tc33x-2-103e-lcsc-identity",
+        "fact-tc33x-2-103e-application",
+        "fact-tc33x-2-103e-procurement",
+        "fact-tc33x-2-103e-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-tc33x-2-103e-range"
+      ],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

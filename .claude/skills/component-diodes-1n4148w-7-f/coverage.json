@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-exact-orderable-identity",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "Manufacturer and exact orderable confirmed in the Diodes ordering table; LCSC identity confirmed on the distributor listing.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-manufacturer",
+        "fact-diodes-1n4148w-7-f-orderable-identity",
+        "fact-diodes-1n4148w-7-f-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-pinout",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "pinout",
+      "status": "COVERED",
+      "reason": "Cathode band polarity from the primary data sheet; pad numbering follows the project SOD-123 convention.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-pinout"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-electrical-limits",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "Limits, VF and leakage primary-source confirmed. No VF guarantee below 1 mA; bridge behaviour near 0.5 mA stays with the interaction.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-limits",
+        "fact-diodes-1n4148w-7-f-vf",
+        "fact-diodes-1n4148w-7-f-ir-ct"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-package-and-land",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "SOD123 outline and suggested land primary-source confirmed; the project land covers the worst-case leads.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-package-land"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-project-operating-point",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-procurement",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-diodes-1n4148w-7-f-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-diodes-1n4148w-7-f-mechanical-fit",
+      "record_id": "rec-diodes-1n4148w-7-f",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-diodes-1n4148w-7-f-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-diodes-1n4148w-7-f-mechanical-fit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-tc33x-2-103e-range",
+      "record_ids": [
+        "rec-tc33x-2-103e"
+      ],
+      "fact_ids": [
+        "fact-tc33x-2-103e-nominal",
+        "fact-tc33x-2-103e-tcr"
+      ],
+      "conditions": "The trimmer is about a tenth of the resistance in its path, so its drift of 250 ppm/C counts for about 20 ppm/C of the scale. The track tolerance of 25 % changes the range that is left; see the gate scale_range.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

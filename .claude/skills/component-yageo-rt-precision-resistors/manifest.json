@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "skill": "component-yageo-rt-precision-resistors",
+  "records": [
+    {
+      "record_id": "rec-rt0603brd07300rl",
+      "line_id": "line-rt0603brd07300rl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD07300RL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705763",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd07300rl-ds",
+        "src-rt0603brd07300rl-jlcpcb",
+        "src-rt0603brd07300rl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd07300rl-manufacturer",
+        "fact-rt0603brd07300rl-orderable-identity",
+        "fact-rt0603brd07300rl-ratings",
+        "fact-rt0603brd07300rl-tolerance-tcr",
+        "fact-rt0603brd07300rl-stability",
+        "fact-rt0603brd07300rl-dimensions",
+        "fact-rt0603brd07300rl-resistance",
+        "fact-rt0603brd07300rl-lcsc-identity",
+        "fact-rt0603brd07300rl-application",
+        "fact-rt0603brd07300rl-procurement",
+        "fact-rt0603brd07300rl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd071kl",
+      "line_id": "line-rt0603brd071kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD071KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C110776",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd071kl-ds",
+        "src-rt0603brd071kl-jlcpcb",
+        "src-rt0603brd071kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd071kl-manufacturer",
+        "fact-rt0603brd071kl-orderable-identity",
+        "fact-rt0603brd071kl-ratings",
+        "fact-rt0603brd071kl-tolerance-tcr",
+        "fact-rt0603brd071kl-stability",
+        "fact-rt0603brd071kl-dimensions",
+        "fact-rt0603brd071kl-resistance",
+        "fact-rt0603brd071kl-lcsc-identity",
+        "fact-rt0603brd071kl-application",
+        "fact-rt0603brd071kl-procurement",
+        "fact-rt0603brd071kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd079k09l",
+      "line_id": "line-rt0603brd079k09l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD079K09L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861611",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd079k09l-ds",
+        "src-rt0603brd079k09l-jlcpcb",
+        "src-rt0603brd079k09l-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd079k09l-manufacturer",
+        "fact-rt0603brd079k09l-orderable-identity",
+        "fact-rt0603brd079k09l-ratings",
+        "fact-rt0603brd079k09l-tolerance-tcr",
+        "fact-rt0603brd079k09l-stability",
+        "fact-rt0603brd079k09l-dimensions",
+        "fact-rt0603brd079k09l-resistance",
+        "fact-rt0603brd079k09l-lcsc-identity",
+        "fact-rt0603brd079k09l-application",
+        "fact-rt0603brd079k09l-procurement",
+        "fact-rt0603brd079k09l-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0730kl",
+      "line_id": "line-rt0603brd0730kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0730KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C723585",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0730kl-ds",
+        "src-rt0603brd0730kl-jlcpcb",
+        "src-rt0603brd0730kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0730kl-manufacturer",
+        "fact-rt0603brd0730kl-orderable-identity",
+        "fact-rt0603brd0730kl-ratings",
+        "fact-rt0603brd0730kl-tolerance-tcr",
+        "fact-rt0603brd0730kl-stability",
+        "fact-rt0603brd0730kl-dimensions",
+        "fact-rt0603brd0730kl-resistance",
+        "fact-rt0603brd0730kl-lcsc-identity",
+        "fact-rt0603brd0730kl-application",
+        "fact-rt0603brd0730kl-procurement",
+        "fact-rt0603brd0730kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0730k1l",
+      "line_id": "line-rt0603brd0730k1l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0730K1L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705764",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0730k1l-ds",
+        "src-rt0603brd0730k1l-jlcpcb",
+        "src-rt0603brd0730k1l-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0730k1l-manufacturer",
+        "fact-rt0603brd0730k1l-orderable-identity",
+        "fact-rt0603brd0730k1l-ratings",
+        "fact-rt0603brd0730k1l-tolerance-tcr",
+        "fact-rt0603brd0730k1l-stability",
+        "fact-rt0603brd0730k1l-dimensions",
+        "fact-rt0603brd0730k1l-resistance",
+        "fact-rt0603brd0730k1l-lcsc-identity",
+        "fact-rt0603brd0730k1l-application",
+        "fact-rt0603brd0730k1l-procurement",
+        "fact-rt0603brd0730k1l-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0733kl",
+      "line_id": "line-rt0603brd0733kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0733KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705768",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0733kl-ds",
+        "src-rt0603brd0733kl-jlcpcb",
+        "src-rt0603brd0733kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0733kl-manufacturer",
+        "fact-rt0603brd0733kl-orderable-identity",
+        "fact-rt0603brd0733kl-ratings",
+        "fact-rt0603brd0733kl-tolerance-tcr",
+        "fact-rt0603brd0733kl-stability",
+        "fact-rt0603brd0733kl-dimensions",
+        "fact-rt0603brd0733kl-resistance",
+        "fact-rt0603brd0733kl-lcsc-identity",
+        "fact-rt0603brd0733kl-application",
+        "fact-rt0603brd0733kl-procurement",
+        "fact-rt0603brd0733kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0734kl",
+      "line_id": "line-rt0603brd0734kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0734KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C705770",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0734kl-ds",
+        "src-rt0603brd0734kl-jlcpcb",
+        "src-rt0603brd0734kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0734kl-manufacturer",
+        "fact-rt0603brd0734kl-orderable-identity",
+        "fact-rt0603brd0734kl-ratings",
+        "fact-rt0603brd0734kl-tolerance-tcr",
+        "fact-rt0603brd0734kl-stability",
+        "fact-rt0603brd0734kl-dimensions",
+        "fact-rt0603brd0734kl-resistance",
+        "fact-rt0603brd0734kl-lcsc-identity",
+        "fact-rt0603brd0734kl-application",
+        "fact-rt0603brd0734kl-procurement",
+        "fact-rt0603brd0734kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0750kl",
+      "line_id": "line-rt0603brd0750kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0750KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861451",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0750kl-ds",
+        "src-rt0603brd0750kl-jlcpcb",
+        "src-rt0603brd0750kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0750kl-manufacturer",
+        "fact-rt0603brd0750kl-orderable-identity",
+        "fact-rt0603brd0750kl-ratings",
+        "fact-rt0603brd0750kl-tolerance-tcr",
+        "fact-rt0603brd0750kl-stability",
+        "fact-rt0603brd0750kl-dimensions",
+        "fact-rt0603brd0750kl-resistance",
+        "fact-rt0603brd0750kl-lcsc-identity",
+        "fact-rt0603brd0750kl-application",
+        "fact-rt0603brd0750kl-procurement",
+        "fact-rt0603brd0750kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0751kl",
+      "line_id": "line-rt0603brd0751kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0751KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861458",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0751kl-ds",
+        "src-rt0603brd0751kl-jlcpcb",
+        "src-rt0603brd0751kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0751kl-manufacturer",
+        "fact-rt0603brd0751kl-orderable-identity",
+        "fact-rt0603brd0751kl-ratings",
+        "fact-rt0603brd0751kl-tolerance-tcr",
+        "fact-rt0603brd0751kl-stability",
+        "fact-rt0603brd0751kl-dimensions",
+        "fact-rt0603brd0751kl-resistance",
+        "fact-rt0603brd0751kl-lcsc-identity",
+        "fact-rt0603brd0751kl-application",
+        "fact-rt0603brd0751kl-procurement",
+        "fact-rt0603brd0751kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0760k4l",
+      "line_id": "line-rt0603brd0760k4l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0760K4L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861495",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0760k4l-ds",
+        "src-rt0603brd0760k4l-jlcpcb",
+        "src-rt0603brd0760k4l-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0760k4l-manufacturer",
+        "fact-rt0603brd0760k4l-orderable-identity",
+        "fact-rt0603brd0760k4l-ratings",
+        "fact-rt0603brd0760k4l-tolerance-tcr",
+        "fact-rt0603brd0760k4l-stability",
+        "fact-rt0603brd0760k4l-dimensions",
+        "fact-rt0603brd0760k4l-resistance",
+        "fact-rt0603brd0760k4l-lcsc-identity",
+        "fact-rt0603brd0760k4l-application",
+        "fact-rt0603brd0760k4l-procurement",
+        "fact-rt0603brd0760k4l-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd0763k4l",
+      "line_id": "line-rt0603brd0763k4l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD0763K4L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C326723",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd0763k4l-ds",
+        "src-rt0603brd0763k4l-jlcpcb",
+        "src-rt0603brd0763k4l-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd0763k4l-manufacturer",
+        "fact-rt0603brd0763k4l-orderable-identity",
+        "fact-rt0603brd0763k4l-ratings",
+        "fact-rt0603brd0763k4l-tolerance-tcr",
+        "fact-rt0603brd0763k4l-stability",
+        "fact-rt0603brd0763k4l-dimensions",
+        "fact-rt0603brd0763k4l-resistance",
+        "fact-rt0603brd0763k4l-lcsc-identity",
+        "fact-rt0603brd0763k4l-application",
+        "fact-rt0603brd0763k4l-procurement",
+        "fact-rt0603brd0763k4l-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rt0603brd07110kl",
+      "line_id": "line-rt0603brd07110kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RT0603BRD07110KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C326736",
+      "package": "0603",
+      "source_ids": [
+        "src-rt0603brd07110kl-ds",
+        "src-rt0603brd07110kl-jlcpcb",
+        "src-rt0603brd07110kl-project"
+      ],
+      "fact_ids": [
+        "fact-rt0603brd07110kl-manufacturer",
+        "fact-rt0603brd07110kl-orderable-identity",
+        "fact-rt0603brd07110kl-ratings",
+        "fact-rt0603brd07110kl-tolerance-tcr",
+        "fact-rt0603brd07110kl-stability",
+        "fact-rt0603brd07110kl-dimensions",
+        "fact-rt0603brd07110kl-resistance",
+        "fact-rt0603brd07110kl-lcsc-identity",
+        "fact-rt0603brd07110kl-application",
+        "fact-rt0603brd07110kl-procurement",
+        "fact-rt0603brd07110kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

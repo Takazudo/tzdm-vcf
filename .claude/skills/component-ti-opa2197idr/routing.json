@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-opa2197idr",
+      "record_id": "rec-opa2197idr",
+      "aliases": {
+        "mpn": [
+          "OPA2197IDR"
+        ],
+        "lcsc": [
+          "C139363"
+        ],
+        "manufacturer": [
+          "Texas Instruments"
+        ],
+        "function": [
+          "dual op amp of the FREQ control"
+        ]
+      },
+      "positive": [
+        "check OPA2197IDR pinout",
+        "review the dual op amp of the FREQ control OPA2197IDR",
+        "audit C139363"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

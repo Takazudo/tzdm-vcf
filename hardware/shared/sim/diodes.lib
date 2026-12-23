@@ -1,0 +1,9 @@
+* Data-sheet-fitted substitutes, not vendor SPICE models.
+* SS14: Vishay SS12-SS16 data sheet Fig. 3, typical readings. Copied from Takazudo/tzdm-ao@ba6106f
+* hardware/shared/sim/models/fitted-diodes.lib, where fit.py and its README give the fit.
+.model D_SS14_TYP D (IS=3.1177e-07 N=1.00 RS=0.07 EG=0.69 XTI=2 CJO=200p M=0.5 TT=10n BV=40 IBV=0.2m)
+* 1N4148W: fit to the maximum forward voltage of the data sheet table, from the same tzdm-ao file.
+* Its reverse current, 25 nA at 20 V and 25 C with a factor of 1000 to 150 C, is a source in run.py.
+.model D_1N4148W_MAXVF D (IS=5.0438e-10 N=1.92 RS=1.92 EG=1.11 XTI=3 CJO=2p M=0.3 TT=4n BV=100 IBV=1u)
+* BAV99, one diode: fit to the typical curves of the Nexperia data sheet of 1 July 2022, Fig. 1. Copied from Takazudo/tzdm-fold@08468df.
+.model D_BAV99_TYP D (IS=4.147e-09 N=1.886 RS=2.47 EG=1.145 XTI=3 CJO=1.5p M=0.33 VJ=0.6 TT=4n BV=100 IBV=0.5u)

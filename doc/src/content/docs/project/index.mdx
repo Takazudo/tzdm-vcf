@@ -1,0 +1,38 @@
+---
+title: "Filter and VCA"
+description: "Voltage-controlled filter with LP, BP and HP outputs and a dry VCA for Eurorack 3U, 8HP. Digital design on physical hold."
+sidebar_position: 1
+---
+
+Takazudo Modular (tzdm) filter. One input feeds a filter with three outputs at the same time, and a separate amplifier that turns the **unfiltered** signal up and down.
+
+**The circuit is designed and passes its simulated checks.** The board and the panel come next. Nothing is ordered, built or measured.
+
+## Three controls, each with its own CV
+
+| Row | Jack | Knob | Knob | What it does |
+| --- | --- | --- | --- | --- |
+| 1 | FREQ CV | FREQ | FREQ CV depth | Cutoff, about 20 Hz to 17 kHz |
+| 2 | RES CV | RES | RES CV depth | Resonance, up to a self-made sine wave |
+| 3 | GAIN CV | GAIN | GAIN CV depth | Volume of OUT only |
+
+| Jack | Signal |
+| --- | --- |
+| IN | Input for the filter and the amplifier |
+| OUT | The input through the GAIN amplifier, **not filtered** |
+| LP | Low-pass: keeps what is below the cutoff |
+| BP | Band-pass: keeps what is around the cutoff |
+| HP | High-pass: keeps what is above the cutoff |
+
+- **A depth knob** adds its CV when turned right, ignores it in the middle, and subtracts it when turned left.
+- **GAIN does not touch LP, BP and HP.** This is the owner's decision.
+- **FREQ CV at full depth is meant for 1 V per octave.** One trimmer on the rear, SCALE, sets it. Tracking is approximate and not measured.
+
+| | |
+| --- | --- |
+| Format | Eurorack 3U, 8HP, one board |
+| Filter | LP and HP fall by 12 dB per octave |
+| Coupling | DC from IN to every output |
+| Power | 10-pin shrouded header, ±12 V, at most about 40 mA per rail by calculation |
+
+The [architecture](/docs/architecture/) explains the circuit. The [verification](/docs/verification/) page lists the results, and [next actions](/docs/project/next-actions/) what is still open.

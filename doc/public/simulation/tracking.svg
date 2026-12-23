@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" font-family="system-ui, sans-serif" font-size="13">
+<title>Error of the oscillation against exact octaves, simulated</title>
+<desc>Simulated, not measured. Circuit 34fe243bb750518b51a70f4b93eb2c794f89eacd1f1558ffa959cf9274034344</desc>
+<rect width="640" height="380" rx="6" fill="#ffffff"/>
+<text x="60.0" y="26.0" fill="#1f2328" font-weight="600">Oscillation at full RES, FREQ CV at one octave per volt</text>
+<line x1="60" x2="610" y1="320.0" y2="320.0" stroke="#d8dee4"/>
+<text x="52.0" y="324.0" fill="#59636e" text-anchor="end">-60</text>
+<line x1="60" x2="610" y1="268.0" y2="268.0" stroke="#d8dee4"/>
+<text x="52.0" y="272.0" fill="#59636e" text-anchor="end">-40</text>
+<line x1="60" x2="610" y1="216.0" y2="216.0" stroke="#d8dee4"/>
+<text x="52.0" y="220.0" fill="#59636e" text-anchor="end">-20</text>
+<line x1="60" x2="610" y1="164.0" y2="164.0" stroke="#59636e"/>
+<text x="52.0" y="168.0" fill="#59636e" text-anchor="end">0</text>
+<line x1="60" x2="610" y1="112.0" y2="112.0" stroke="#d8dee4"/>
+<text x="52.0" y="116.0" fill="#59636e" text-anchor="end">20</text>
+<line x1="60" x2="610" y1="60.0" y2="60.0" stroke="#d8dee4"/>
+<text x="52.0" y="64.0" fill="#59636e" text-anchor="end">40</text>
+<line x1="60.0" x2="60.0" y1="60" y2="320" stroke="#d8dee4"/>
+<text x="60.0" y="338.0" fill="#59636e" text-anchor="middle">50 Hz</text>
+<line x1="126.8" x2="126.8" y1="60" y2="320" stroke="#d8dee4"/>
+<text x="126.8" y="338.0" fill="#59636e" text-anchor="middle">100</text>
+<line x1="348.9" x2="348.9" y1="60" y2="320" stroke="#d8dee4"/>
+<text x="348.9" y="338.0" fill="#59636e" text-anchor="middle">1 k</text>
+<line x1="570.9" x2="570.9" y1="60" y2="320" stroke="#d8dee4"/>
+<text x="570.9" y="338.0" fill="#59636e" text-anchor="middle">10 k</text>
+<line x1="610.0" x2="610.0" y1="60" y2="320" stroke="#d8dee4"/>
+<text x="610.0" y="338.0" fill="#59636e" text-anchor="middle"></text>
+<text x="335.0" y="356.0" fill="#59636e" text-anchor="middle">Frequency</text>
+<text x="52.0" y="48.0" fill="#59636e" text-anchor="end">cents</text>
+<polyline points="69.2,154.8 136.0,162.2 202.9,164.4 269.7,164.0 336.5,162.5 403.4,160.8 470.2,159.7 537.1,160.3 603.9,163.5" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<line x1="68.0" x2="86.0" y1="44" y2="44" stroke="#2a78d6" stroke-width="3"/>
+<text x="92.0" y="48.0" fill="#1f2328">500 kHz cell</text>
+<polyline points="69.2,158.5 136.0,164.0 202.9,164.7 269.7,164.0 336.5,164.4 403.4,169.0 470.2,182.8 537.1,214.1 603.9,274.5" fill="none" stroke="#c2571a" stroke-width="2" stroke-linejoin="round"/>
+<line x1="248.7" x2="266.7" y1="44" y2="44" stroke="#c2571a" stroke-width="3"/>
+<text x="272.7" y="48.0" fill="#1f2328">250 kHz cell</text>
+<polyline points="69.2,152.9 136.0,161.4 202.9,164.2 269.7,164.0 336.5,161.5 403.4,156.6 470.2,147.8 537.1,132.1 603.9,102.3" fill="none" stroke="#3a8a4d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="429.3" x2="447.3" y1="44" y2="44" stroke="#3a8a4d" stroke-width="3"/>
+<text x="453.3" y="48.0" fill="#1f2328">1000 kHz cell</text>
+</svg>

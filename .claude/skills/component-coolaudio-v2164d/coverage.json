@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-v2164d-exact-orderable-identity",
+      "record_id": "rec-v2164d",
+      "domain": "exact orderable identity",
+      "status": "OPEN",
+      "reason": "The values were read in the copy that a distributor serves; CoolAudio serves none.",
+      "fact_ids": [
+        "fact-v2164d-manufacturer",
+        "fact-v2164d-orderable-identity"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-manufacturer",
+        "fact-v2164d-orderable-identity"
+      ]
+    },
+    {
+      "coverage_id": "cov-v2164d-pinout",
+      "record_id": "rec-v2164d",
+      "domain": "pinout",
+      "status": "OPEN",
+      "reason": "The values were read in the copy that a distributor serves; CoolAudio serves none.",
+      "fact_ids": [
+        "fact-v2164d-pinout"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-pinout"
+      ]
+    },
+    {
+      "coverage_id": "cov-v2164d-package-and-land",
+      "record_id": "rec-v2164d",
+      "domain": "package and land",
+      "status": "OPEN",
+      "reason": "The values were read in the copy that a distributor serves; CoolAudio serves none.",
+      "fact_ids": [
+        "fact-v2164d-package"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-package"
+      ]
+    },
+    {
+      "coverage_id": "cov-v2164d-electrical-limits",
+      "record_id": "rec-v2164d",
+      "domain": "electrical limits",
+      "status": "OPEN",
+      "reason": "The values were read in the copy that a distributor serves; CoolAudio serves none.",
+      "fact_ids": [
+        "fact-v2164d-supply-absolute",
+        "fact-v2164d-supply-recommended",
+        "fact-v2164d-supply-current",
+        "fact-v2164d-control-impedance",
+        "fact-v2164d-feedthrough",
+        "fact-v2164d-input-output-current",
+        "fact-v2164d-gain-law"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-supply-absolute",
+        "fact-v2164d-supply-recommended",
+        "fact-v2164d-supply-current",
+        "fact-v2164d-control-impedance",
+        "fact-v2164d-feedthrough",
+        "fact-v2164d-input-output-current",
+        "fact-v2164d-gain-law"
+      ]
+    },
+    {
+      "coverage_id": "cov-v2164d-project-operating-point",
+      "record_id": "rec-v2164d",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-v2164d-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-v2164d-procurement",
+      "record_id": "rec-v2164d",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-v2164d-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-v2164d-mechanical-fit",
+      "record_id": "rec-v2164d",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-v2164d-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-v2164d-mechanical-fit"
+      ]
+    }
+  ]
+}

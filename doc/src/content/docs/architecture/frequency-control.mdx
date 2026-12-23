@@ -1,0 +1,72 @@
+---
+title: "FREQ control"
+description: "Exponential control voltage for 2164 cells with temperature compensation: how it works, simulated tracking, weaknesses and files to copy."
+sidebar_position: 3
+---
+
+This block turns the FREQ knob and FREQ CV into the control voltage of the two integrators. Other modules with 2164 cells can copy it.
+
+**It is simulated, not built.** Real tracking is a bench result that does not exist yet.
+
+## The 2164 is already exponential
+
+The gain of a 2164 cell follows its control voltage in decibels, so equal voltage steps give equal musical steps. No transistor pair is needed. One octave is 6.02 dB, which takes about 190 mV.
+
+```mermaid
+flowchart LR
+  K["FREQ knob, 34 kΩ"] --> S["Sum, about −19 mV per octave"]
+  C["FREQ CV after its depth, 63.4 kΩ + SCALE"] --> S
+  N["−5 V, 33 kΩ"] --> S
+  S --> A["× 10.09"] --> D["Diode, 470 Ω"] --> V["VCF"] --> U["Control pins of both integrators"]
+```
+
+- **The highest cutoff is an exact stop.** The second amplifier can push `VCF` up only, because of the diode. The control pins pull it back to 0 V, and 0 V is the highest cutoff. A CV far above the range cannot drive the filter further.
+- **−5 V sets the lowest cutoff** when the knob is at zero.
+- **SCALE** is a trimmer in series with the CV resistor. It covers cells of 29.9 to 34.1 mV per dB.
+
+## A resistor beside the chip corrects the temperature
+
+The slope of a 2164 grows with its absolute temperature: 0.33 % per degree. Without a correction, A at 440 Hz would drift by about 22 cents per degree.
+
+The feedback of the sum is therefore a nickel resistor, Vishay TFPT0603L1001FV, 1 kΩ with +4110 ppm per degree. 300 Ω in series lowers that to about +3150 ppm. This fits a chip that is about 20 K warmer than the board. **The whole control voltage goes through this resistor**, the knob and the −5 V part too, so the correction holds at every cutoff.
+
+Only 0.2 V stands across the resistor. At 2 V its own heat would detune it. It must stand directly beside U1.
+
+## Results
+
+![Simulated tracking error of the oscillation in cents from 55 Hz to 14 kHz](/simulation/tracking.svg)
+
+| Simulated, nominal parts | Result |
+| --- | --- |
+| Range of the knob | 19.6 Hz to 17.8 kHz (SSI2164), 18.9 Hz to 17.3 kHz (V2164) |
+| The same if the pot keeps 500 Ω at each end | 27.6 Hz to 12.3 kHz. A CV still reaches the full range |
+| Spread of the cutoff over tolerances | 0.33 octaves if everything adds up |
+| Tracking of the oscillation after SCALE is set | within 3.5 cents from 55 Hz to 14 kHz |
+| The same with cells of 250 kHz or 1 MHz instead of 500 kHz | −42 or +24 cents at 14 kHz, within 20 cents up to 7 kHz |
+| Drift at 440 Hz, 15 to 35 °C | 0.4 cents per degree or less |
+| The same at the tolerance limits of the nickel resistor | up to 2.6 cents per degree |
+| One degree of rotation of SCALE | 0.85 cents per octave |
+| Recovery from a CV far outside the range | 19 µs |
+
+## Known weaknesses
+
+- **The slope of the 2164 has no printed tolerance.** The range of SCALE is an estimate with room on both sides.
+- **The 20 K are an assumption.** If the chip runs hotter or cooler, some drift remains, and the pitch moves while the module warms up.
+- **The bandwidth of the cells decides the top octave.** The data sheet lists 500 kHz as typical, without a limit.
+- **Few pieces of the reference and the nickel resistor were in stock.** See the [parts stock](/docs/project/parts-stock/).
+
+## Files to take
+
+| What | Where |
+| --- | --- |
+| Circuit | `frequency_control()` in `hardware/shared/gen/spec.py`, and `_integrator()` for the cells it drives |
+| Netlist check | `_frequency()` in `hardware/shared/gen/verify.py` with its deliberate faults |
+| Simulation | gates `track`, `scale_range`, `temperature` and `extremes` in `hardware/shared/sim/run.py` |
+| Part evidence | `component-vishay-tfpt0603l1001fv` under `.claude/skills/` |
+
+Keep these relations when you change values:
+
+- Nothing else may pull at `VCF`, or the stop at 0 V is no longer exact.
+- Take the feedback of the second amplifier from `VCF`, behind the diode.
+- Both cells that share `VCF` must be in one chip, with the nickel resistor beside it.
+- Keep the voltage across the nickel resistor small.

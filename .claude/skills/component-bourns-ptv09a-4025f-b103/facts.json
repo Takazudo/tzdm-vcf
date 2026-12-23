@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-manufacturer",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "PROJECT_STATE",
+      "value": "Bourns",
+      "unit": "NONE",
+      "conditions": "Manufacturer.",
+      "locator": "src-ptv09a-4025f-b103-ds title block, physical PDF index 0",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-orderable-identity",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "model": "PTV09A",
+        "terminal_config": "4 horizontal/rear mount, bushingless",
+        "option": "0 no detent",
+        "shaft_length_mm": 25,
+        "shaft": "F flat insulated",
+        "taper_resistance": "B103 linear 10 kOhm"
+      },
+      "unit": "NONE",
+      "conditions": "Decoded from the How To Order key; differs from the fitted 4020F only in the shaft length code.",
+      "locator": "src-ptv09a-4025f-b103-ds How To Order figure rows, physical PDF index 0",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-ratings",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "power_W": 0.05,
+        "max_V_DC": 20,
+        "tolerance_pct": 20,
+        "temp_C": "-10..+50",
+        "mech_angle_deg": 280,
+        "life_cycles": 10000
+      },
+      "unit": "W / V / % / C / deg / cycles",
+      "conditions": "Linear taper.",
+      "locator": "src-ptv09a-4025f-b103-ds Electrical, Environmental and Mechanical Characteristics tables, physical PDF index 0",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-pinout-rotation",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "PROJECT_STATE",
+      "value": "Terminals 1, 2 (wiper), 3 as the fitted part; terminal 1-2 output rises with rotation from full CCW.",
+      "unit": "NONE",
+      "conditions": "Same schematic and taper chart as PTV09A-4020F.",
+      "locator": "src-ptv09a-4025f-b103-ds Schematic figure (index 0) and B Series Tapers chart (index 3)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-shaft",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "shaft_L_mm": "25 +/-0.5",
+        "flat_len_F_mm": 12,
+        "shaft_dia_mm": "6.0 +0.0/-0.1",
+        "flat_mm": 4.5
+      },
+      "unit": "mm",
+      "conditions": "F-type shaft; L from the rear seating datum.",
+      "locator": "src-ptv09a-4025f-b103-ds Shaft Styles F-Type L/F table and PTV09A-4 figure, physical PDF index 1, printed 2 (not printed)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-pcb-layout",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "terminal_holes": "3 x dia 1.0 +0.2, pitch 2.5",
+        "tab_holes": "2 x 1.8 x 2.2 (+0.2) slots, 10.6 apart",
+        "row_offset_mm": 7.0,
+        "project": "identical to the fitted tzdm-vcf:PTV09A-4020F footprint (shaft length does not change the land)"
+      },
+      "unit": "mm",
+      "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths.",
+      "locator": "src-ptv09a-4025f-b103-ds RECOMMENDED PCB LAYOUT (HORIZONTAL/REAR MOUNT) figure, physical PDF index 0",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-end-resistance",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": "500 ohms or 1 % maximum",
+      "unit": "NONE",
+      "conditions": "Residual resistance at either end stop, as printed. It shortens the reach of a knob by up to 5 % at each end.",
+      "locator": "src-ptv09a-4025f-b103-ds Electrical Characteristics, row Residual Resistance, physical PDF index 0",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-lcsc-identity",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C7262626",
+        "manufacturer": "Bourns",
+        "mpn": "PTV09A-4025F-B103",
+        "variant": "listed model PTV09A-4025F-B103, brand BOURNS, package Plugin; JLCPCB library Extended; stock 117 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C7262626 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-application",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-project",
+      "class": "PROJECT_STATE",
+      "value": "FREQ and RES, each across +5 V. The low resistance keeps the bend that the load of the wiper causes small. Placed as tzdm-vcf-3u: RV1, RV2.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-procurement",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C7262626: 2 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ptv09a-4025f-b103-mechanical-fit",
+      "record_id": "rec-ptv09a-4025f-b103",
+      "source_id": "src-ptv09a-4025f-b103-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

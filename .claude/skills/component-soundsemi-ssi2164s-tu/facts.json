@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-ssi2164s-tu-manufacturer",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "PROJECT_STATE",
+      "value": "Sound Semiconductor",
+      "unit": "NONE",
+      "conditions": "Manufacturer of the exact orderable.",
+      "locator": "Page 1 (index 0), title block and footer",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-orderable-identity",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "SSI2164S-TU",
+        "package": "16-lead SOP",
+        "packing": "tube, 50",
+        "other": "SSI2164S-RT is the same part on a reel of 3000"
+      },
+      "unit": "NONE",
+      "conditions": "Exact orderable row; not stock.",
+      "locator": "Page 2 (index 1), table Ordering Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-pinout",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "PROJECT_STATE",
+      "value": "pin 1 MODE; 2 IIN1; 3 VC1; 4 IOUT1; 5 IOUT2; 6 VC2; 7 IIN2; 8 GND; 9 V-; 10 IIN3; 11 VC3; 12 IOUT3; 13 IOUT4; 14 VC4; 15 IIN4; 16 V+",
+      "unit": "NONE",
+      "conditions": "Equal to the SSM2164 and V2164.",
+      "locator": "Page 1 (index 0), figure Pin Connections; page 3 (index 2), table Pin Descriptions",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-package",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "outline": "JEDEC MS-012-AC",
+        "body_mm": "9.9 x 3.9 nominal",
+        "pitch_mm": 1.27,
+        "project_land": "tzdm-vcf:SOIC-16_3.9x9.9mm_P1.27mm (KiCad)"
+      },
+      "unit": "mm",
+      "conditions": "The sheet names the JEDEC outline; the mechanical drawing is a separate document that was not read. The body size is that of the outline.",
+      "locator": "Page 2 (index 1), note below table Ordering Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-supply-absolute",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": 20,
+      "unit": "V, per rail",
+      "conditions": "Stress rating only.",
+      "locator": "Page 2 (index 1), table Absolute Maximum Ratings",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-supply-recommended",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "min_V": 4,
+        "max_V": 18
+      },
+      "unit": "V, per rail",
+      "conditions": "Dual supply.",
+      "locator": "Page 2 (index 1), table Specifications, Supply Voltage Range row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-supply-current",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_mA": 6,
+        "max_mA": 8
+      },
+      "unit": "mA, per rail",
+      "conditions": "Class AB, control pins at GND, +/-15 V.",
+      "locator": "Page 2 (index 1), table Specifications, Supply Current row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-control-pin",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "min": "V-",
+        "max": "V+"
+      },
+      "unit": "V",
+      "conditions": "Pins 3, 6, 11 and 14. The documented gain range ends at +3.3 V; this board reaches 5.9 V with a closed amplifier.",
+      "locator": "Page 2 (index 1), table Absolute Maximum Ratings, Control Pin Voltage row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-control-impedance",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "min_kohm": 9,
+        "typ_kohm": 10,
+        "max_kohm": 11
+      },
+      "unit": "kohm",
+      "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Input Impedance row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-gain-law",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "TYPICAL_CURVE",
+      "value": {
+        "constant_mV_per_dB": -33,
+        "tempco_ppm_per_C": -3300,
+        "range_dB": "-100 to +20"
+      },
+      "unit": "mV/dB, ppm/C, dB",
+      "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Gain Constant rows",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-gain-accuracy",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "TYPICAL_CURVE",
+      "value": {
+        "at_0dB": 0.3,
+        "at_plus20dB": -0.2,
+        "at_minus20dB": 0.2,
+        "matching_0dB": 0.07,
+        "matching_minus40dB": 0.24
+      },
+      "unit": "dB",
+      "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Gain Accuracy and Channel-to-Channel Gain Matching rows",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-attenuation",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "TYPICAL_CURVE",
+      "value": -100,
+      "unit": "dB",
+      "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Maximum Attenuation row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-feedthrough",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "TYPICAL_CURVE",
+      "value": -60,
+      "unit": "dB",
+      "conditions": "Gain 0 to -40 dB. VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Control Feedthrough row",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-input-output-current",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "TYPICAL_CURVE",
+      "value": {
+        "input_peak_mA": 1,
+        "input_bias_nA": 10,
+        "output_offset_nA": 150,
+        "output_compliance_mV": 100
+      },
+      "unit": "mA, nA, mV",
+      "conditions": "VS = +/-15 V, class AB, TA = 25 C. The sheet prints typical values without limits.",
+      "locator": "Page 2 (index 1), table Specifications, Signal Inputs and Signal Outputs rows",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-input-network",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "recommended": "220 ohm and 1200 pF",
+        "also_works": "500 ohm and 560 pF for an input resistor of 20 k or more"
+      },
+      "unit": "ohm, pF",
+      "conditions": "Series RC from every used current input to GND.",
+      "locator": "Page 3 (index 2), section Signal Inputs",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-unused-cells",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": "Inputs and outputs of unused cells go to GND; their control pins are open or grounded.",
+      "unit": "NONE",
+      "conditions": "Per cell.",
+      "locator": "Page 5 (index 4), section Unused Channels",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-power-up",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": "Internal protection against asymmetrical power-up. The Schottky diode that the SSM2164 and V2164 needed is no longer necessary.",
+      "unit": "NONE",
+      "conditions": "The SSM2164 and V2164 can fail destructively when only one supply is present.",
+      "locator": "Page 5 (index 4), section Supplies",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-application",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-project",
+      "class": "PROJECT_STATE",
+      "value": "U1 is the filter: cells 1 and 2 are the two integrators with one control voltage, cell 4 measures a fixed reference current for RES and cell 3 carries the resonance. U2 is GAIN: cell 1 measures, cell 2 carries the signal, cells 3 and 4 are not used and grounded. The V2164D fits the same board. Placed as tzdm-vcf-3u: U1, U2.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-procurement",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-project",
+      "class": "PROJECT_STATE",
+      "value": "No order code adopted: 2 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-ssi2164s-tu-mechanical-fit",
+      "record_id": "rec-ssi2164s-tu",
+      "source_id": "src-ssi2164s-tu-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-tfpt0603l1001fv-manufacturer",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "PROJECT_STATE",
+      "value": "Vishay",
+      "unit": "NONE",
+      "conditions": "Manufacturer of the exact orderable.",
+      "locator": "Page 1 (index 0), title block",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-orderable-identity",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "TFPT0603L1001FV",
+        "decode": "TFPT0603, L = linear, 1001 = 1 k, F = 1 %, V = 1000 pieces on paper tape"
+      },
+      "unit": "NONE",
+      "conditions": "Decoded with the part number key; not stock.",
+      "locator": "Page 2 (index 1), section Global Part Number Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-pinout",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "PROJECT_STATE",
+      "value": "Two equal terminals, no polarity.",
+      "unit": "NONE",
+      "conditions": "Chip resistor.",
+      "locator": "Page 2 (index 1), figure Dimensions",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-package",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "L": "1.55 +/-0.10",
+        "W": "0.80 +/-0.10",
+        "H": "0.45 +/-0.10",
+        "project_land": "tzdm-vcf:R_0603_1608Metric"
+      },
+      "unit": "mm",
+      "conditions": "TFPT0603 row.",
+      "locator": "Page 2 (index 1), table Dimensions",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-resistance",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "R25_ohm": 1000,
+        "tolerance_pct": 1
+      },
+      "unit": "ohm, %",
+      "conditions": "At 25 C.",
+      "locator": "Page 1 (index 0), table Quick Reference Data; Page 2 (index 1), section Global Part Number Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-temperature-coefficient",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "TCR_ppm_per_K": 4110,
+        "tolerance_ppm_per_K": 400
+      },
+      "unit": "ppm/K",
+      "conditions": "At 25 C.",
+      "locator": "Page 1 (index 0), table Quick Reference Data, rows TCR and Tolerance on TCR",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-resistance-curve",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "ratio_15C": 0.959,
+        "ratio_20C": 0.98,
+        "ratio_30C": 1.021,
+        "ratio_35C": 1.042,
+        "formula": "R25 x (0.90014 + 3.87235e-3 T + 4.86825e-6 T^2 + 1.37559e-9 T^3)"
+      },
+      "unit": "R / R25",
+      "conditions": "T in degrees Celsius, -55 to +150.",
+      "locator": "Page 3 (index 2), table and formula of the resistance against temperature",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-self-heating",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "dissipation_mW_per_K": 1.8,
+        "RthFA_K_per_W": 250
+      },
+      "unit": "mW/K, K/W",
+      "conditions": "For information only; the thermal resistance is for a part on FR4.",
+      "locator": "Page 1 (index 0), table Quick Reference Data, row Dissipation factor; page 1, section Application Information",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-ratings",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "power_70C_mW": 75,
+        "max_working_V": 30,
+        "temp_C": "-55 to 150"
+      },
+      "unit": "mW, V, C",
+      "conditions": "The power must not warm the film by more than 1 K at the highest temperature.",
+      "locator": "Page 1 (index 0), table Quick Reference Data, rows Maximum rated power and Maximum working voltage",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-stability",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "dR_max_pct": 0.25,
+        "esd_HBM_kV": 0.2
+      },
+      "unit": "%, kV",
+      "conditions": "After 1000 h at 150 C and the other listed tests. The part is ESD sensitive.",
+      "locator": "Page 2 (index 1), table Tests and Requirements",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-lcsc-identity",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C143724",
+        "manufacturer": "Vishay",
+        "mpn": "TFPT0603L1001FV",
+        "variant": "listed model TFPT0603L1001FV, brand Vishay Intertech, package 0603; JLCPCB library Extended; stock 528 on 2026-12-23 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C143724 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-application",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-project",
+      "class": "PROJECT_STATE",
+      "value": "Temperature compensation of the FREQ control, with 300 ohm in series in the feedback of the FREQ sum. It stands beside U1. Placed as tzdm-vcf-3u: R308.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-procurement",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C143724: 1 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-tfpt0603l1001fv-mechanical-fit",
+      "record_id": "rec-tfpt0603l1001fv",
+      "source_id": "src-tfpt0603l1001fv-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

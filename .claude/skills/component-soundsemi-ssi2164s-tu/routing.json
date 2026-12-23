@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-ssi2164s-tu",
+      "record_id": "rec-ssi2164s-tu",
+      "aliases": {
+        "mpn": [
+          "SSI2164S-TU"
+        ],
+        "lcsc": [],
+        "manufacturer": [
+          "Sound Semiconductor"
+        ],
+        "function": [
+          "quad voltage controlled amplifier"
+        ]
+      },
+      "positive": [
+        "check SSI2164S-TU pinout",
+        "review the quad voltage controlled amplifier SSI2164S-TU"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

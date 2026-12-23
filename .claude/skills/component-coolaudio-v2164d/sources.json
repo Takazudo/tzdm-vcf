@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "document_title": "V2164M/D quad voltage controlled amplifier",
+      "document_number": "V2164M/D",
+      "revision": "no revision stated",
+      "document_date": "not stated",
+      "authoritative_url": "https://akizukidenshi.com/goodsaffix/v2164.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "MANUFACTURER_MIRROR",
+      "sha256": "0d9dff48f9e6a8d9b3b85bcd14f505571f3bdc96e953d15c2dfc27b9187c71e4",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 1,
+      "printed_page_label": "Page 2 of 10",
+      "locator": "Pages 1 and 2 section 2.2 Pin Description; page 2 section 3.1 Absolute Maximum Ratings; pages 2 and 3 section 3.2 Electrical Characteristics",
+      "evidence_extract": "10-page PDF. Same pins as the SSM2164. +/-4 to +/-18 V; 6 mA typical, 8 mA maximum; control feedthrough 1.5 mV typical, 8.5 mV maximum with 30 k; output offset +/-50 nA typical; matching 0.07 dB; control impedance 5 k typical; absolute maximum +/-18 V, pins V- to V+.",
+      "source_id": "src-v2164d-ds",
+      "record_id": "rec-v2164d"
+    },
+    {
+      "source_id": "src-v2164d-jlcpcb",
+      "record_id": "rec-v2164d",
+      "document_title": "JLCPCB part detail C7558095",
+      "document_number": "C7558095",
+      "revision": "live listing read 2026-12-23",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C7558095",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C7558095.html",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "6650e018cceeee55ca0ac1254b2ee58c248dc2a2022ab5c0f0deff397ff28104",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C7558095 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Coolaudio\", \"componentCode\": \"C7558095\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"V2164D\", \"componentSpecificationEn\": \"SOIC-16-150mil\", \"overseasStockCount\": 0}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "c31dca265a2296d80acecafa065ec74b741b0e003d272ca4a416c4b7be817f4a",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-v2164d-project",
+      "record_id": "rec-v2164d",
+      "document_title": "Filter circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "64c2f27855a27b251b13cec60bd143de1c4701bc",
+      "document_date": "2026-12-23",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-23",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "cc213df92efe0fe1020c322837f817c6925e47796dfd572d05e75748bb681463",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

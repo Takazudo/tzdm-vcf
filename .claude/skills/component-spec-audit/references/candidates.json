@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "candidates": [
+    {
+      "candidate_id": "candidate-v2164d",
+      "owner_skill": "component-coolaudio-v2164d",
+      "mpn": "V2164D",
+      "manufacturer": "CoolAudio",
+      "lcsc": "C7558095",
+      "package": "16-pin SOIC",
+      "function": "second-source quad voltage controlled amplifier",
+      "status": "CANDIDATE",
+      "replaces_line_ids": [
+        "line-ssi2164s-tu"
+      ]
+    }
+  ]
+}

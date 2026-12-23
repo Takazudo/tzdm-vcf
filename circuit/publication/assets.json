@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "favicon.svg",
+      "reason": "Site favicon; not component evidence or CAD."
+    },
+    {
+      "path": "simulation/resonance.svg",
+      "reason": "Simulated curve drawn by hardware/shared/sim/plots.py; not a measurement."
+    },
+    {
+      "path": "simulation/response.svg",
+      "reason": "Simulated curve drawn by hardware/shared/sim/plots.py; not a measurement."
+    },
+    {
+      "path": "simulation/tracking.svg",
+      "reason": "Simulated curve drawn by hardware/shared/sim/plots.py; not a measurement."
+    }
+  ]
+}

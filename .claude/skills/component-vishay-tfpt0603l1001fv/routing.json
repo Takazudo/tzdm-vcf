@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-tfpt0603l1001fv",
+      "record_id": "rec-tfpt0603l1001fv",
+      "aliases": {
+        "mpn": [
+          "TFPT0603L1001FV"
+        ],
+        "lcsc": [
+          "C143724"
+        ],
+        "manufacturer": [
+          "Vishay"
+        ],
+        "function": [
+          "temperature compensation resistor"
+        ]
+      },
+      "positive": [
+        "check TFPT0603L1001FV pinout",
+        "review the temperature compensation resistor TFPT0603L1001FV",
+        "audit C143724"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

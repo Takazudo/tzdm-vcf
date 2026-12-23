@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-opa2197idr",
+      "record_id": "rec-opa2197idr",
+      "symbol": "OPA2197IDR",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "OUT A",
+          "footprint_pad": "1",
+          "function": "OUT A (TI D pin 1)",
+          "net": "FSUM"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "-IN A",
+          "footprint_pad": "2",
+          "function": "-IN A (TI D pin 2)",
+          "net": "SF"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "+IN A",
+          "footprint_pad": "3",
+          "function": "+IN A (TI D pin 3)",
+          "net": "GND"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "V-",
+          "footprint_pad": "4",
+          "function": "V- (TI D pin 4)",
+          "net": "VEE"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "+IN B",
+          "footprint_pad": "5",
+          "function": "+IN B (TI D pin 5)",
+          "net": "FSUM"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "-IN B",
+          "footprint_pad": "6",
+          "function": "-IN B (TI D pin 6)",
+          "net": "VCF_FB"
+        },
+        {
+          "symbol_pin": "7",
+          "name": "OUT B",
+          "footprint_pad": "7",
+          "function": "OUT B (TI D pin 7)",
+          "net": "VCF_DRV"
+        },
+        {
+          "symbol_pin": "8",
+          "name": "V+",
+          "footprint_pad": "8",
+          "function": "V+ (TI D pin 8)",
+          "net": "VCC"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

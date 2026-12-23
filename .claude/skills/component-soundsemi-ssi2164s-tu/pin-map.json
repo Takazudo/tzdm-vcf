@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-ssi2164s-tu",
+      "record_id": "rec-ssi2164s-tu",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "MODE",
+          "footprint_pad": "1",
+          "function": "MODE",
+          "net": "U1/U2: not connected"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "IIN1",
+          "footprint_pad": "2",
+          "function": "IIN1",
+          "net": "U1: IBP, U2: REFG"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "VC1",
+          "footprint_pad": "3",
+          "function": "VC1",
+          "net": "U1: VCF, U2: VCG"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "IOUT1",
+          "footprint_pad": "4",
+          "function": "IOUT1",
+          "net": "U1: MBP, U2: SG"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "IOUT2",
+          "footprint_pad": "5",
+          "function": "IOUT2",
+          "net": "U1: MLP, U2: MOUT"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "VC2",
+          "footprint_pad": "6",
+          "function": "VC2",
+          "net": "U1: VCF, U2: VCG"
+        },
+        {
+          "symbol_pin": "7",
+          "name": "IIN2",
+          "footprint_pad": "7",
+          "function": "IIN2",
+          "net": "U1: ILP, U2: AUDIOG"
+        },
+        {
+          "symbol_pin": "8",
+          "name": "GND",
+          "footprint_pad": "8",
+          "function": "GND",
+          "net": "U1/U2: GND"
+        },
+        {
+          "symbol_pin": "9",
+          "name": "V-",
+          "footprint_pad": "9",
+          "function": "V-",
+          "net": "U1/U2: VEE"
+        },
+        {
+          "symbol_pin": "10",
+          "name": "IIN3",
+          "footprint_pad": "10",
+          "function": "IIN3",
+          "net": "U1: AUDIOR, U2: GND"
+        },
+        {
+          "symbol_pin": "11",
+          "name": "VC3",
+          "footprint_pad": "11",
+          "function": "VC3",
+          "net": "U1: VCR, U2: GND"
+        },
+        {
+          "symbol_pin": "12",
+          "name": "IOUT3",
+          "footprint_pad": "12",
+          "function": "IOUT3",
+          "net": "U1: SD, U2: GND"
+        },
+        {
+          "symbol_pin": "13",
+          "name": "IOUT4",
+          "footprint_pad": "13",
+          "function": "IOUT4",
+          "net": "U1: SR, U2: GND"
+        },
+        {
+          "symbol_pin": "14",
+          "name": "VC4",
+          "footprint_pad": "14",
+          "function": "VC4",
+          "net": "U1: VCR, U2: GND"
+        },
+        {
+          "symbol_pin": "15",
+          "name": "IIN4",
+          "footprint_pad": "15",
+          "function": "IIN4",
+          "net": "U1: REFR, U2: GND"
+        },
+        {
+          "symbol_pin": "16",
+          "name": "V+",
+          "footprint_pad": "16",
+          "function": "V+",
+          "net": "U1/U2: VCC"
+        }
+      ],
+      "symbol": "SSI2164",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-tc33x-2-103e-exact-orderable-identity",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "The manufacturer document and the listing name the exact orderable.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-manufacturer",
+        "fact-tc33x-2-103e-identity",
+        "fact-tc33x-2-103e-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-pinout",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "pinout",
+      "status": "COVERED",
+      "reason": "Pin functions rest on the manufacturer document.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-pinout"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-package-and-land",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "The outline rests on the manufacturer document; the project land is compared with it.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-body"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-electrical-limits",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "The limits used in the circuit review are retained from the manufacturer document.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-nominal",
+        "fact-tc33x-2-103e-power",
+        "fact-tc33x-2-103e-tcr",
+        "fact-tc33x-2-103e-operating-temperature"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-project-operating-point",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-procurement",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-tc33x-2-103e-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-tc33x-2-103e-mechanical-fit",
+      "record_id": "rec-tc33x-2-103e",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-tc33x-2-103e-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-tc33x-2-103e-mechanical-fit"
+      ]
+    }
+  ]
+}
