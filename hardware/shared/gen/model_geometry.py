@@ -52,10 +52,12 @@ PARAMS = {
     'jack': {
         'body_w': (9.0, D, 'front view, 9'), 'axis_to_tip_side': (6.0, D, 'front view, 6 from the axis to the body edge on the tip side'),
         'axis_to_sleeve_side': (4.5, D, 'front view, 4.5 from the axis to the body edge on the sleeve side'),
-        'body_depth': (9.0, D, 'side view, body 9'), 'collar_h': (1.0, D, 'side view, 1.00 collar'),
-        'bushing_h': (5.5, D, 'side view, 5.5 bushing including the collar'), 'thread_d': (6.0, D, 'side view, thread dia 6'),
+        'body_depth': (9.0, D, 'side view, body 9'), 'collar_h': (1.0, D, 'side view, 1.00 step in front of the body; the panel lies on it'),
+        'step_w': (8.0, D, 'front view, step 8 wide'), 'step_l': (6.0, D, 'front view, step 6 along the terminals'),
+        'bushing_h': (5.5, D, 'side view, 5.5 from the body to the end of the thread'), 'thread_d': (6.0, D, 'side view, thread dia 6'),
         'terminal_len': (3.5, D, 'side view, 3.5 terminals behind the body'), 'sleeve_tab_w': (0.8, D, 'front view, sleeve tab 0.8 wide'),
         'sleeve_tab_out': (1.5, D, 'front view, sleeve tab 1.5 beyond the body'), 'tolerance': (0.15, D, 'title block TOLERANCE +/-0.15'),
+        'washer_d': (9.0, T, 'washer of the panel style guide in tzdm-central, outer 9.0 at most'),
         'washer_h': (0.3, T, 'UNSOURCED, project trial'), 'nut_h': (1.8, T, 'UNSOURCED, project trial'), 'nut_d': (8.0, T, 'UNSOURCED, project trial'),
     },
     'small': {
@@ -104,7 +106,7 @@ MODELS = {
 HEIGHTS = {'R_0603_1608Metric': 0.55, 'C_0603_1608Metric': 0.95, 'R_1206_3216Metric': 1.45, 'C_1206_3216Metric': 1.80, 'D_SMA': 2.44, 'SOT-23': 1.12,
            'TSSOP-14_4.4x5mm_P0.65mm': 1.20, 'SOIC-8_3.9x4.9mm_P1.27mm': 1.75, 'SOIC-16_3.9x9.9mm_P1.27mm': 1.75,
            'MSOP-8_3x3mm_P0.65mm': 1.10, 'SOD-123': 1.35, spec.TRIM_FP: 1.35}
-FRONT_Z = P['jack']['body_depth']     # the jack bodies seat on the panel rear
+FRONT_Z = P['jack']['body_depth'] + P['jack']['collar_h']     # the panel lies on the step of the jacks, which is too wide for the panel hole
 JOINT_H = 1.0       # a solder joint stands at least this high on the side opposite the body
 
 
@@ -155,7 +157,7 @@ def _middle(footprint):
 def _jack(p, fp):
     d, w, top = p['body_depth'], p['sleeve_tab_w'] / 2, -p['axis_to_sleeve_side']
     return [_f('body', ('rect', -p['body_w'] / 2, top, p['body_w'] / 2, p['axis_to_tip_side']), 0, d),
-            _f('collar', _round(p['thread_d']), d, d + p['collar_h']), _f('thread', _round(p['thread_d']), d + p['collar_h'], d + p['bushing_h']),
+            _f('collar', _box(p['step_w'], p['step_l']), d, d + p['collar_h']), _f('thread', _round(p['thread_d']), d + p['collar_h'], d + p['bushing_h']),
             # The drawing dimensions the tab at the body face only; its bend toward the board is not dimensioned.
             _f('sleeve-tab', ('rect', -w, top - p['sleeve_tab_out'], w, top), 0, p['sleeve_tab_out'])]
 
