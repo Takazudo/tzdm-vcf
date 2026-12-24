@@ -38,7 +38,6 @@
     "rec-rc0603fr-07100kl",
     "rec-rt0603brd07110kl",
     "rec-rc0603fr-07499kl",
-    "rec-rc0603fr-073m32l",
     "rec-rc1206fr-7w1k5l",
     "rec-cc0603crnpo9bn4r7",
     "rec-cc0603jrnpo9bn150",
@@ -51,7 +50,8 @@
     "rec-cl10a105kb8nnnc",
     "rec-cl31a106kbhnnne",
     "rec-ptl30-10r0-103b2",
-    "rec-rc0603fr-072k2l"
+    "rec-rc0603fr-072k2l",
+    "rec-rc0603fr-071m5l"
   ],
   "sourceIds": [
     "src-bav99-215-ds",
@@ -124,9 +124,6 @@
     "src-rc0603fr-071r2l-ds",
     "src-rc0603fr-071r2l-jlcpcb",
     "src-rc0603fr-071r2l-project",
-    "src-rc0603fr-073m32l-ds",
-    "src-rc0603fr-073m32l-jlcpcb",
-    "src-rc0603fr-073m32l-project",
     "src-rc0603fr-0741k2l-ds",
     "src-rc0603fr-0741k2l-jlcpcb",
     "src-rc0603fr-0741k2l-project",
@@ -209,7 +206,10 @@
     "src-ptl30-10r0-103b2-project",
     "src-rc0603fr-072k2l-ds",
     "src-rc0603fr-072k2l-jlcpcb",
-    "src-rc0603fr-072k2l-project"
+    "src-rc0603fr-072k2l-project",
+    "src-rc0603fr-071m5l-ds",
+    "src-rc0603fr-071m5l-jlcpcb",
+    "src-rc0603fr-071m5l-project"
   ],
   "linkableSourceIds": [
     "src-bav99-215-ds",
@@ -282,9 +282,6 @@
     "src-rc0603fr-071r2l-ds",
     "src-rc0603fr-071r2l-jlcpcb",
     "src-rc0603fr-071r2l-project",
-    "src-rc0603fr-073m32l-ds",
-    "src-rc0603fr-073m32l-jlcpcb",
-    "src-rc0603fr-073m32l-project",
     "src-rc0603fr-0741k2l-ds",
     "src-rc0603fr-0741k2l-jlcpcb",
     "src-rc0603fr-0741k2l-project",
@@ -367,7 +364,10 @@
     "src-ptl30-10r0-103b2-project",
     "src-rc0603fr-072k2l-ds",
     "src-rc0603fr-072k2l-jlcpcb",
-    "src-rc0603fr-072k2l-project"
+    "src-rc0603fr-072k2l-project",
+    "src-rc0603fr-071m5l-ds",
+    "src-rc0603fr-071m5l-jlcpcb",
+    "src-rc0603fr-071m5l-project"
   ],
   "documentSelections": [
     {
@@ -556,11 +556,6 @@
       "documentKind": "datasheet"
     },
     {
-      "recordId": "rec-rc0603fr-073m32l",
-      "sourceId": "src-rc0603fr-073m32l-ds",
-      "documentKind": "datasheet"
-    },
-    {
       "recordId": "rec-rc1206fr-7w1k5l",
       "sourceId": "src-rc1206fr-7w1k5l-ds",
       "documentKind": "datasheet"
@@ -623,6 +618,11 @@
     {
       "recordId": "rec-rc0603fr-072k2l",
       "sourceId": "src-rc0603fr-072k2l-ds",
+      "documentKind": "datasheet"
+    },
+    {
+      "recordId": "rec-rc0603fr-071m5l",
+      "sourceId": "src-rc0603fr-071m5l-ds",
       "documentKind": "datasheet"
     }
   ],

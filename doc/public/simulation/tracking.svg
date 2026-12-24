@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" font-family="system-ui, sans-serif" font-size="13">
 <title>Error of the oscillation against exact octaves, simulated</title>
-<desc>Simulated, not measured. Circuit 18fdb779cd25ff20d88e494f447fc0e6e5d7083a999aefa74a700e0fb2a39ecf</desc>
+<desc>Simulated, not measured. Circuit 31a0ee69f3322bb103495e8a32fe5532bc36a2d968493f84611651ec35386cda</desc>
 <rect width="640" height="380" rx="6" fill="#ffffff"/>
 <text x="60.0" y="26.0" fill="#1f2328" font-weight="600">Oscillation at full RES, FREQ CV at one octave per volt</text>
 <line x1="60" x2="610" y1="320.0" y2="320.0" stroke="#d8dee4"/>

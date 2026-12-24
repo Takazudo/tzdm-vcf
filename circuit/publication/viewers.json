@@ -8,7 +8,7 @@
       "sha256": "7330f2e041652b7be8082b9938183951f86ccfe44c58559e23250adaee740b9a",
       "bytes": 4216348,
       "sources": {
-        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u.kicad_pcb": "57fdcdaf88f5af15471a0d9119000e46ba4396053d8b63aa8a7320c1bee994d6",
+        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u.kicad_pcb": "3721db4160ec6c3df1fdf46b7fce1621708ab1d4636127af3ddcae7f6fffced1",
         "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u-panel.kicad_pcb": "a2a29649b12cc704799a6c2d1db00ee6f9d44ecfd9af68246ff55226331d5475",
         "hardware/shared/gen/model_geometry.py": "17483af86ecf019942d63f0217d1cfabccf1aa3fbc47870325becb4304d2d1a7"
       }

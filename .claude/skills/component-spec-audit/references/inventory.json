@@ -1067,16 +1067,16 @@
       ]
     },
     {
-      "line_id": "line-rc0603fr-073m32l",
-      "mpn": "RC0603FR-073M32L",
+      "line_id": "line-rc0603fr-071m5l",
+      "mpn": "RC0603FR-071M5L",
       "manufacturer": "YAGEO",
-      "lcsc": "C327396",
+      "lcsc": "C137773",
       "package": "0603",
       "dnp": false,
       "owner_skill": "component-yageo-rc-l-resistors",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "3.32 M 1 % resistor",
+      "function": "1.5 M 1 % resistor",
       "placements": [
         {
           "board": "tzdm-vcf-3u",

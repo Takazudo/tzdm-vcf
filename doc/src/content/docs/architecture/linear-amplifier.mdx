@@ -31,7 +31,7 @@ The diode lets the servo push VC up only. At 0 V both cells are at their maximum
 | Signal | The inverted input | BP |
 | Slider | 10 kΩ | 10 kΩ, with 5.6 kΩ from the wiper to +5 V to spread the upper range |
 | Control resistors | 46.4 kΩ | 41.2 kΩ |
-| Dead zone at zero | 3.32 MΩ | 499 kΩ. It was chosen for a pot that may keep 500 Ω at its end; the slider keeps at most 20 Ω |
+| Dead zone at zero | 1.5 MΩ: with the slider fully up, a CV of 5 V at full negative depth still closes GAIN | 499 kΩ. It was chosen for a pot that may keep 500 Ω at its end; the slider keeps at most 20 Ω |
 | At full | Gain 1 | g 2.10 to 2.28 over tolerances; oscillation starts above 2 |
 
 ## Results
@@ -41,7 +41,7 @@ The diode lets the servo push VC up only. At 0 V both cells are at their maximum
 | Error of the law, equal parts | below 0.001 % of full scale |
 | GAIN with 1 % resistors and typical matching, worst case | 2.1 % of full scale |
 | GAIN at the limit, over tolerances | 1.000 to 1.025 (SSI2164), 0.971 to 0.990 (V2164) |
-| OUT with GAIN at zero | −97.7 dB; the model itself stops at −100 dB |
+| OUT with GAIN at zero | −97.8 dB; the model itself stops at −100 dB |
 | Phase margin of both servos, worst of 96 cases | 69 degrees |
 | GAIN CV step over the full range, 90 % settled | 23 µs or less |
 | Slow ramp from silence | follows after 0.44 ms, first jump 1.7 % |

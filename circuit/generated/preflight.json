@@ -29,9 +29,9 @@
       "rc0603fr-0710kl",
       "rc0603fr-0715kl",
       "rc0603fr-071k5l",
+      "rc0603fr-071m5l",
       "rc0603fr-071r2l",
       "rc0603fr-072k2l",
-      "rc0603fr-073m32l",
       "rc0603fr-0741k2l",
       "rc0603fr-0746k4l",
       "rc0603fr-07470rl",
@@ -134,15 +134,15 @@
       "src-rc0603fr-071k5l-ds",
       "src-rc0603fr-071k5l-jlcpcb",
       "src-rc0603fr-071k5l-project",
+      "src-rc0603fr-071m5l-ds",
+      "src-rc0603fr-071m5l-jlcpcb",
+      "src-rc0603fr-071m5l-project",
       "src-rc0603fr-071r2l-ds",
       "src-rc0603fr-071r2l-jlcpcb",
       "src-rc0603fr-071r2l-project",
       "src-rc0603fr-072k2l-ds",
       "src-rc0603fr-072k2l-jlcpcb",
       "src-rc0603fr-072k2l-project",
-      "src-rc0603fr-073m32l-ds",
-      "src-rc0603fr-073m32l-jlcpcb",
-      "src-rc0603fr-073m32l-project",
       "src-rc0603fr-0741k2l-ds",
       "src-rc0603fr-0741k2l-jlcpcb",
       "src-rc0603fr-0741k2l-project",
@@ -1230,6 +1230,24 @@
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
+      "sourceId": "src-rc0603fr-071m5l-ds",
+      "url": "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
+      "sourceId": "src-rc0603fr-071m5l-jlcpcb",
+      "url": "https://jlcpcb.com/partdetail/C137773",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
+      "sourceId": "src-rc0603fr-071m5l-project",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/1f2d237b417cda89c33d02cbc2ff81a647ae85c9/hardware/shared/gen/spec.py",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
       "sourceId": "src-rc0603fr-071r2l-ds",
       "url": "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l",
       "decision": "ALLOW",
@@ -1262,24 +1280,6 @@
     {
       "sourceId": "src-rc0603fr-072k2l-project",
       "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-rc0603fr-073m32l-ds",
-      "url": "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-rc0603fr-073m32l-jlcpcb",
-      "url": "https://jlcpcb.com/partdetail/C327396",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-rc0603fr-073m32l-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },

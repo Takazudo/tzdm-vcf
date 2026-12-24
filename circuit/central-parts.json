@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "central": "https://github.com/Takazudo/tzdm-central",
-  "commit": "0647ddafbf968730a0eb14c9eef377534fe022c3",
+  "commit": "a8be7b5b33163e9610f77518ba1262db6900dfdc",
   "parts": [
     {
       "manufacturer": "Alpha",
@@ -1217,6 +1217,54 @@
     },
     {
       "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-071M5L",
+      "record": "rec-rc0603fr-071m5l",
+      "facts": {
+        "code": {
+          "digest": "72a79fa3bd8830be",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "01d810e9d456476d",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-071M5L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "09b41825f4989042",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "ac8699467710f63f",
+          "conditions": "nominal resistance from value code 1M5"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
       "mpn": "RC0603FR-071R2L",
       "record": "rec-rc0603fr-071r2l",
       "facts": {
@@ -1295,54 +1343,6 @@
         "resistance": {
           "digest": "3ded24a76aa2e5c2",
           "conditions": "nominal resistance from value code 2K2"
-        },
-        "tcr": {
-          "digest": "8ec85b32644efa64",
-          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
-        },
-        "tolerance": {
-          "digest": "2b8cbdef3b73aed8",
-          "conditions": "plus/minus resistance tolerance, code F"
-        },
-        "working-voltage": {
-          "digest": "f872657d954d1e8f",
-          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
-        }
-      },
-      "not_copied": []
-    },
-    {
-      "manufacturer": "YAGEO",
-      "mpn": "RC0603FR-073M32L",
-      "record": "rec-rc0603fr-073m32l",
-      "facts": {
-        "code": {
-          "digest": "55590fec9507c683",
-          "conditions": "decoded through the manufacturer global part number scheme"
-        },
-        "dimensions": {
-          "digest": "e6b1346734d61d3d",
-          "conditions": "RC0603 body outline"
-        },
-        "lcsc-identity": {
-          "digest": "94c925cbd531cb21",
-          "conditions": ""
-        },
-        "manufacturer": {
-          "digest": "3f6676c92a2be94e",
-          "conditions": "exact orderable RC0603FR-073M32L"
-        },
-        "power": {
-          "digest": "d9388b06d75fcc76",
-          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
-        },
-        "rcwv-squared": {
-          "digest": "07d410a82bf0cb56",
-          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
-        },
-        "resistance": {
-          "digest": "fc3654483f13dcd8",
-          "conditions": "nominal resistance from value code 3M32"
         },
         "tcr": {
           "digest": "8ec85b32644efa64",
