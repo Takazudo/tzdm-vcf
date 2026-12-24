@@ -1,8 +1,48 @@
 {
   "schema_version": 1,
   "central": "https://github.com/Takazudo/tzdm-central",
-  "commit": "dd509f2f5a1a166d0414fc0d5d9ae257ca2f2a7a",
+  "commit": "b5b30ad3ddd6f46ce2354e2600d0055edae367d5",
   "parts": [
+    {
+      "manufacturer": "Alpha",
+      "mpn": "RV09AF-40-25K-B100K",
+      "record": "rec-rv09af-40-25k-b100k",
+      "facts": {
+        "end-resistance": {
+          "digest": "422b32c443425820",
+          "conditions": "Between terminals 1 and 2, and 2 and 3, at the end stops."
+        },
+        "manufacturer": {
+          "digest": "62fe5a59570636d5",
+          "conditions": "Taiwan Alpha Electronic Co., Ltd."
+        },
+        "orderable-identity": {
+          "digest": "551d05aa84f9ef7c",
+          "conditions": "The shop sells the plain part as RV09AF-40-25K-B100K. Its sheet for this value is the one with a centre click; drawing SLH-214-101 names both suffixes. A name with another length (15, 17.5, 20) is another part."
+        },
+        "pcb-layout": {
+          "digest": "a213770aad7adca6",
+          "conditions": "The Song Huei R0904N drawing, which is to scale, has the same land. The dimension lines of 10.6 stand on the outer edges."
+        },
+        "pinout-rotation": {
+          "digest": "7da91118d5bd0c49",
+          "conditions": "Drawing shows the shaft in the full counter-clockwise position."
+        },
+        "ratings": {
+          "digest": "a1aba0097a55bfb9",
+          "conditions": "Linear taper B: 40 to 60 % at 140 degrees. The sheet prints the unit of the stop strength as kgf. Push and pull for 3 seconds."
+        },
+        "shaft": {
+          "digest": "05b47124ce1eafd8",
+          "conditions": "L from the seating face of the housing."
+        },
+        "soldering": {
+          "digest": "04eaf62377d1a1e5",
+          "conditions": "No reflow. Solder once only, and no solder on the upper side of the board."
+        }
+      },
+      "not_copied": []
+    },
     {
       "manufacturer": "Bourns",
       "mpn": "PTV09A-4025F-B103",
@@ -25,7 +65,7 @@
           "conditions": "Decoded from the How To Order key."
         },
         "pcb-layout": {
-          "digest": "1971623ad746a2a9",
+          "digest": "8470d1c2ec2bc972",
           "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
         },
         "pinout-rotation": {
@@ -65,7 +105,7 @@
           "conditions": "Decoded from the How To Order key."
         },
         "pcb-layout": {
-          "digest": "1971623ad746a2a9",
+          "digest": "8470d1c2ec2bc972",
           "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
         },
         "pinout-rotation": {
@@ -817,6 +857,46 @@
         "ratings": {
           "digest": "515f783c60efb3ff",
           "conditions": "XunPu family specification list; the LCSC listing adds 250V not on the drawing."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "CC0603CRNPO9BN4R7",
+      "record": "rec-cc0603crnpo9bn4r7",
+      "facts": {
+        "capacitance": {
+          "digest": "c368754fa1f166b3",
+          "conditions": "Nominal capacitance."
+        },
+        "dielectric": {
+          "digest": "dd763b70f4564142",
+          "conditions": "As printed on the part sheet."
+        },
+        "dimensions": {
+          "digest": "6232acf7a2bfc6c2",
+          "conditions": "0603 case."
+        },
+        "identity": {
+          "digest": "a2c2aee347480dd0",
+          "conditions": "Part-specific manufacturer sheet names the complete MPN."
+        },
+        "lcsc-identity": {
+          "digest": "94e3b9829cc82c3b",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "Manufacturer of the exact orderable CC0603CRNPO9BN4R7."
+        },
+        "tolerance": {
+          "digest": "51b9d3f08f2f3051",
+          "conditions": "Capacitance tolerance (C)."
+        },
+        "voltage": {
+          "digest": "376b2514874a1564",
+          "conditions": "Rated DC voltage."
         }
       },
       "not_copied": []
