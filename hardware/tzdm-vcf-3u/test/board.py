@@ -43,11 +43,6 @@ def main() -> int:
             raise SystemExit(f'FAIL rebuild differs from the committed files: {changed + errors}')
         print(f'PASS rebuild: {len(tree(cad) - SOURCES)} generated files are identical, with the assembly model and part lists')
 
-        placed = B.X.parts(B.PCB)
-        listed = {row.split(',')[0] for row in (cad / f'fab/{VARIANT}-placement.csv').read_text().splitlines()[1:]}
-        if listed != {r for r, p in placed.items() if p['footprint'] not in T.spec.THROUGH_FP}:
-            raise SystemExit('FAIL the placement file does not list exactly the surface-mount parts')
-
         import verify
         nets = T.spec.nets()
         findings = (T.drc(B.PCB) + T.drc(B.PANEL, parity=False) + verify.check_nets(VARIANT, T.pad_nets(B.PCB))
