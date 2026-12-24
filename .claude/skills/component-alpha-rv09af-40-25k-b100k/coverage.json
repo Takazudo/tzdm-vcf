@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-exact-orderable-identity",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "exact orderable identity",
+      "status": "OPEN",
+      "reason": "Only a copy hosted by the shop, or a check on a real part, decides these facts.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-manufacturer",
+        "fact-rv09af-40-25k-b100k-orderable-identity"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-manufacturer",
+        "fact-rv09af-40-25k-b100k-orderable-identity"
+      ]
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-electrical-limits",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "electrical limits",
+      "status": "OPEN",
+      "reason": "Only a copy hosted by the shop, or a check on a real part, decides these facts.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-ratings",
+        "fact-rv09af-40-25k-b100k-end-resistance",
+        "fact-rv09af-40-25k-b100k-soldering"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-ratings",
+        "fact-rv09af-40-25k-b100k-end-resistance",
+        "fact-rv09af-40-25k-b100k-soldering"
+      ]
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-pinout",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "pinout",
+      "status": "OPEN",
+      "reason": "Only a copy hosted by the shop, or a check on a real part, decides these facts.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-pinout-rotation"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-pinout-rotation"
+      ]
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-package-and-land",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "package and land",
+      "status": "OPEN",
+      "reason": "Only a copy hosted by the shop, or a check on a real part, decides these facts.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-shaft",
+        "fact-rv09af-40-25k-b100k-pcb-layout"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-shaft",
+        "fact-rv09af-40-25k-b100k-pcb-layout"
+      ]
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-project-operating-point",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-procurement",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-rv09af-40-25k-b100k-mechanical-fit",
+      "record_id": "rec-rv09af-40-25k-b100k",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-rv09af-40-25k-b100k-mechanical-fit"
+      ]
+    }
+  ]
+}

@@ -44,10 +44,10 @@ PINS = {
     'diode': {'1': 'k', '2': 'a'},                                                                                         # SOD-123 footprint: pad 1 is the cathode band
     'schottky': {'1': 'k', '2': 'a'},                                                                                      # D_SMA footprint: pad 1 is the cathode band
     'trim': {'1': 'ccw', '2': 'wiper', '3': 'cw'},                                                                         # TC33X drawing
-    'pot': {'1': 'ccw', '2': 'wiper', '3': 'cw', '4': 'tab', '5': 'tab'},                                                  # PTV09A drawing
+    'pot': {'1': 'ccw', '2': 'wiper', '3': 'cw', '4': 'tab', '5': 'tab'},                                                  # PTV09A and RV09AF drawings
     'jack': {'T': 'tip', 'TN': 'switch', 'S': 'sleeve'},
 }
-PINS |= dict.fromkeys(('pot10k', 'pot100k'), PINS.pop('pot'))
+PINS |= dict.fromkeys(('pot10k', 'pot100k', 'small100k'), PINS.pop('pot'))
 SECTIONS = '1234'
 
 
@@ -174,7 +174,7 @@ def _power(t: Trace) -> None:
 def _depth(t: Trace, name: str, cv: str, knob: dict, load: str) -> str | None:
     """CV depth: (2 w - 1) times the CV. Returns its output net."""
     label = f'{name} depth'
-    t.holds(cv, 'jack.tip 100k pot100k.cw', name)
+    t.holds(cv, 'jack.tip 100k small100k.cw', name)
     t.need((knob['ccw'], knob['cw']) == (spec.GND, cv), f'{label} pot: clockwise is not the CV of its row')
     sense = t.across(cv, '100k', label)
     t.holds(sense, '2*100k 22p opamp.in-', label)
@@ -182,7 +182,7 @@ def _depth(t: Trace, name: str, cv: str, knob: dict, load: str) -> str | None:
     t.between(sense, depth, '100k', f'{label} feedback')
     t.between(sense, depth, '22p', f'{label} feedback')
     t.holds(plus, '10k opamp.in+', label)
-    t.holds(knob['wiper'], '10k pot100k.wiper', label)
+    t.holds(knob['wiper'], '10k small100k.wiper', label)
     t.between(plus, knob['wiper'], '10k', label)
     t.holds(depth, f'opamp.out 100k 22p {load}', label)
     return depth

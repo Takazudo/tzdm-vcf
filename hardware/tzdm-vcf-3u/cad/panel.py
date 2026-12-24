@@ -10,5 +10,5 @@ CORE = (L.CENTRE, L.JACKS['J1'][1])         # the filter: IN from the left, OUT 
 PANEL = A.Panel(
     'vcf', L.PANEL_W, L.PANEL_H,
     [A.Part(r, 'out' if r in ('J5', 'J6', 'J7', 'J8') else 'in', x, y, NAMES[r], L.JACK_BORE_D) for r, (x, y, _) in L.JACKS.items()]
-    + [A.Part(r, 'knob', x, y, NAMES[r], L.POT_BORE_D, bipolar=x == L.DEPTH_X, size=2.1 if x == L.DEPTH_X else None) for r, (x, y, _) in L.POTS.items()],
+    + [A.Part(r, 'trimmer' if L.spec.POTS[r][1].startswith('small') else 'knob', x, y, NAMES[r], L.POT_BORE_D, bipolar=x == L.DEPTH_X, size=2.1 if x == L.DEPTH_X else None) for r, (x, y, _) in L.POTS.items()],
     [['J1', CORE], [CORE, 'J8'], [CORE, 'J6'], [CORE, (CORE[0] - 6.55, CORE[1] + 6.55), 'J5'], [CORE, (CORE[0] + 6.55, CORE[1] + 6.55), 'J7']])

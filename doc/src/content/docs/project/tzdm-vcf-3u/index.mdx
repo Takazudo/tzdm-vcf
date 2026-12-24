@@ -12,15 +12,15 @@ Eurorack 3U filter with LP, BP and HP outputs and an amplifier for the dry signa
 | --- | --- |
 | Panel | 40.30 × 128.50 mm (8HP), 2.0 mm black anodised aluminium, white print |
 | Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm |
-| Parts | 134: eight jacks and six potentiometers on the front, everything else on the rear |
-| Control rows | FREQ, RES, GAIN, 20.00 mm apart: CV jack, knob, CV depth knob |
+| Parts | 134: eight jacks, three knob pots and three small pots on the front, everything else on the rear |
+| Control rows | FREQ, RES, GAIN, 20.00 mm apart: CV jack, knob, small CV depth pot |
 | Lower rows | IN and OUT; then LP, BP and HP |
 | Depth behind the panel | 28.7 mm to the top of the plugged cable socket, about 39 mm with a cable bend |
-| Fixing | Two slots for M3, 5.7 × 3.2 mm: top right and bottom left |
+| Fixing | Two slots for M3, 10.28 × 3.2 mm: top right and bottom left |
 
 ![Front and rear views of the board with eight jacks, six potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
 
-The panel names every jack and knob. The board names every jack, knob and the SCALE trimmer on its rear side.
+The CV depth pots are small ones without knobs, because they are set now and then. Their 6 mm shafts stand 14 mm out of the panel, with a white line on top. The panel names every part. The board names every jack, knob and the SCALE trimmer on its rear side.
 
 [Parts list](/docs/project/tzdm-vcf-3u/bom/)
 
@@ -76,9 +76,9 @@ RV7 SCALE is the only trimmer. It is marked `SCALE` and `CW +`: clockwise gives 
 | **8HP, chosen** | +4.10 mm | +6.44 mm | +4.44 mm |
 | 10HP | +14.30 mm | +16.60 mm | +14.60 mm |
 
-The first figure counts the bodies and pads of a jack and two potentiometers side by side. The others count plugs and Ø12 mm knobs in front of the panel, up to the same module next door. The panel widths come from [Doepfer's construction details](https://doepfer.de/a100_man/a100m_e.htm).
+The first figure counts the bodies and pads of a jack and two potentiometers side by side. The others count plugs and two Ø12 mm knobs in front of the panel, up to the same module next door. The panel widths come from [Doepfer's construction details](https://doepfer.de/a100_man/a100m_e.htm).
 
-There is **8 mm between the knob rows**, and 2.8 mm between the two knobs of a row.
+There is **8 mm between the knob rows**, and 5.8 mm between the knob and the small shaft of a row.
 
 ## Digital checks pass
 
@@ -97,9 +97,9 @@ There is **8 mm between the knob rows**, and 2.8 mm between the two knobs of a r
 | Quiet nets to tracks of other signals | 0.40 mm or more on the same side |
 | Thread in front of the jack nut | 1.4 mm |
 | Shaft in front of the panel | 14.0 mm |
-| Ø12 mm knob to a Ø8 mm plug | 2.6 mm in the same row, 3.2 mm to the same module next door |
-| Ø10 mm plugs, reported only | 3.0 mm between plugs, 1.6 mm to a knob in the same row, 2.2 mm to a knob next door |
-| 10 N on a depth knob | The board bends back 0.4 mm. The shaft stays inside its hole |
+| Ø12 mm knob to a Ø8 mm plug | 2.6 mm in the same row. The small shafts are 6.2 mm away from a plug next door |
+| Ø10 mm plugs, reported only | 3.0 mm between plugs, 1.6 mm to a knob in the same row |
+| 10 N on a depth pot | The board bends back 0.4 mm. The shaft stays inside its hole |
 
 The checks also reject 63 deliberate faults, such as swapped ends of a potentiometer, a cut integrator input, or the compensation resistor far from its chip.
 
@@ -120,24 +120,25 @@ These are simple models and estimates. Only a measurement on a real board settle
 
 ## The right side is held by the jacks alone
 
-The eight jack nuts hold the board. The potentiometers have no nuts, so a firm push on a depth knob bends the board. **Hold the board from behind when you press the knobs on.** That takes more force than turning them.
+The eight jack nuts hold the board. The potentiometers have no nuts, so a firm push on a depth pot bends the board. **Hold the board from behind when you press the knobs on.** That takes more force than turning them.
 
 ## Solder the 2164 chips before the panel parts
 
 1. Fit the rear surface-mount parts, except U1 and U2.
 2. Solder U1 and U2 by hand. Pin 1 is marked with a small triangle. Clean the flux off around U1 and U3.
 3. Fit the header on the rear and solder it from the front.
-4. Put the jacks and the potentiometers into the front of the board without solder. **RV1 and RV2 (FREQ and RES) are 10 kΩ, the other four are 100 kΩ.**
+4. Put the jacks and the potentiometers into the front of the board without solder. **RV1 and RV2 (FREQ and RES) are 10 kΩ, RV3 (GAIN) is 100 kΩ and looks the same.** RV4 to RV6 are the small ones. Their terminals point down.
 5. Fit the panel and tighten the jack nuts. The jacks set the distance between the panel and the board, 9.0 mm.
-6. Press the potentiometers flat on the board. Solder all panel parts from the rear.
+6. Press the potentiometers flat on the board until their lugs snap in. Solder all panel parts from the rear, the small ones only once and for 3 seconds at 350 °C or less.
 
 ## Holds
 
 | Hold | Settled by |
 | --- | --- |
 | Jack pad drills | Measure jacks on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
-| Stiffness at the depth knobs and at the header, 18.5 mm below the last jacks | Push knobs and plug the power cable on a real board |
+| Lugs of the small pots in their slots, and the direction of the white line | Try one real pot |
+| Stiffness at the depth pots and at the header, 18.5 mm below the last jacks | Push the pots and plug the power cable on a real board |
 | Side of the key slot against pin 1, and the height of a plugged cable | Measure a real header and cable |
 | Nut, washer, knob, screw head and plug sizes | Measure the real parts |
-| Metal beside the screw slots (0.65 mm), print and tolerances of the panel | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |
+| Metal beside the screw slots (0.90 mm), print and tolerances of the panel | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |
 | Tracking, drift, resonance, hum and noise | Bench tests, see [verification](/docs/verification/) |

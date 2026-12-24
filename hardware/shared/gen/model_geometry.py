@@ -39,6 +39,8 @@ SOURCES = {
                              '579fcc1a49665b088530ecf4569badcfba5dd953afc1cc4f673ae54ff53f4eef'),
     'src-ptv09a-4025f-b104-ds': ('Bourns PTV09 Series data sheet, rev 01/25: PTV09A-4 side and rear views, F-Type shaft table',
                                  '411cdb6a62e61f9c5bc2df76ed64ee21d7bcfbee035c1ba36beff08c43f28558'),
+    'src-rv09af-40-25k-b100k-ds': ('Alpha specification SP26010054 of 2026-01-19, drawing SLH-214-101: side view, terminal view, P.C.B. mounting hole detail',
+                                   'a3d0411d0741e40db88ee6cdf95141637552b7b5e7eda0ca84b715ace147c9ec'),
     'src-idc2-54-01-05pzs-drawing': ('XUNPU drawing IDC2.54-01-NPZS rev A (LCSC mirror): SHEET 1F1',
                                '6f20837d258eca403f1293ee810dce4edfd65b1278723b3ccd79851bca26cc60'),
     'src-61201023021-ds': ('Wurth Elektronik 61201023021 rev 001.001, page 1/6: a fit reference, not a fitted part',
@@ -64,6 +66,17 @@ PARAMS = {
         'terminal_len': (3.8, D, 'side view, 3.8 behind the seating face (tab tip; the terminals scale shorter)'),
         'knob_d': (12.0, T, 'UNSOURCED, project trial'),
     },
+    'small': {
+        'body_w': (9.8, D, 'terminal view, 9.8 body width'), 'axis_to_top': (5.5, D, 'terminal view, 5.5 shaft axis to body top'),
+        'axis_to_bottom': (5.5, S, 'terminal view line work, 5.5 below the axis'), 'housing_depth': (6.8, D, 'side view, 6.8 from the seating face to the housing front'),
+        'rivet_h': (0.8, D, 'side view, 0.8 rivets ahead of the housing front'),
+        'block_w': (9.0, S, 'terminal view line work, width of the terminal block'), 'block_out': (6.4, S, 'terminal view line work, shaft axis to the outer face of the terminal block'),
+        'block_from': (2.5, S, 'side view line work, height of the terminal block above the seating face'), 'block_to': (6.3, S, 'side view line work, upper end of the terminal block'),
+        'collar_d': (7.0, D, 'top view, dia 7.0'), 'collar_h': (8.2, D, 'side view, 8.2 from the seating face to the front of the collar'),
+        'shaft_d': (6.0, D, 'side view, dia 6.0 +0/-0.1'), 'shaft_l': (25.0, D, 'side view, L = 25 +/-0.5 from the seating face'),
+        'terminal_len': (3.5, D, 'side view, 3.5 behind the seating face; the mounting tabs reach 3.8'),
+        'knob_d': (6.0, D, 'the knurled shaft itself, no knob'),
+    },
     'power': {
         'length': (20.3, D, 'B + 7.6 = 20.30 +/-0.3'), 'width': (8.9, D, 'top view, 8.90 +/-0.15'), 'body_depth': (8.9, D, 'front view, 8.90 +/-0.15'),
         'cavity': (6.5, D, 'front view, 6.50 from the rim to the floor'), 'terminal_len': (3.2, D, 'front view, 3.20 +/-0.25'), 'contact': (0.64, D, '0.64 SQ'),
@@ -74,13 +87,15 @@ PARAMS = {
     },
 }
 P = {model: {k: v[0] for k, v in values.items()} for model, values in PARAMS.items()}
-KIND = {spec.JACK_FP: 'jack', spec.POT_FP: 'pot', spec.POWER_FP: 'power'}
+KIND = {spec.JACK_FP: 'jack', spec.POT_FP: 'pot', spec.SMALL_FP: 'small', spec.POWER_FP: 'power'}
 # asset, record, maker, MPN, sources, open physical checks
 MODELS = {
     'jack': ('geom-wqp518ma', 'rec-wqp518ma', 'Qingpu', 'WQP518MA', ['src-wqp518ma-drawing'],
              ['terminal fit in the drilled holes', 'panel stack, nut and washer', 'sleeve tab bend']),
     'pot': ('geom-ptv09a-4025f', 'rec-ptv09a-4025f-b104', 'Bourns', 'PTV09A-4025F-B103 and PTV09A-4025F-B104', ['src-ptv09a-4025f-b104-ds'],
             ['front plate extent', 'knob fit on the 25 mm shaft']),
+    'small': ('geom-rv09af-40-25k', 'rec-rv09af-40-25k-b100k', 'Alpha', 'RV09AF-40-25K-B100K', ['src-rv09af-40-25k-b100k-ds'],
+              ['fit of one real part in the drilled holes', 'shaft wobble in the panel hole']),
     'power': ('geom-idc2-54-01-05pzs', 'rec-idc2-54-01-05pzs', 'XUNPU', 'IDC2.54-01-05PZS', ['src-idc2-54-01-05pzs-drawing', 'src-61201023021-ds'],
               ['side of the key slot against pin 1', 'height of a mated cable']),
 }
@@ -152,6 +167,14 @@ def _pot(p, fp):
             _f('shaft', _round(p['shaft_d']), front, p['shaft_l'])]
 
 
+def _small(p, fp):
+    w, d, block = p['body_w'] / 2, p['housing_depth'], p['block_w'] / 2
+    housing = ('rect', -w, -p['axis_to_top'], w, p['axis_to_bottom'])
+    return [_f('body', housing, 0, d), _f('rivets', housing, d, d + p['rivet_h']),
+            _f('block', ('rect', -block, p['axis_to_bottom'], block, p['block_out']), p['block_from'], p['block_to']),
+            _f('collar', _round(p['collar_d']), d, p['collar_h']), _f('shaft', _round(p['shaft_d']), p['collar_h'], p['shaft_l'])]
+
+
 def _power(p, fp):
     """Shrouded header with the mated cable socket and the room its cable needs."""
     cx, cy, *_ = _middle(fp)
@@ -162,7 +185,7 @@ def _power(p, fp):
             _f('cable-bend', cable, floor + p['socket_h'], floor + p['socket_h'] + p['bend'], 'envelope', 'harness')]
 
 
-SHAPES = {'jack': _jack, 'pot': _pot, 'power': _power}
+SHAPES = {'jack': _jack, 'pot': _pot, 'small': _small, 'power': _power}
 
 
 def features(footprint: str) -> list[dict]:
@@ -184,7 +207,9 @@ def panel_hardware(footprint: str, front_z: float, panel_t: float) -> list[dict]
         out = [_f('washer', _round(p.get('washer_d', p['nut_d'])), h, h + p['washer_h'], 'envelope'),
                _f('nut', _round(p['nut_d']), h + p['washer_h'], h + p['washer_h'] + p['nut_h'], 'envelope')]
         h += p['washer_h'] + p['nut_h']
-    if 'knob_d' in p:
+    if kind == 'small':             # the shaft with its white line in the middle position
+        out += [_f('knob', _round(p['knob_d']), h, p['shaft_l'], 'envelope'), _f('mark', ('rect', -0.4, -2.9, 0.4, -0.9), p['shaft_l'], p['shaft_l'] + 0.05, 'envelope')]
+    elif 'knob_d' in p:
         out.append(_f('knob', _round(p['knob_d']), h + 1.0, p['shaft_l'] + 1.0, 'envelope'))
     return [dict(f, group='hardware') for f in out]
 
@@ -277,7 +302,7 @@ def clearance(a, b) -> float:
 METAL, DARK = (188, 190, 194), (30, 30, 32)
 COLOURS = {'body': (52, 52, 56), 'plate': (120, 122, 126), 'collar': METAL, 'thread': METAL, 'shaft': (74, 78, 84),
            'sleeve': METAL, 'washer': (150, 152, 156), 'nut': (150, 152, 156),
-           'knob': (64, 68, 76), 'insulator': DARK, 'socket': DARK, 'idc': (96, 100, 108), 'cable': (150, 154, 160)}
+           'knob': (64, 68, 76), 'mark': (240, 240, 236), 'insulator': DARK, 'socket': DARK, 'idc': (96, 100, 108), 'cable': (150, 154, 160)}
 TERMINAL = (214, 168, 96)
 
 
