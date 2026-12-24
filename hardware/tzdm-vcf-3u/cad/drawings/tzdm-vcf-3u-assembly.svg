@@ -464,9 +464,9 @@
 <rect x="85.92" y="37.07" width="2.96" height="1.46" class="body"/>
 <rect x="86.175" y="37.325" width="0.8" height="0.95" class="pad"/>
 <rect x="87.825" y="37.325" width="0.8" height="0.95" class="pad"/>
-<rect x="83.47" y="37.47" width="1.46" height="2.96" class="body"/>
-<rect x="83.725" y="39.375" width="0.95" height="0.8" class="pad"/>
-<rect x="83.725" y="37.725" width="0.95" height="0.8" class="pad"/>
+<rect x="83.47" y="37.07" width="1.46" height="2.96" class="body"/>
+<rect x="83.725" y="38.975" width="0.95" height="0.8" class="pad"/>
+<rect x="83.725" y="37.325" width="0.95" height="0.8" class="pad"/>
 <rect x="80.42" y="37.47" width="2.96" height="1.46" class="body"/>
 <rect x="82.325" y="37.725" width="0.8" height="0.95" class="pad"/>
 <rect x="80.675" y="37.725" width="0.8" height="0.95" class="pad"/>
@@ -727,7 +727,7 @@
 <text x="83.45" y="50.45" class="ref small">R404</text>
 <text x="86.45" y="44.75" class="ref small" transform="rotate(-90 86.45 44.4)">R405</text>
 <text x="87.4" y="38.15" class="ref small">R406</text>
-<text x="84.2" y="39.3" class="ref small" transform="rotate(-90 84.2 38.95)">R407</text>
+<text x="84.2" y="38.9" class="ref small" transform="rotate(-90 84.2 38.55)">R407</text>
 <text x="81.9" y="38.55" class="ref small">R408</text>
 <text x="96.9" y="36.6" class="ref small" transform="rotate(-90 96.9 36.25)">R409</text>
 <text x="92.4" y="39.3" class="ref small" transform="rotate(-90 92.4 38.95)">R410</text>
