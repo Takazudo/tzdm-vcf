@@ -10,17 +10,17 @@ Eurorack 3U filter with LP, BP and HP outputs and an amplifier for the dry signa
 
 | Item | Value |
 | --- | --- |
-| Panel | 40.30 × 128.50 mm (8HP), 2.0 mm black anodised aluminium, white print |
+| Panel | 40.30 × 128.50 mm (8HP), 1.5 mm black anodised aluminium, white print |
 | Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm |
 | Parts | 149: eight jacks, three sliders with a lamp in the lever and three small pots on the front, everything else on the rear |
 | Columns | FREQ, RES, GAIN, 13.15 mm apart: slider, small CV depth pot, CV jack |
 | Lower rows | IN and OUT; then LP, BP and HP |
-| Depth behind the panel | 28.7 mm to the top of the plugged cable socket, about 39 mm with a cable bend |
+| Depth behind the panel | 29.7 mm to the top of the plugged cable socket, about 40 mm with a cable bend |
 | Fixing | Two slots for M3, 10.28 × 3.2 mm: top right and bottom left |
 
 ![Front and rear views of the board with three sliders, eight jacks, three small potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
 
-The sliders have 30 mm of travel, and up is more. The CV depth pots are small ones without knobs, because they are set now and then. Their 6 mm shafts stand 14 mm out of the panel, with a white line on top. They have their zero in the middle and click there. The panel names every part. The board names every jack, slider and pot and the SCALE trimmer on its rear side.
+The sliders have 30 mm of travel, and up is more. The CV depth pots are small ones without knobs, because they are set now and then. Their 6 mm shafts stand 13.5 mm out of the panel, with a white line on top. They have their zero in the middle and click there. The panel names every part. The board names every jack, slider and pot and the SCALE trimmer on its rear side.
 
 [Parts list](/docs/project/tzdm-vcf-3u/bom/)
 
@@ -100,8 +100,8 @@ There is **11.1 mm between the slider levers**, and 8.0 mm between a lever at it
 | R308 to U1 | 2.4 mm between the keep-outs |
 | Quiet nets to tracks of other signals | 0.35 mm or more on the same side |
 | Thread in front of the jack nut | 1.4 mm |
-| Shaft in front of the panel | 14.0 mm |
-| Slider lever in front of the panel | 6.0 mm nominal, 4.7 mm at the worst tolerances |
+| Shaft in front of the panel | 13.5 mm |
+| Slider lever in front of the panel | 5.5 mm nominal, 4.2 mm at the worst tolerances |
 | Slider lever in its slot | 0.475 mm on each side, 0.175 mm left after tolerances |
 | Shaft of a small pot to a Ø8 mm plug | 8.7 mm, and 7.3 mm to the same module next door |
 | Ø10 mm plugs, reported only | 3.1 mm between plugs, 7.7 mm to a shaft |
@@ -128,15 +128,14 @@ These are simple models and estimates. Only a measurement on a real board settle
 
 The eight jack nuts hold the board, and all jacks are in the lower half. The sliders and the pots have no nuts, so their solder joints take the force of the hand. **Hold the board from behind when you push hard on the upper half.**
 
-## Solder the 2164 chips before the panel parts
+## JLCPCB assembles the board, the panel comes last
 
-1. Fit the rear surface-mount parts, except U1 and U2.
-2. Solder U1 and U2 by hand. Pin 1 is marked with a small triangle. Clean the flux off around U1 and U3.
-3. Fit the header on the rear and solder it from the front.
-4. Put the jacks, sliders and small potentiometers into the front of the board without solder. The three sliders are the same part and fit only one way round: four pins point down, two up. The terminals of the small pots point down.
-5. Fit the panel and tighten the jack nuts. The jacks set the distance between the panel and the board, 9.0 mm.
-6. Press the potentiometers flat on the board until their lugs snap in. **Turn all three to their click.** Press the sliders flat and check that their levers run freely in the slots.
-7. Solder all panel parts from the rear with no-clean solder, the pots only once and for 3 seconds at 350 °C or less. The sliders must not be washed.
+Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything). Parts that it cannot get are on the [list in tzdm-central](https://tzdm.zudolab.dev/docs/project/hand-parts/#parts-that-do-not-fit-the-rule-yet).
+1. Look along the board: every front part must lie flat on it. Correct one that does not.
+2. Compare the key slot of the header with pin 1, and pin 1 of U1 and U2 with the small triangle. The four pins of a slider point down, two up. The terminals of the small pots point down.
+3. The board must be free of flux around U1 and U3. **Do not wash the board** once the sliders are on it. JLCPCB must know this before an order. For a pot that you solder yourself: once, for 3 seconds at 350 °C or less, turned to its click.
+4. Put the panel over the threads. It lies on the steps of the jacks, 10.0 mm in front of the board. Centre the jacks in their holes, put the [washers](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers) on, and tighten the jack nuts.
+5. Check that the levers run freely in their slots.
 
 ## Holds
 
