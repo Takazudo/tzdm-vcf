@@ -14,6 +14,7 @@ flowchart LR
   I2 -- "minus" --> S
   I1 -- "damping and resonance" --> S
   IN --> G["GAIN amplifier"] --> OUT((OUT))
+  CT["FREQ, RES, GAIN: slider and CV"] --> LA["Lamps in the levers"]
 ```
 
 This is a state-variable filter. FREQ sets the speed of both integrators, and with it the cutoff. The sum makes **HP = IN − LP + 2 × BP + D**, and the resonance amplifier makes **D = −g × BP**. Each integrator inverts, so more BP means more damping and D takes damping away:
@@ -24,13 +25,25 @@ This is a state-variable filter. FREQ sets the speed of both integrators, and wi
 | Middle and up | below 2 | Q = 1 ÷ (2 − g): a rising peak at the cutoff |
 | Above about 82 % | above 2 | The filter oscillates by itself: a sine wave at the cutoff |
 
-The unfiltered signal takes its own way to OUT, through the [linear 2164 amplifier](/docs/architecture/linear-amplifier/). The [FREQ control](/docs/architecture/frequency-control/) turns knob and CV into the cutoff.
+The unfiltered signal takes its own way to OUT, through the [linear 2164 amplifier](/docs/architecture/linear-amplifier/). The [FREQ control](/docs/architecture/frequency-control/) turns slider and CV into the cutoff.
 
 ![Simulated response of LP, BP and HP at a cutoff of 1 kHz](/simulation/response.svg)
 
 ![Simulated response of LP at a cutoff of 1 kHz for four settings of RES](/simulation/resonance.svg)
 
 The curves are simulated, not measured.
+
+## The levers of the sliders carry a lamp each
+
+An op amp drives each lamp and holds the voltage at its 2.2 kΩ resistor equal to its input. So the current follows the control exactly, and the voltage of the lamp does not matter.
+
+| Lamp | Follows | Current: down, middle, up (simulated) |
+| --- | --- | --- |
+| FREQ | The control voltage of the cutoff, CV included. A follower reads it, so the tuning does not change | 0.01, 0.41, 0.88 mA |
+| RES | The mean of the slider and RES CV × depth, through 100 kΩ each | 0.01, 0.71, 1.13 mA |
+| GAIN | The mean of the slider and GAIN CV × depth, through 100 kΩ each | 0.00, 0.53, 1.13 mA |
+
+A BAV99 across each lamp takes the current when the sum is negative, so the lamp never sees more than about 0.7 V in reverse. The data sheet of the slider does not say which pin is the anode; that is a [hold](/docs/project/next-actions/).
 
 ## A soft limiter sets the level of the oscillation
 
@@ -60,7 +73,8 @@ The 15 pF and the 1.5 kΩ correct the delay of the 2164 cells. They keep the res
 | U4, OPA4197 | Input, output, GAIN servo, GAIN CV depth |
 | U5, OPA4197 | FREQ and RES CV depth, RES servo, −5 V |
 | U6, OPA2197 | FREQ control |
-| U7, REF5050 | +5 V for the knobs, the limiter and the 2164 references |
+| U8, OPA4197 | The three lamps, and the follower on `VCF` |
+| U7, REF5050 | +5 V for the sliders, the limiter and the 2164 references |
 
 ## Nets
 
@@ -79,9 +93,10 @@ The 15 pF and the 1.5 kΩ correct the delay of the 2164 cells. They keep the res
 | `SR`, `SG` | Servo inputs of RES and GAIN | Summing nodes of the control, held at 0 V |
 | `VCR`, `VCG` | U1.14 with U1.11, U2.3 with U2.6 | Control voltage of RES and GAIN. 0 V is the maximum |
 | `MOUT`, `DRIVE`, `OUT` | U2.5 with U4.6, U4.7, J8 | GAIN output |
+| `FREQ_L`, `RES_L`, `GAIN_L` | U8.1, U8.7, U8.8, pin L of RV1 to RV3 | Lamp anodes, if L is the anode. The nets on `_E` lead back to U8 |
 | `VCC`, `VEE` | Supply pins | Rails behind the diodes and fuses |
 | `+5V`, `-5V` | U7.6, U5.14 | References |
-| none | MODE of U1 and U2, U7 pins 1, 3, 7, 8, switch contacts of J5 to J8 | Explicit no-connects. MODE open is class AB |
+| none | MODE of U1 and U2, U7 pins 1, 3, 7, 8, switch contacts of J5 to J8, pin B of RV1 to RV3 | Explicit no-connects. MODE open is class AB |
 
 `hardware/shared/gen/spec.py` is the complete list.
 
@@ -96,8 +111,8 @@ flowchart TB
 
 | | +12 V | −12 V |
 | --- | --- | --- |
-| Current, from data sheet maxima | 40.2 mA | 38.0 mA |
-| Typical | 28.7 mA | 27.0 mA |
+| Current, from data sheet maxima | 50.1 mA | 45.0 mA |
+| Typical | 36.6 mA | 32.0 mA |
 
 - The resettable fuse holds 160 mA at 20 °C and 120 mA at 50 °C.
 - The diodes in the rails block a reversed power cable.

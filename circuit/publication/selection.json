@@ -2,9 +2,7 @@
   "schema_version": 1,
   "recordIds": [
     "rec-wqp518ma",
-    "rec-ptv09a-4025f-b103",
-    "rec-ptv09a-4025f-b104",
-    "rec-rv09af-40-25k-b100k",
+    "rec-rv09af-40-25k-b100k-0c85",
     "rec-tc33x-2-103e",
     "rec-idc2-54-01-05pzs",
     "rec-ssi2164s-tu",
@@ -51,7 +49,9 @@
     "rec-cc0603jrnpo9bn561",
     "rec-cc0603krx7r9bb104",
     "rec-cl10a105kb8nnnc",
-    "rec-cl31a106kbhnnne"
+    "rec-cl31a106kbhnnne",
+    "rec-ptl30-10r0-103b2",
+    "rec-rc0603fr-072k2l"
   ],
   "sourceIds": [
     "src-bav99-215-ds",
@@ -107,14 +107,8 @@
     "src-opa4197ipwr-ds",
     "src-opa4197ipwr-jlcpcb",
     "src-opa4197ipwr-project",
-    "src-ptv09a-4025f-b103-ds",
-    "src-ptv09a-4025f-b103-jlcpcb",
-    "src-ptv09a-4025f-b103-project",
-    "src-ptv09a-4025f-b104-ds",
-    "src-ptv09a-4025f-b104-jlcpcb",
-    "src-ptv09a-4025f-b104-project",
-    "src-rv09af-40-25k-b100k-ds",
-    "src-rv09af-40-25k-b100k-project",
+    "src-rv09af-40-25k-b100k-0c85-ds",
+    "src-rv09af-40-25k-b100k-0c85-project",
     "src-rc0603fr-07100kl-ds",
     "src-rc0603fr-07100kl-jlcpcb",
     "src-rc0603fr-07100kl-project",
@@ -209,7 +203,13 @@
     "src-tfpt0603l1001fv-project",
     "src-wqp518ma-drawing",
     "src-wqp518ma-primary-unavailable",
-    "src-wqp518ma-project"
+    "src-wqp518ma-project",
+    "src-ptl30-10r0-103b2-ds",
+    "src-ptl30-10r0-103b2-jlcpcb",
+    "src-ptl30-10r0-103b2-project",
+    "src-rc0603fr-072k2l-ds",
+    "src-rc0603fr-072k2l-jlcpcb",
+    "src-rc0603fr-072k2l-project"
   ],
   "linkableSourceIds": [
     "src-bav99-215-ds",
@@ -265,14 +265,8 @@
     "src-opa4197ipwr-ds",
     "src-opa4197ipwr-jlcpcb",
     "src-opa4197ipwr-project",
-    "src-ptv09a-4025f-b103-ds",
-    "src-ptv09a-4025f-b103-jlcpcb",
-    "src-ptv09a-4025f-b103-project",
-    "src-ptv09a-4025f-b104-ds",
-    "src-ptv09a-4025f-b104-jlcpcb",
-    "src-ptv09a-4025f-b104-project",
-    "src-rv09af-40-25k-b100k-ds",
-    "src-rv09af-40-25k-b100k-project",
+    "src-rv09af-40-25k-b100k-0c85-ds",
+    "src-rv09af-40-25k-b100k-0c85-project",
     "src-rc0603fr-07100kl-ds",
     "src-rc0603fr-07100kl-jlcpcb",
     "src-rc0603fr-07100kl-project",
@@ -367,7 +361,13 @@
     "src-tfpt0603l1001fv-project",
     "src-wqp518ma-drawing",
     "src-wqp518ma-primary-unavailable",
-    "src-wqp518ma-project"
+    "src-wqp518ma-project",
+    "src-ptl30-10r0-103b2-ds",
+    "src-ptl30-10r0-103b2-jlcpcb",
+    "src-ptl30-10r0-103b2-project",
+    "src-rc0603fr-072k2l-ds",
+    "src-rc0603fr-072k2l-jlcpcb",
+    "src-rc0603fr-072k2l-project"
   ],
   "documentSelections": [
     {
@@ -376,18 +376,8 @@
       "documentKind": "drawing"
     },
     {
-      "recordId": "rec-ptv09a-4025f-b103",
-      "sourceId": "src-ptv09a-4025f-b103-ds",
-      "documentKind": "datasheet"
-    },
-    {
-      "recordId": "rec-ptv09a-4025f-b104",
-      "sourceId": "src-ptv09a-4025f-b104-ds",
-      "documentKind": "datasheet"
-    },
-    {
-      "recordId": "rec-rv09af-40-25k-b100k",
-      "sourceId": "src-rv09af-40-25k-b100k-ds",
+      "recordId": "rec-rv09af-40-25k-b100k-0c85",
+      "sourceId": "src-rv09af-40-25k-b100k-0c85-ds",
       "documentKind": "datasheet"
     },
     {
@@ -624,6 +614,16 @@
       "recordId": "rec-cl31a106kbhnnne",
       "sourceId": "src-cl31a106kbhnnne-spec",
       "documentKind": "specification"
+    },
+    {
+      "recordId": "rec-ptl30-10r0-103b2",
+      "sourceId": "src-ptl30-10r0-103b2-ds",
+      "documentKind": "datasheet"
+    },
+    {
+      "recordId": "rec-rc0603fr-072k2l",
+      "sourceId": "src-rc0603fr-072k2l-ds",
+      "documentKind": "datasheet"
     }
   ],
   "documentExceptions": [],

@@ -210,7 +210,7 @@
       "record_id": "rec-ref5050aidgkr",
       "source_id": "src-ref5050aidgkr-project",
       "class": "PROJECT_STATE",
-      "value": "U7 feeds the three knobs, both reference cells through the -5 V inverter, and the constant part of the FREQ sum. FREQ covers ten octaves in 5 V, so a drift of the supply would be heard as pitch. Placed as tzdm-vcf-3u: U7.",
+      "value": "U7 feeds the three sliders, both reference cells through the -5 V inverter, the constant part of the FREQ sum, and the 2 V of the FREQ lamp. FREQ covers ten octaves in 5 V, so a drift of the supply would be heard as pitch. Placed as tzdm-vcf-3u: U7.",
       "unit": "NONE",
       "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
       "locator": "Section LINES: every part of this line",

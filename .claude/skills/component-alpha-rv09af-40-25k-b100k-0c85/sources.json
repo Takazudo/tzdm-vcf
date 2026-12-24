@@ -2,8 +2,8 @@
   "schema_version": 1,
   "sources": [
     {
-      "source_id": "src-rv09af-40-25k-b100k-ds",
-      "record_id": "rec-rv09af-40-25k-b100k",
+      "source_id": "src-rv09af-40-25k-b100k-0c85-ds",
+      "record_id": "rec-rv09af-40-25k-b100k-0c85",
       "document_title": "Specification RV09AF-40-25K-B100K-0C85 for Thonk Ltd.",
       "document_number": "SP26010054",
       "revision": "drawing SLH-214-101, drawn 2026-01-16",
@@ -17,20 +17,20 @@
       "physical_pdf_page_index": 0,
       "printed_page_label": "physical page 1",
       "locator": "Section: title page (index 0), drawing (index 1), characteristics (index 2 to 4), soldering (index 5)",
-      "evidence_extract": "Taiwan Alpha specification as served by the shop it was written for. 100 kOhm +/-20 %, taper B, 0.05 W, 20 V DC, 280 degrees, 10,000 cycles; shaft 6.0 x 25 mm with 40 teeth and a white mark."
+      "evidence_extract": "Taiwan Alpha specification as served by the shop it was written for. 100 kOhm +/-20 %, taper B, 0.05 W, 20 V DC, 280 degrees, 10,000 cycles; shaft 6.0 x 25 mm with 40 teeth and a white mark. Centre click at 140 +/-2 degrees, 20 to 120 gf cm, 5,000 click cycles."
     },
     {
-      "source_id": "src-rv09af-40-25k-b100k-project",
-      "record_id": "rec-rv09af-40-25k-b100k",
+      "source_id": "src-rv09af-40-25k-b100k-0c85-project",
+      "record_id": "rec-rv09af-40-25k-b100k-0c85",
       "document_title": "Filter circuit specification (single maintained circuit source)",
       "document_number": "hardware/shared/gen/spec.py",
-      "revision": "e3e5c58e90f374bdd3f6760d6d9c25607dec91ff",
+      "revision": "3a7622f9152c118c9b2005b52986415d7411186e",
       "document_date": "2026-12-24",
-      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/e3e5c58e90f374bdd3f6760d6d9c25607dec91ff/hardware/shared/gen/spec.py",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "alternate_authoritative_url": "",
       "retrieval_date": "2026-12-24",
       "authority_class": "PROJECT_GENERATOR",
-      "sha256": "3769cdc2bf79c7c99203046a81aebf6076e3e67e03f3cd6bfef0322992fd33b8",
+      "sha256": "9d89c664f6174209747fe0d5749637ecfddbceb43f2e6f32e4c138a7acc75a73",
       "availability": "AVAILABLE",
       "physical_pdf_page_index": 0,
       "printed_page_label": "not paginated",

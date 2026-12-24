@@ -12,15 +12,15 @@ Eurorack 3U filter with LP, BP and HP outputs and an amplifier for the dry signa
 | --- | --- |
 | Panel | 40.30 × 128.50 mm (8HP), 2.0 mm black anodised aluminium, white print |
 | Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm |
-| Parts | 134: eight jacks, three knob pots and three small pots on the front, everything else on the rear |
-| Control rows | FREQ, RES, GAIN, 20.00 mm apart: CV jack, knob, small CV depth pot |
+| Parts | 149: eight jacks, three sliders with a lamp in the lever and three small pots on the front, everything else on the rear |
+| Columns | FREQ, RES, GAIN, 13.15 mm apart: slider, small CV depth pot, CV jack |
 | Lower rows | IN and OUT; then LP, BP and HP |
 | Depth behind the panel | 28.7 mm to the top of the plugged cable socket, about 39 mm with a cable bend |
 | Fixing | Two slots for M3, 10.28 × 3.2 mm: top right and bottom left |
 
-![Front and rear views of the board with eight jacks, six potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
+![Front and rear views of the board with three sliders, eight jacks, three small potentiometers and the power header](/img/tzdm-vcf-3u/layout.svg)
 
-The CV depth pots are small ones without knobs, because they are set now and then. Their 6 mm shafts stand 14 mm out of the panel, with a white line on top. The panel names every part. The board names every jack, knob and the SCALE trimmer on its rear side.
+The sliders have 30 mm of travel, and up is more. The CV depth pots are small ones without knobs, because they are set now and then. Their 6 mm shafts stand 14 mm out of the panel, with a white line on top. They have their zero in the middle and click there. The panel names every part. The board names every jack, slider and pot and the SCALE trimmer on its rear side.
 
 [Parts list](/docs/project/tzdm-vcf-3u/bom/)
 
@@ -36,72 +36,78 @@ The panel follows the [style of all tzdm panels](https://tzdm.zudolab.dev/docs/a
 
 ## The integrators and the temperature sensor stay together
 
-U1 holds the four cells of the filter and stands in the middle of the board. Its op amp U3 is right below it, so the tracks at the integrator inputs are 5 to 15 mm long. The compensation resistor R308 stands beside U1 and follows its temperature. The fuses and power diodes are 37 mm or more away from both.
+U1 holds the four cells of the filter and stands below the CV jacks. Its op amp U3 is right beside it, so the tracks at the integrator inputs are 9 to 14 mm long. The compensation resistor R308 stands beside U1 and follows its temperature. The fuses and power diodes are 22 mm or more away from both.
 
 | Net | Pins | Note |
 | --- | --- | --- |
 | `/core/IN` | J1.T, R101.1 | |
-| `/core/MBP` | U1.4, U3.6, C105.1, C106.1 | First integrator, 14.5 mm of track |
-| `/core/MLP` | U1.5, U3.9, C108.1, C109.1 | Second integrator, 11.2 mm of track |
+| `/core/MBP` | U1.4, U3.6, C105.1, C106.1 | First integrator, 14.1 mm of track |
+| `/core/MLP` | U1.5, U3.9, C108.1, C109.1 | Second integrator, 9.0 mm of track |
 | `/frequency/PTC_A` | R307.2, R308.1 | R308 is the temperature compensation |
 | `VCF` | R309.2, R310.1, U1.3, U1.6 | Test point: control voltage of the cutoff, 0 V is the highest |
-| `/resonance/SD` | U1.12, U3.13, R213.2, C205.2, D203.3 | Resonance amplifier, 17.3 mm of track |
+| `/resonance/SD` | U1.12, U3.13, R213.2, C205.2, D203.3 | Resonance amplifier, 17.5 mm of track |
 | `D` | U3.14, R213.1, C205.1, R107.1, C103.1, R214.1, R216.1 | Test point |
 | `/resonance/VCR` | R210.2, U1.11, U1.14 | Test point |
 | `/gain/VCG` | R409.2, U2.3, U2.6 | Test point |
-| `/gain/MOUT` | U2.5, U4.6, R413.2, C405.2 | Output amplifier, 16.8 mm of track |
+| `/gain/MOUT` | U2.5, U4.6, R413.2, C405.2 | Output amplifier, 7.0 mm of track |
 | `/gain/OUT` | R412.2, R413.1, J8.T | |
 | `/power/NEG_RAW` | P1.1, P1.2, D2.1 | −12 V from the cable |
 | `/power/POS_RAW` | P1.9, P1.10, D1.2 | +12 V from the cable |
-| `GND` | All sleeves, TN of every input jack, P1.3 to P1.8, pin 1 of every knob, potentiometer tabs | Ground copper on both sides |
-| none | TN of J5, J6, J7 and J8 | |
+| `GND` | All sleeves, TN of every input jack, P1.3 to P1.8, pin 1 of every slider and pot, potentiometer tabs | Ground copper on both sides |
+| `FREQ_L`, `FREQ_E` | RV1.L, RV1.E, U8, D501, R503 | Lamp in FREQ |
+| `RES_L`, `RES_E` | RV2.L, RV2.E, U8, D502, R506 | Lamp in RES |
+| `GAIN_L`, `GAIN_E` | RV3.L, RV3.E, U8, D503, R509 | Lamp in GAIN |
+| none | TN of J5, J6, J7 and J8, pin B of RV1, RV2 and RV3 | |
 
 `VCC`, `VEE`, `+5V`, `-5V` and `GND` have marked test points too. The [architecture](/docs/architecture/) page explains the other nets.
 
 ## The red stripe goes to the left
 
-Pin 1 and the red stripe are at the **left**, seen from the front of the installed module. From the rear that is the right side, marked `-12 V RED STRIPE`. Pins 1, 3, 5, 7 and 9 are the upper row.
+Pin 1 and the red stripe are at the **left**, seen from the front of the installed module. From the rear that is the right side, marked `-12 V`, `RED` and `STRIPE`. Pins 1, 3, 5, 7 and 9 are the upper row.
 
 The header drawing shows the key slot in the middle of one long side but does not mark pin 1. The project assumes the slot is on the odd-pin side, so the key should face up. **Check the slot against pin 1 on the real part, and against your cable, before soldering the header.** The diodes block a reversed cable. The cable socket ends 11.2 mm above the lower panel edge.
 
 ## SCALE is turned from the rear
 
-RV7 SCALE is the only trimmer. It is marked `SCALE` and `CW +`: clockwise gives more octaves per volt. It stands 61 mm above the plugged power cable, so it can be turned while the module runs outside the case.
+RV7 SCALE is the only trimmer. It is marked `SCALE` and `CW +`: clockwise gives more octaves per volt. It stands 40 mm above the plugged power cable, so it can be turned while the module runs outside the case.
 
 ## 6HP is too narrow, 10HP is not needed
 
 | Width | Left on the board | Left in front with 8 mm plugs | Left in front with 10 mm plugs |
 | --- | --- | --- | --- |
-| 6HP | −6.20 mm | −3.72 mm | −5.72 mm |
-| **8HP, chosen** | +4.10 mm | +6.44 mm | +4.44 mm |
-| 10HP | +14.30 mm | +16.60 mm | +14.60 mm |
+| 6HP | −5.50 mm | +4.68 mm | −1.32 mm |
+| **8HP, chosen** | +4.80 mm | +14.84 mm | +8.84 mm |
+| 10HP | +15.00 mm | +25.00 mm | +19.00 mm |
 
-The first figure counts the bodies and pads of a jack and two potentiometers side by side. The others count plugs and two Ø12 mm knobs in front of the panel, up to the same module next door. The panel widths come from [Doepfer's construction details](https://doepfer.de/a100_man/a100m_e.htm).
+The first figure counts the three small potentiometers side by side, which need more than three sliders or three jacks. The others count three plugs side by side, up to the same module next door. The panel widths come from [Doepfer's construction details](https://doepfer.de/a100_man/a100m_e.htm).
 
-There is **8 mm between the knob rows**, and 5.8 mm between the knob and the small shaft of a row.
+There is **11.1 mm between the slider levers**, and 8.0 mm between a lever at its lowest point and the shaft below it.
 
 ## Digital checks pass
 
 | Check | Result |
 | --- | --- |
 | Design rules with schematic parity | 0 violations, 0 unconnected |
-| Copper traced without net names | Each of the 80 nets is one separate piece, and every open pin is alone |
+| Copper traced without net names | Each of the 90 nets is one separate piece, and every open pin is alone |
 | Rebuild | Board, panel, drawings, review files, parts list, placement file and 3D model are identical |
-| Clockwise end of every knob and of SCALE | Seen from the front, clockwise is more |
-| Bodies, terminals, knobs and cable | No collision, also with the same module next door |
-| Pads to the board edge | 0.40 mm, 0.10 mm left after the edge rule |
+| Clockwise end of every pot and of SCALE, high end of every slider | Clockwise is more, and up is more |
+| Bodies, terminals, slider levers, shafts and cable | No collision, also with the same module next door |
+| Pads to the board edge | 1.15 mm, 0.85 mm left after the edge rule |
 | Board edge in the 40.64 mm slot | 0.32 mm, 0.02 mm left after tolerances |
-| Rear parts to the pins of the 2164 chips | 0.9 mm or more from the keep-out |
+| Rear parts to the pins of the 2164 chips | 0.5 mm or more from the keep-out |
+| Small parts to the pads of the sliders | 2.5 mm or more, as JLCPCB advises for wave soldering |
 | 100 nF capacitors | 1.7 mm or less from the supply pins |
-| R308 to U1 | 1.1 mm between the keep-outs |
-| Quiet nets to tracks of other signals | 0.40 mm or more on the same side |
+| R308 to U1 | 2.4 mm between the keep-outs |
+| Quiet nets to tracks of other signals | 0.35 mm or more on the same side |
 | Thread in front of the jack nut | 1.4 mm |
 | Shaft in front of the panel | 14.0 mm |
-| Ø12 mm knob to a Ø8 mm plug | 2.6 mm in the same row. The small shafts are 6.2 mm away from a plug next door |
-| Ø10 mm plugs, reported only | 3.0 mm between plugs, 1.6 mm to a knob in the same row |
-| 10 N on a depth pot | The board bends back 0.4 mm. The shaft stays inside its hole |
+| Slider lever in front of the panel | 6.0 mm nominal, 4.7 mm at the worst tolerances |
+| Slider lever in its slot | 0.475 mm on each side, 0.175 mm left after tolerances |
+| Shaft of a small pot to a Ø8 mm plug | 8.7 mm, and 7.3 mm to the same module next door |
+| Ø10 mm plugs, reported only | 3.1 mm between plugs, 7.7 mm to a shaft |
+| 10 N on a depth pot | The board bends back 0.3 mm. The shaft stays inside its hole |
 
-The checks also reject 63 deliberate faults, such as swapped ends of a potentiometer, a cut integrator input, or the compensation resistor far from its chip.
+The checks also reject 77 deliberate faults, such as swapped ends of a potentiometer, a cut integrator input, or the compensation resistor far from its chip.
 
 ## The tracks do not change the tuning
 
@@ -112,33 +118,37 @@ The simulation was repeated with the capacitance of every track, pad and via, es
 | Tracking after SCALE is set, 55 Hz to 7 kHz | 10 cents | 3.5 cents |
 | Tracking at 14 kHz | 40 cents | 0.4 cents |
 | Peak at RES 0.7 from 50 Hz to 15 kHz | changes by 2 dB or less | 1.6 dB |
-| Phase margin of every op amp | 45 degrees or more | 58.7 degrees |
-| 5 V edge at a CV jack, coupled into OUT | reported | 11 mV at most |
-| Input and filter signals into OUT with GAIN at zero | reported | −87 dB at 10 kHz |
+| Phase margin of every op amp | 45 degrees or more | 58.6 degrees |
+| CV jacks, coupled into the outputs of the 2164 cells | reported | No CV track within 3 mm of these nets |
+| Input and filter signals, coupled into OUT with GAIN at zero | reported | None of their tracks within 3 mm |
 
 These are simple models and estimates. Only a measurement on a real board settles tracking.
 
-## The right side is held by the jacks alone
+## The upper half is held by the solder joints
 
-The eight jack nuts hold the board. The potentiometers have no nuts, so a firm push on a depth pot bends the board. **Hold the board from behind when you press the knobs on.** That takes more force than turning them.
+The eight jack nuts hold the board, and all jacks are in the lower half. The sliders and the pots have no nuts, so their solder joints take the force of the hand. **Hold the board from behind when you push hard on the upper half.**
 
 ## Solder the 2164 chips before the panel parts
 
 1. Fit the rear surface-mount parts, except U1 and U2.
 2. Solder U1 and U2 by hand. Pin 1 is marked with a small triangle. Clean the flux off around U1 and U3.
 3. Fit the header on the rear and solder it from the front.
-4. Put the jacks and the potentiometers into the front of the board without solder. **RV1 and RV2 (FREQ and RES) are 10 kΩ, RV3 (GAIN) is 100 kΩ and looks the same.** RV4 to RV6 are the small ones. Their terminals point down.
+4. Put the jacks, sliders and small potentiometers into the front of the board without solder. The three sliders are the same part and fit only one way round: four pins point down, two up. The terminals of the small pots point down.
 5. Fit the panel and tighten the jack nuts. The jacks set the distance between the panel and the board, 9.0 mm.
-6. Press the potentiometers flat on the board until their lugs snap in. Solder all panel parts from the rear, the small ones only once and for 3 seconds at 350 °C or less.
+6. Press the potentiometers flat on the board until their lugs snap in. **Turn all three to their click.** Press the sliders flat and check that their levers run freely in the slots.
+7. Solder all panel parts from the rear with no-clean solder, the pots only once and for 3 seconds at 350 °C or less. The sliders must not be washed.
 
 ## Holds
 
 | Hold | Settled by |
 | --- | --- |
 | Jack pad drills | Measure jacks on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
+| **Which lamp pin of the slider is the anode.** The data sheet does not say. The board takes L; a wrong reading keeps all three lamps dark | Measure the lamp of one slider before a board is ordered |
+| JLCPCB mounting the sliders by wave soldering | Ask JLCPCB, or solder them by hand |
+| How far the clicks of the CV depth pots are from the electrical zero | Measure a few loose pots |
 | Lugs of the small pots in their slots, and the direction of the white line | Try one real pot |
-| Stiffness at the depth pots and at the header, 18.5 mm below the last jacks | Push the pots and plug the power cable on a real board |
+| Stiffness at the sliders and pots, and at the header below the last jacks | Move the sliders and plug the power cable on a real board |
 | Side of the key slot against pin 1, and the height of a plugged cable | Measure a real header and cable |
-| Nut, washer, knob, screw head and plug sizes | Measure the real parts |
+| Nut, washer, screw head and plug sizes | Measure the real parts |
 | Metal beside the screw slots (0.90 mm), print and tolerances of the panel | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |
 | Tracking, drift, resonance, hum and noise | Bench tests, see [verification](/docs/verification/) |

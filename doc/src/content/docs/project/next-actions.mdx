@@ -21,7 +21,10 @@ The [holds of all modules](https://tzdm.zudolab.dev/docs/verification/holds/) ar
 | Hold | Settled by |
 | --- | --- |
 | Jack pad drills are held: the drawing callouts are not proven terminal sizes | Measure jacks from the fitted lot on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
+| **The data sheet of the sliders does not say which lamp pin is the anode.** The board takes L. A wrong reading keeps all three lamps dark | Measure the lamp of one slider |
+| The holes for the sliders and the slots in the panel come from drawings | Try one slider in both |
 | The small pot is known from its drawing only: slots for its lugs, direction, white line | Buy one and try it in the holes |
+| The click of a CV depth pot marks the middle of the turn, which may be a little off the electrical zero | Measure a few loose pots at the click |
 | Jack nut, washer, plug and knob sizes have no source | Measure the supplied hardware |
 | WQP518MA has no adopted order code | Choose a supplier and an exact orderable string |
 | The 2164 chips are not in JLCPCB stock | Buy two SSI2164 for each module and solder them by hand |
@@ -35,6 +38,7 @@ The [holds of all modules](https://tzdm.zudolab.dev/docs/verification/holds/) ar
 - DC at LP, BP and HP at the lowest cutoffs. The makers list the offset of the 2164 only at full gain
 - Level and sound of the oscillation, and of a loud input at high resonance
 - How much of a FREQ, RES or GAIN voltage step gets into the outputs
+- Brightness of the three lamps, which run at about 1 mA
 - Noise, hum, crosstalk between OUT and the filter
 - Behaviour at power-on and power-off, and with only one rail present
 

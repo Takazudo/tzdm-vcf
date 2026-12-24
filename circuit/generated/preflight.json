@@ -24,13 +24,13 @@
       "littelfuse-1206l016wr",
       "opa2197idr",
       "opa4197ipwr",
-      "ptv09a-4025f-b103",
-      "ptv09a-4025f-b104",
+      "ptl30-10r0-103b2",
       "rc0603fr-07100kl",
       "rc0603fr-0710kl",
       "rc0603fr-0715kl",
       "rc0603fr-071k5l",
       "rc0603fr-071r2l",
+      "rc0603fr-072k2l",
       "rc0603fr-073m32l",
       "rc0603fr-0741k2l",
       "rc0603fr-0746k4l",
@@ -53,7 +53,7 @@
       "rt0603brd0760k4l",
       "rt0603brd0763k4l",
       "rt0603brd079k09l",
-      "rv09af-40-25k-b100k",
+      "rv09af-40-25k-b100k-0c85",
       "ss14-e3-61t",
       "ssi2164s-tu",
       "tc33x-2-103e",
@@ -119,12 +119,9 @@
       "src-opa4197ipwr-ds",
       "src-opa4197ipwr-jlcpcb",
       "src-opa4197ipwr-project",
-      "src-ptv09a-4025f-b103-ds",
-      "src-ptv09a-4025f-b103-jlcpcb",
-      "src-ptv09a-4025f-b103-project",
-      "src-ptv09a-4025f-b104-ds",
-      "src-ptv09a-4025f-b104-jlcpcb",
-      "src-ptv09a-4025f-b104-project",
+      "src-ptl30-10r0-103b2-ds",
+      "src-ptl30-10r0-103b2-jlcpcb",
+      "src-ptl30-10r0-103b2-project",
       "src-rc0603fr-07100kl-ds",
       "src-rc0603fr-07100kl-jlcpcb",
       "src-rc0603fr-07100kl-project",
@@ -140,6 +137,9 @@
       "src-rc0603fr-071r2l-ds",
       "src-rc0603fr-071r2l-jlcpcb",
       "src-rc0603fr-071r2l-project",
+      "src-rc0603fr-072k2l-ds",
+      "src-rc0603fr-072k2l-jlcpcb",
+      "src-rc0603fr-072k2l-project",
       "src-rc0603fr-073m32l-ds",
       "src-rc0603fr-073m32l-jlcpcb",
       "src-rc0603fr-073m32l-project",
@@ -206,8 +206,8 @@
       "src-rt0603brd079k09l-ds",
       "src-rt0603brd079k09l-jlcpcb",
       "src-rt0603brd079k09l-project",
-      "src-rv09af-40-25k-b100k-ds",
-      "src-rv09af-40-25k-b100k-project",
+      "src-rv09af-40-25k-b100k-0c85-ds",
+      "src-rv09af-40-25k-b100k-0c85-project",
       "src-ss14-e3-61t-ds",
       "src-ss14-e3-61t-jlcpcb",
       "src-ss14-e3-61t-project",
@@ -444,127 +444,127 @@
     {
       "key": "fact.factId",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.class",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.value",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.unit",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.conditions",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.locator",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.provenance",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.verdict",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.dependsOn",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "fact.expression",
       "decision": "PUBLISH",
-      "emitted": 627,
+      "emitted": 633,
       "withheld": 0
     },
     {
       "key": "coverage.coverageId",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "coverage.domain",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "coverage.status",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "coverage.reason",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "coverage.factIds",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "coverage.blockingFactIds",
       "decision": "PUBLISH",
-      "emitted": 320,
+      "emitted": 319,
       "withheld": 0
     },
     {
       "key": "interaction.interactionId",
       "decision": "PUBLISH",
-      "emitted": 20,
+      "emitted": 19,
       "withheld": 0
     },
     {
       "key": "interaction.recordIds",
       "decision": "PUBLISH",
-      "emitted": 20,
+      "emitted": 19,
       "withheld": 0
     },
     {
       "key": "interaction.factIds",
       "decision": "PUBLISH",
-      "emitted": 20,
+      "emitted": 19,
       "withheld": 0
     },
     {
       "key": "interaction.conditions",
       "decision": "PUBLISH",
-      "emitted": 20,
+      "emitted": 19,
       "withheld": 0
     },
     {
       "key": "interaction.verdict",
       "decision": "PUBLISH",
-      "emitted": 20,
+      "emitted": 19,
       "withheld": 0
     },
     {
@@ -835,7 +835,7 @@
     },
     {
       "sourceId": "src-bav99-215-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -979,7 +979,7 @@
     },
     {
       "sourceId": "src-cc0603krx7r9bb104-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1135,43 +1135,25 @@
     },
     {
       "sourceId": "src-opa4197ipwr-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
-      "sourceId": "src-ptv09a-4025f-b103-ds",
-      "url": "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf",
+      "sourceId": "src-ptl30-10r0-103b2-ds",
+      "url": "https://www.bourns.com/docs/Product-Datasheets/PTL.pdf",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
-      "sourceId": "src-ptv09a-4025f-b103-jlcpcb",
-      "url": "https://jlcpcb.com/partdetail/C7262626",
+      "sourceId": "src-ptl30-10r0-103b2-jlcpcb",
+      "url": "https://jlcpcb.com/partdetail/C17590043",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
-      "sourceId": "src-ptv09a-4025f-b103-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-ptv09a-4025f-b104-ds",
-      "url": "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-ptv09a-4025f-b104-jlcpcb",
-      "url": "https://jlcpcb.com/partdetail/C5830005",
-      "decision": "ALLOW",
-      "reason": "ABSOLUTE_HTTP_URL"
-    },
-    {
-      "sourceId": "src-ptv09a-4025f-b104-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/e3e5c58e90f374bdd3f6760d6d9c25607dec91ff/hardware/shared/gen/spec.py",
+      "sourceId": "src-ptl30-10r0-103b2-project",
+      "url": "https://github.com/Takazudo//blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1189,7 +1171,7 @@
     },
     {
       "sourceId": "src-rc0603fr-07100kl-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1207,7 +1189,7 @@
     },
     {
       "sourceId": "src-rc0603fr-0710kl-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1225,7 +1207,7 @@
     },
     {
       "sourceId": "src-rc0603fr-0715kl-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1262,6 +1244,24 @@
     {
       "sourceId": "src-rc0603fr-071r2l-project",
       "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
+      "sourceId": "src-rc0603fr-072k2l-ds",
+      "url": "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
+      "sourceId": "src-rc0603fr-072k2l-jlcpcb",
+      "url": "https://jlcpcb.com/partdetail/C114662",
+      "decision": "ALLOW",
+      "reason": "ABSOLUTE_HTTP_URL"
+    },
+    {
+      "sourceId": "src-rc0603fr-072k2l-project",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1441,7 +1441,7 @@
     },
     {
       "sourceId": "src-ref5050aidgkr-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/64c2f27855a27b251b13cec60bd143de1c4701bc/hardware/shared/gen/spec.py",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1662,14 +1662,14 @@
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
-      "sourceId": "src-rv09af-40-25k-b100k-ds",
+      "sourceId": "src-rv09af-40-25k-b100k-0c85-ds",
       "url": "https://www.thonk.co.uk/wp-content/uploads/2026/05/Alpha-Thonk-SP26010054-RV09AF-40-25K-B100K-0C85.pdf",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
     {
-      "sourceId": "src-rv09af-40-25k-b100k-project",
-      "url": "https://github.com/Takazudo/tzdm-vcf/blob/e3e5c58e90f374bdd3f6760d6d9c25607dec91ff/hardware/shared/gen/spec.py",
+      "sourceId": "src-rv09af-40-25k-b100k-0c85-project",
+      "url": "https://github.com/Takazudo/tzdm-vcf/blob/3a7622f9152c118c9b2005b52986415d7411186e/hardware/shared/gen/spec.py",
       "decision": "ALLOW",
       "reason": "ABSOLUTE_HTTP_URL"
     },
@@ -1760,10 +1760,10 @@
   ],
   "counts": {
     "generatedPages": 55,
-    "publishedCoverageDomains": 320,
-    "publishedFacts": 627,
+    "publishedCoverageDomains": 319,
+    "publishedFacts": 633,
     "publishedIntegrationRules": 0,
-    "publishedInteractions": 20,
+    "publishedInteractions": 19,
     "publishedPinMaps": 51,
     "publishedRecords": 51,
     "publishedSources": 156

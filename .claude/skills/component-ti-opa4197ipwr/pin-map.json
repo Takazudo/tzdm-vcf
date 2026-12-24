@@ -12,98 +12,98 @@
           "name": "OUT A",
           "footprint_pad": "1",
           "function": "OUT A (TI PW pin 1)",
-          "net": "U3: HP, U4: INN, U5: CVDF"
+          "net": "U3: HP, U4: INN, U5: CVDF, U8: FREQ_L"
         },
         {
           "symbol_pin": "2",
           "name": "-IN A",
           "footprint_pad": "2",
           "function": "-IN A (TI PW pin 2)",
-          "net": "U3: SH, U4: INN_FB, U5: CVDF_FB"
+          "net": "U3: SH, U4: INN_FB, U5: CVDF_FB, U8: FREQ_E"
         },
         {
           "symbol_pin": "3",
           "name": "+IN A",
           "footprint_pad": "3",
           "function": "+IN A (TI PW pin 3)",
-          "net": "U3: PH, U4: GND, U5: CVDF_P"
+          "net": "U3: PH, U4: GND, U5: CVDF_P, U8: FREQ_M"
         },
         {
           "symbol_pin": "4",
           "name": "V+",
           "footprint_pad": "4",
           "function": "V+ (TI PW pin 4)",
-          "net": "U3/U4/U5: VCC"
+          "net": "U3/U4/U5/U8: VCC"
         },
         {
           "symbol_pin": "5",
           "name": "+IN B",
           "footprint_pad": "5",
           "function": "+IN B (TI PW pin 5)",
-          "net": "U3/U4: GND, U5: CVDR_P"
+          "net": "U3/U4: GND, U5: CVDR_P, U8: RES_M"
         },
         {
           "symbol_pin": "6",
           "name": "-IN B",
           "footprint_pad": "6",
           "function": "-IN B (TI PW pin 6)",
-          "net": "U3: MBP, U4: MOUT, U5: CVDR_FB"
+          "net": "U3: MBP, U4: MOUT, U5: CVDR_FB, U8: RES_E"
         },
         {
           "symbol_pin": "7",
           "name": "OUT B",
           "footprint_pad": "7",
           "function": "OUT B (TI PW pin 7)",
-          "net": "U3: BP, U4: DRIVE, U5: CVDR"
+          "net": "U3: BP, U4: DRIVE, U5: CVDR, U8: RES_L"
         },
         {
           "symbol_pin": "8",
           "name": "OUT C",
           "footprint_pad": "8",
           "function": "OUT C (TI PW pin 8)",
-          "net": "U3: LP, U4: SERVOG, U5: SERVOR"
+          "net": "U3: LP, U4: SERVOG, U5: SERVOR, U8: GAIN_L"
         },
         {
           "symbol_pin": "9",
           "name": "-IN C",
           "footprint_pad": "9",
           "function": "-IN C (TI PW pin 9)",
-          "net": "U3: MLP, U4: SG, U5: SR"
+          "net": "U3: MLP, U4: SG, U5: SR, U8: GAIN_E"
         },
         {
           "symbol_pin": "10",
           "name": "+IN C",
           "footprint_pad": "10",
           "function": "+IN C (TI PW pin 10)",
-          "net": "U3/U4/U5: GND"
+          "net": "U3/U4/U5: GND, U8: GAIN_M"
         },
         {
           "symbol_pin": "11",
           "name": "V-",
           "footprint_pad": "11",
           "function": "V- (TI PW pin 11)",
-          "net": "U3/U4/U5: VEE"
+          "net": "U3/U4/U5/U8: VEE"
         },
         {
           "symbol_pin": "12",
           "name": "+IN D",
           "footprint_pad": "12",
           "function": "+IN D (TI PW pin 12)",
-          "net": "U3/U5: GND, U4: CVDG_P"
+          "net": "U3/U5: GND, U4: CVDG_P, U8: VCF"
         },
         {
           "symbol_pin": "13",
           "name": "-IN D",
           "footprint_pad": "13",
           "function": "-IN D (TI PW pin 13)",
-          "net": "U3: SD, U4: CVDG_FB, U5: N5V_FB"
+          "net": "U3: SD, U4: CVDG_FB, U5: N5V_FB, U8: VCF_B"
         },
         {
           "symbol_pin": "14",
           "name": "OUT D",
           "footprint_pad": "14",
           "function": "OUT D (TI PW pin 14)",
-          "net": "U3: D, U4: CVDG, U5: -5V"
+          "net": "U3: D, U4: CVDG, U5: -5V, U8: VCF_B"
         }
       ],
       "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"

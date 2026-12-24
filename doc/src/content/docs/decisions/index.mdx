@@ -9,10 +9,10 @@ sidebar_position: 1
 | Decision | Reason |
 | --- | --- |
 | GAIN acts on the dry OUT only | Owner's decision |
-| A depth knob from −1 to +1 for every CV | Same behaviour as the other tzdm modules |
+| A CV depth pot from −1 to +1 for every CV | Same behaviour as the other tzdm modules |
 | LP, BP and HP at the same time | The circuit makes all three anyway, and no switch is needed |
 | No separate 1 V/oct jack | FREQ CV at full depth is 1 V per octave. The panel stays at 8HP |
-| No fine tuning knob | An oscillator can be tuned at its own knob. The filter is approximate as an oscillator |
+| No fine tuning | An oscillator can be tuned at its own knob. The filter is approximate as an oscillator |
 | DC-coupled from input to outputs | It also filters slow control voltages |
 
 ## Circuit
@@ -33,7 +33,7 @@ sidebar_position: 1
 | Integrator capacitors | 220 pF with 1.2 kΩ | 180 pF with 1.5 kΩ, and 22 pF directly | The op amp loop had only 36 degrees of phase margin |
 | Capacitor at the HP sum | none | 4.7 pF | 38 degrees of phase margin before |
 | Output resistors | 1 kΩ, 0.5 W | 1.5 kΩ, 0.5 W | 1 kΩ would carry 0.55 W if a jack meets a 12 V rail |
-| RES control resistors and dead zone | 46.4 kΩ, 3.32 MΩ | 41.2 kΩ, 499 kΩ | A 10 kΩ pot may keep 500 Ω at its end, and RES at zero must stay at Q 0.5 |
+| RES control resistors and dead zone | 46.4 kΩ, 3.32 MΩ | 41.2 kΩ, 499 kΩ | The first pot, 10 kΩ, could keep 500 Ω at its end, and RES at zero must stay at Q 0.5 |
 | Resistor in series with the nickel resistor | 301 Ω | 300 Ω 0.1 % | 301 Ω was not in stock with 0.1 % |
 | Resistors of the FREQ control and the filter core | 1 % | 0.1 % | They move the cutoff and the resonance |
 
@@ -41,16 +41,20 @@ sidebar_position: 1
 
 | Decision | Reason |
 | --- | --- |
-| 3U, 8HP, one board | Three rows of one jack and two pots, and five jacks below. At 6HP the knobs would be only about 2 mm apart |
+| 3U, 8HP, one board | Three sliders side by side, with their CV depth pots and jacks below them. At 6HP three small pots do not fit side by side |
+| Bourns 30 mm sliders with a lamp in the lever for FREQ, RES and GAIN | Owner's choice of 24 December 2026. All three run from nothing to full, so a slider suits them, and the lamps work as small meters |
+| CV depth stays a turning pot, with a click in the middle | Owner's rule of 24 December 2026: a control with its zero in the middle gets a centre click and never a slider |
+| Lamps driven by op amps | A lamp on a resistor alone would stay dark over the lower part of the range |
+| 2.5 mm without small parts round the pads of the sliders | JLCPCB advises it for wave soldering, so the board stays ready for it |
 | Small pots without knobs for CV depth | Owner's decision of 24 December 2026: they are set now and then |
-| Two layers | The board routes completely, and ground copper covers 81 % of the front and 55 % of the rear. Tracking and resonance keep their limits with the tracks. Four layers were the fallback |
+| Two layers | The board routes completely, and ground copper covers 80 % of the front and 53 % of the rear. Tracking and resonance keep their limits with the tracks. Four layers were the fallback |
 | Shrouded power header | The board has room, and a shroud stops a shifted cable |
-| Jacks left, knobs right | Hanging cables stay off the knobs |
+| Sliders on top, jacks below | Hanging cables stay off the sliders and pots |
 | 2164 chips soldered by hand | Neither version was in JLCPCB stock |
 | Jack pad drills carried over unchanged | They wait for one jack measurement that applies to all tzdm modules |
 | Black anodised aluminium panel with white print | Owner's decision of 24 December 2026 for all modules: [panel style guide](https://tzdm.zudolab.dev/docs/architecture/panels/). It replaces the plain mechanical panel |
 | Wide screw slots, 10.28 × 3.2 mm | Owner's decision of 24 December 2026, from the zudo-blanks panels: [common rule](https://tzdm.zudolab.dev/docs/architecture/panels/) |
-| Slots for the pot lugs 10.6 mm apart over their **outer** edges | So the Bourns and Alpha drawings show it. The first board had them too far apart, and the pots would not have fitted |
+| Slots for the pot lugs 10.6 mm apart over their **outer** edges | So the Alpha drawing shows it. The first board had them too far apart, and the pots would not have fitted |
 
 ## What changed from the original draft
 
@@ -62,5 +66,5 @@ The function comes from the filter in [zudo-osc-hole-field](https://github.com/T
 | Signals reduced to 1/501 before each cell, so more noise | Signals at full level |
 | Several trimmers for offset, resonance and cutoff | One trimmer, SCALE |
 | No temperature compensation of the cutoff slope | A nickel resistor beside the chip |
-| Level lamps at the jacks and protection switches at the inputs | No lamps; the input resistors limit the current |
+| Level lamps at the jacks and protection switches at the inputs | Lamps in the sliders only; the input resistors limit the current |
 | Three filters inside one large instrument | One separate module |

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "component-alpha-rv09af-40-25k-b100k-0c85",
+  "records": [
+    {
+      "record_id": "rec-rv09af-40-25k-b100k-0c85",
+      "line_id": "line-rv09af-40-25k-b100k-0c85",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RV09AF-40-25K-B100K-0C85",
+      "manufacturer": "Alpha",
+      "lcsc": "",
+      "package": "9 mm potentiometer, rear mount, 25 mm knurled shaft with a white line, centre click (THT)",
+      "source_ids": [
+        "src-rv09af-40-25k-b100k-0c85-ds",
+        "src-rv09af-40-25k-b100k-0c85-project"
+      ],
+      "fact_ids": [
+        "fact-rv09af-40-25k-b100k-0c85-manufacturer",
+        "fact-rv09af-40-25k-b100k-0c85-orderable-identity",
+        "fact-rv09af-40-25k-b100k-0c85-ratings",
+        "fact-rv09af-40-25k-b100k-0c85-end-resistance",
+        "fact-rv09af-40-25k-b100k-0c85-soldering",
+        "fact-rv09af-40-25k-b100k-0c85-pinout-rotation",
+        "fact-rv09af-40-25k-b100k-0c85-shaft",
+        "fact-rv09af-40-25k-b100k-0c85-pcb-layout",
+        "fact-rv09af-40-25k-b100k-0c85-application",
+        "fact-rv09af-40-25k-b100k-0c85-procurement",
+        "fact-rv09af-40-25k-b100k-0c85-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "exact orderable identity",
+        "electrical limits",
+        "pinout",
+        "package and land",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

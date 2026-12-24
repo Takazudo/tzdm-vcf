@@ -364,6 +364,32 @@
       "negative": [
         "check unrelated part ZZ9999 pinout"
       ]
+    },
+    {
+      "route_id": "route-rc0603fr-072k2l",
+      "record_id": "rec-rc0603fr-072k2l",
+      "aliases": {
+        "mpn": [
+          "RC0603FR-072K2L"
+        ],
+        "lcsc": [
+          "C114662"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "2.2 k 1 % resistor"
+        ]
+      },
+      "positive": [
+        "check RC0603FR-072K2L pinout",
+        "review the 2.2 k 1 % resistor RC0603FR-072K2L",
+        "audit C114662"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "central": "https://github.com/Takazudo/tzdm-central",
-  "commit": "b5b30ad3ddd6f46ce2354e2600d0055edae367d5",
+  "commit": "0647ddafbf968730a0eb14c9eef377534fe022c3",
   "parts": [
     {
       "manufacturer": "Alpha",
-      "mpn": "RV09AF-40-25K-B100K",
-      "record": "rec-rv09af-40-25k-b100k",
+      "mpn": "RV09AF-40-25K-B100K-0C85",
+      "record": "rec-rv09af-40-25k-b100k-0c85",
       "facts": {
         "end-resistance": {
           "digest": "422b32c443425820",
@@ -17,8 +17,8 @@
           "conditions": "Taiwan Alpha Electronic Co., Ltd."
         },
         "orderable-identity": {
-          "digest": "551d05aa84f9ef7c",
-          "conditions": "The shop sells the plain part as RV09AF-40-25K-B100K. Its sheet for this value is the one with a centre click; drawing SLH-214-101 names both suffixes. A name with another length (15, 17.5, 20) is another part."
+          "digest": "05f3506aa09e6cc0",
+          "conditions": "The shop sells it as centre detent B100K and links this sheet. A name with another length (15, 17.5, 20) is another part."
         },
         "pcb-layout": {
           "digest": "a213770aad7adca6",
@@ -29,8 +29,8 @@
           "conditions": "Drawing shows the shaft in the full counter-clockwise position."
         },
         "ratings": {
-          "digest": "a1aba0097a55bfb9",
-          "conditions": "Linear taper B: 40 to 60 % at 140 degrees. The sheet prints the unit of the stop strength as kgf. Push and pull for 3 seconds."
+          "digest": "5406302e48e8f280",
+          "conditions": "Linear taper B: 40 to 60 % at 140 degrees. The sheet prints the unit of the stop strength as kgf. Push and pull for 3 seconds. The click is at the mechanical middle, where the wiper may stand at 40 to 60 % of the resistance."
         },
         "shaft": {
           "digest": "05b47124ce1eafd8",
@@ -38,22 +38,38 @@
         },
         "soldering": {
           "digest": "04eaf62377d1a1e5",
-          "conditions": "No reflow. Solder once only, and no solder on the upper side of the board."
+          "conditions": "No reflow. Solder once only, and no solder on the upper side of the board. Turn the shaft to the click before soldering."
         }
       },
       "not_copied": []
     },
     {
       "manufacturer": "Bourns",
-      "mpn": "PTV09A-4025F-B103",
-      "record": "rec-ptv09a-4025f-b103",
+      "mpn": "PTL30-10R0-103B2",
+      "record": "rec-ptl30-10r0-103b2",
       "facts": {
+        "assembly": {
+          "digest": "fc71b8c3ad398b06",
+          "conditions": "JLCPCB has not confirmed that it accepts this part on a real board. The slider stands on the front and the small parts on the rear, so a board needs the double-sided Standard service."
+        },
+        "body": {
+          "digest": "128ab4a7b3c4c894",
+          "conditions": "30 mm travel, 10 mm lever."
+        },
         "end-resistance": {
-          "digest": "653629c4fe802f18",
-          "conditions": "Residual resistance at either end stop, as printed."
+          "digest": "3e6347ad79c60df6",
+          "conditions": "30 mm travel."
+        },
+        "lamp": {
+          "digest": "c84613a1a0edc317",
+          "conditions": "IF = 20 mA. The sheet gives no value at 1 mA, where the modules run the lamp."
+        },
+        "lamp-pins": {
+          "digest": "04b468a6ce200528",
+          "conditions": "The polarity is an assumption. Measure it on a real part before any board is ordered: a wrong reading keeps the lamps dark."
         },
         "lcsc-identity": {
-          "digest": "638b7f79b1486b8a",
+          "digest": "ba4b9f4540e8d8b1",
           "conditions": ""
         },
         "manufacturer": {
@@ -61,73 +77,27 @@
           "conditions": "Manufacturer."
         },
         "orderable-identity": {
-          "digest": "f0f5d158d01d48e8",
+          "digest": "a075af19c0980acb",
           "conditions": "Decoded from the How To Order key."
         },
         "pcb-layout": {
-          "digest": "8470d1c2ec2bc972",
-          "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
+          "digest": "55ecec27eb5f5fca",
+          "conditions": "30 mm travel. The drawing is read as seen from the lever side, because its mark 1 stands on the same side as in the top view."
         },
-        "pinout-rotation": {
-          "digest": "aa03143089287978",
-          "conditions": "Same schematic and taper chart as PTV09A-4020F."
+        "pinout": {
+          "digest": "6ba72de665c8486d",
+          "conditions": "Read from the marks of the mounting hole drawing and from the end marked 1 in the top view."
         },
         "ratings": {
-          "digest": "f1542e495d23ba2a",
-          "conditions": "Linear taper."
+          "digest": "202371168447b71b",
+          "conditions": "Linear taper, 30 mm travel."
         },
-        "shaft": {
-          "digest": "9895735dea349d3f",
-          "conditions": "F-type shaft; L from the rear seating datum."
+        "washing": {
+          "digest": "e6f42bdc28dd75d6",
+          "conditions": "Fit the slider after the board has been cleaned."
         }
       },
       "not_copied": []
-    },
-    {
-      "manufacturer": "Bourns",
-      "mpn": "PTV09A-4025F-B104",
-      "record": "rec-ptv09a-4025f-b104",
-      "facts": {
-        "end-resistance": {
-          "digest": "653629c4fe802f18",
-          "conditions": "Residual resistance at either end stop, as printed. For 100 k the 1 % is the larger figure; the depth then reaches 98 % of the CV."
-        },
-        "lcsc-identity": {
-          "digest": "976013b0174a22b3",
-          "conditions": ""
-        },
-        "manufacturer": {
-          "digest": "ae0fff0f0b8a24c5",
-          "conditions": "Manufacturer."
-        },
-        "orderable-identity": {
-          "digest": "d1cf897b83005017",
-          "conditions": "Decoded from the How To Order key."
-        },
-        "pcb-layout": {
-          "digest": "8470d1c2ec2bc972",
-          "conditions": "Rear-mount layout shared by all PTV09A-4 shaft lengths."
-        },
-        "pinout-rotation": {
-          "digest": "aa03143089287978",
-          "conditions": "Linear taper chart and schematic of the series data sheet."
-        },
-        "ratings": {
-          "digest": "f1542e495d23ba2a",
-          "conditions": "Linear taper."
-        },
-        "residual": {
-          "digest": "33c994d0543f875a",
-          "conditions": "Residual resistance at both ends. The gain gate includes it."
-        },
-        "shaft": {
-          "digest": "9895735dea349d3f",
-          "conditions": "F-type shaft; L from the rear seating datum."
-        }
-      },
-      "not_copied": [
-        "end-resistance"
-      ]
     },
     {
       "manufacturer": "Bourns",
@@ -1281,6 +1251,54 @@
         "tcr": {
           "digest": "7e65df246537782f",
           "conditions": "1% grade, 1 Ohm <= R <= 10 Ohm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-072K2L",
+      "record": "rec-rc0603fr-072k2l",
+      "facts": {
+        "code": {
+          "digest": "06376593e6259ef9",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "7213a1e8c083d9fc",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-072K2L"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "3628154b9466a7c5",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "3ded24a76aa2e5c2",
+          "conditions": "nominal resistance from value code 2K2"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
         },
         "tolerance": {
           "digest": "2b8cbdef3b73aed8",
