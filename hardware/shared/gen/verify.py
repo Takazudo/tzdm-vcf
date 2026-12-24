@@ -44,10 +44,11 @@ PINS = {
     'diode': {'1': 'k', '2': 'a'},                                                                                         # SOD-123 footprint: pad 1 is the cathode band
     'schottky': {'1': 'k', '2': 'a'},                                                                                      # D_SMA footprint: pad 1 is the cathode band
     'trim': {'1': 'ccw', '2': 'wiper', '3': 'cw'},                                                                         # TC33X drawing
-    'pot': {'1': 'ccw', '2': 'wiper', '3': 'cw', '4': 'tab', '5': 'tab'},                                                  # PTV09A and RV09AF drawings
+    'pot': {'1': 'ccw', '2': 'wiper', '3': 'cw', '4': 'tab', '5': 'tab'},                                                  # RV09AF drawing
+    'slider': {'1': 'low', '2': 'wiper', '3': 'high', 'L': 'lamp-a', 'E': 'lamp-k', 'B': 'free'},                          # PTL drawing; the polarity of L and E is a hold
     'jack': {'T': 'tip', 'TN': 'switch', 'S': 'sleeve'},
 }
-PINS |= dict.fromkeys(('pot10k', 'pot100k', 'small100k'), PINS.pop('pot'))
+PINS['small100k'] = PINS.pop('pot')
 SECTIONS = '1234'
 
 
@@ -145,12 +146,12 @@ def _power(t: Trace) -> None:
         middle = t.pin(t.owner(raw, f'schottky.{first}', label)[0] or header, second)
         t.holds(middle, f'schottky.{second} fuse', label)
         t.need(t.across(middle, 'fuse', label) == supply, f'{label}: the fuse does not feed {supply}')
-        for kind, want in (('100n', 6), ('10u', bulk)):
+        for kind, want in (('100n', 7), ('10u', bulk)):
             near = sum(1 for r in {r for r, _ in t.nets.get(supply, ())} if t.kinds[r] == kind and {t.at.get((r, p)) for p in '12'} == {supply, gnd})
             t.need(near == want, f'{supply} has {near} capacitors {kind} to GND, needs {want}')
-    chips = lambda pin: f'3*opamp.{pin} 2*vca.{pin} dual.{pin}'
-    t.holds(vcc, f'fuse 2*10u 6*100n {chips("v+")} reference.in', 'VCC')
-    t.holds(vee, f'fuse 10u 6*100n {chips("v-")} schottky.a', 'VEE')            # the last one is the clamp for a missing -12 V
+    chips = lambda pin: f'4*opamp.{pin} 2*vca.{pin} dual.{pin}'
+    t.holds(vcc, f'fuse 2*10u 7*100n {chips("v+")} reference.in', 'VCC')
+    t.holds(vee, f'fuse 10u 7*100n {chips("v-")} schottky.a', 'VEE')            # the last one is the clamp for a missing -12 V
     clamp, _ = t.owner(vee, 'schottky.a', 'VEE clamp')
     t.need(clamp and t.pin(clamp, 'k') == gnd, 'VEE clamp: its cathode is not on GND')
     ref, _ = t.owner(p5, 'reference.out', '5 V reference')
@@ -162,8 +163,8 @@ def _power(t: Trace) -> None:
     series = t.across(p5, '1.2R', '5 V reference, output capacitor')
     t.holds(series, '1.2R 10u', '5 V reference, output capacitor')
     t.between(series, gnd, '10u', '5 V reference, output capacitor')
-    t.holds(p5, 'reference.out 1.2R 2*pot10k.cw pot100k.cw 51k 5.6k 10k', '+5 V loads')
-    t.holds(n5, 'opamp.out 3*51k 3.32M 499k 22p 33k 10k', '-5 V loads')
+    t.holds(p5, 'reference.out 1.2R 3*slider.high 51k 5.6k 10k 15k', '+5 V loads')
+    t.holds(n5, 'opamp.out 3*51k 1.5M 499k 22p 33k 10k', '-5 V loads')
     node = t.across(p5, '51k', '-5 V reference')
     t.holds(node, '2*51k 22p opamp.in-', '-5 V reference')
     t.need(t.amp(node, '-', '-5 V reference') == (n5, gnd), '-5 V reference: not an inverter of +5 V')
@@ -249,7 +250,7 @@ def _integrator(t: Trace, name: str, source: str | None, control: str | None) ->
 
 def _frequency(t: Trace, wiper: str, depth: str | None) -> str | None:
     """The FREQ control. Returns the control voltage of the integrators."""
-    t.holds(wiper, 'pot10k.wiper 34k', 'FREQ')
+    t.holds(wiper, 'slider.wiper 34k', 'FREQ')
     node = t.across(wiper, '34k', 'FREQ sum')
     t.holds(node, '34k 33k trim.cw 300R 100p dual.in-', 'FREQ sum')
     t.between(node, spec.N5V, '33k', 'FREQ sum, lowest cutoff')
@@ -276,7 +277,7 @@ def _frequency(t: Trace, wiper: str, depth: str | None) -> str | None:
     t.need(t.across(sense, '9.09k', 'FREQ amplifier feedback') == control, 'FREQ amplifier feedback: not taken from the control voltage')
     t.between(sense, spec.GND, '1k', 'FREQ amplifier feedback')
     t.between(sense, drive, '22p', 'FREQ amplifier')
-    t.holds(control, '470R 9.09k 2*vca.vc', 'FREQ control voltage')
+    t.holds(control, '470R 9.09k 2*vca.vc opamp.in+', 'FREQ control voltage')
     return control
 
 
@@ -342,6 +343,27 @@ def _output(t: Trace, node: str | None, out: str) -> None:
     t.between(node, out, '50k', 'output feedback, from the jack side')
 
 
+def _lamps(t: Trace, pot: dict, depth: dict, control: str | None) -> None:
+    """The slider's lamp in the feedback of an amplifier, its current set by 2.2k, one diode the other way round."""
+    copy, _ = t.amp(control, '+', 'FREQ lamp, follower')
+    t.holds(copy, 'opamp.out opamp.in- 2.2k', 'FREQ lamp, follower')
+    level = t.across(spec.P5V, '15k', 'FREQ lamp, 2 V')
+    t.holds(level, '15k 10k opamp.in+', 'FREQ lamp, 2 V')
+    t.between(level, spec.GND, '10k', 'FREQ lamp, 2 V')
+    lamps = {'FREQ': (level, copy)}
+    for name in ('RES', 'GAIN'):
+        half = t.across(pot[name]['wiper'], '100k', f'{name} lamp')
+        t.holds(half, '2*100k opamp.in+', f'{name} lamp'), t.between(half, depth[name], '100k', f'{name} lamp, CV')
+        lamps[name] = half, spec.GND
+    for name, (source, foot) in lamps.items():
+        label, low, high = f'{name} lamp', pot[name]['lamp-k'], pot[name]['lamp-a']
+        t.holds(low, 'slider.lamp-k opamp.in- 2.2k diodes.a', label), t.between(low, foot, '2.2k', label)
+        t.holds(high, 'slider.lamp-a opamp.out diodes.mid', label)
+        t.need(t.amp(low, '-', label) == (high, source), f'{label}: its amplifier does not follow the right voltage')
+        back, _ = t.owner(high, 'diodes.mid', label)
+        t.need(back and t.at.get((back, '1')) == low and t.loose((back, '2')), f'{label}: the diode does not run against the lamp')
+
+
 def check_nets(board: str, nets: dict[str, set], kinds: dict[str, str] | None = None) -> list[str]:
     """Findings of the circuit rules on {net name: {(ref, pin)}}, from a schematic or from board pads."""
     kinds = kinds or {ref: KINDS[p['MPN']] for ref, p in spec.placed(board).items()}
@@ -359,21 +381,25 @@ def check_nets(board: str, nets: dict[str, set], kinds: dict[str, str] | None = 
             t.need(t.at.get((ref, 'TN')) == gnd, f'{name} jack: switch contact is on {t.at.get((ref, "TN"))}, not GND')
     pot = {}
     for ref, (name, *_) in spec.POTS.items():
-        pot[name] = {n: t.pin(ref, n) for n in ('ccw', 'wiper', 'cw')}
-        t.need(all(t.at.get((ref, p)) == gnd for p in '45'), f'{name} pot: a mounting tab is not on GND')
-        if 'depth' not in name:
-            t.need((pot[name]['ccw'], pot[name]['cw']) == (gnd, spec.P5V), f'{name} pot: clockwise is not +5 V')
+        if kinds.get(ref) == 'slider':
+            pot[name] = {n: t.pin(ref, n) for n in ('low', 'wiper', 'high', 'lamp-a', 'lamp-k')}
+            t.need(t.loose((ref, 'B')), f'{name} slider: pin B is connected')
+            t.need((pot[name]['low'], pot[name]['high']) == (gnd, spec.P5V), f'{name} slider: up is not +5 V')
+        else:
+            pot[name] = {n: t.pin(ref, n) for n in ('ccw', 'wiper', 'cw')}
+            t.need(all(t.at.get((ref, p)) == gnd for p in '45'), f'{name} pot: a mounting tab is not on GND')
 
-    depth = {n: _depth(t, f'{n} CV', tip[f'{n} CV'], pot[f'{n} CV depth'], {'FREQ': '63.4k', 'RES': '41.2k', 'GAIN': '46.4k'}[n]) for n in ('FREQ', 'RES', 'GAIN')}
+    depth = {n: _depth(t, f'{n} CV', tip[f'{n} CV'], pot[f'{n} CV depth'], {'FREQ': '63.4k', 'RES': '41.2k 100k', 'GAIN': '46.4k 100k'}[n]) for n in ('FREQ', 'RES', 'GAIN')}
     control = _frequency(t, pot['FREQ']['wiper'], depth['FREQ'])
-    t.holds(pot['RES']['wiper'], 'pot10k.wiper 41.2k 5.6k', 'RES')
-    t.between(pot['RES']['wiper'], spec.P5V, '5.6k', 'RES knob law')
-    t.holds(pot['GAIN']['wiper'], 'pot100k.wiper 46.4k', 'GAIN')
+    t.holds(pot['RES']['wiper'], 'slider.wiper 41.2k 5.6k 100k', 'RES')
+    t.between(pot['RES']['wiper'], spec.P5V, '5.6k', 'RES law')
+    t.holds(pot['GAIN']['wiper'], 'slider.wiper 46.4k 100k', 'GAIN')
     resonance = _amplifier(t, 'RES', pot['RES']['wiper'], depth['RES'], '41.2k', '499k')
-    gain = _amplifier(t, 'GAIN', pot['GAIN']['wiper'], depth['GAIN'], '46.4k', '3.32M')
+    gain = _amplifier(t, 'GAIN', pot['GAIN']['wiper'], depth['GAIN'], '46.4k', '1.5M')
     integrators, inn = _filter(t, tip, control, resonance)
     t.need(gain[1] == inn, f'GAIN: its cell is fed from {gain[1]}, not from the inverted input')
     _output(t, gain[2], tip['OUT'])
+    _lamps(t, pot, depth, control)
 
     # Unused cells, and the pins that all cells of a chip share
     chips = [r for r, k in kinds.items() if k == 'vca']
@@ -457,7 +483,7 @@ MUTATIONS = {
     'swapped op amp supplies': (r'VCC holds', swap('U5.4', 'U5.11')),
     'swapped dual op amp supplies': (r'VCC holds', swap('U6.8', 'U6.4')),
     'swapped 2164 supplies': (r'VCC holds', swap('U2.16', 'U2.9')),
-    'a missing decoupling capacitor': (r'VEE has 5 capacitors 100n', move(('C111.2', 'GND'))),
+    'a missing decoupling capacitor': (r'VEE has 6 capacitors 100n', move(('C111.2', 'GND'))),
     'a missing bulk capacitor': (r'VCC has 1 capacitors 10u', move(('C3.1', 'GND'))),
     'swapped reference pins': (r'5 V reference|\+5 V loads', swap('U7.2', 'U7.6')),
     'a reference off ground': (r'5 V reference: its ground pin', move(('U7.4', 'VEE'))),
@@ -467,17 +493,17 @@ MUTATIONS = {
     'an extra load on -5 V': (r'-5 V loads', move(('R214.1', '-5V'))),
     'a 2164 ground pin off ground': (r'U1: the ground pin', move(('U1.8', 'VEE'))),
     'a connected MODE pin': (r'U2: MODE', move(('U2.1', 'VCC'))),
-    'a reversed FREQ pot': (r'FREQ pot: clockwise', swap('RV1.1', 'RV1.3')),
-    'a reversed RES pot': (r'RES pot: clockwise', swap('RV2.1', 'RV2.3')),
-    'a reversed GAIN pot': (r'GAIN pot: clockwise', swap('RV3.1', 'RV3.3')),
+    'a reversed FREQ slider': (r'FREQ slider: up', swap('RV1.1', 'RV1.3')),
+    'a reversed RES slider': (r'RES slider: up', swap('RV2.1', 'RV2.3')),
+    'a reversed GAIN slider': (r'GAIN slider: up', swap('RV3.1', 'RV3.3')),
     'a reversed FREQ CV depth pot': (r'FREQ CV depth pot: clockwise', swap('RV4.1', 'RV4.3')),
     'a reversed RES CV depth pot': (r'RES CV depth pot: clockwise', swap('RV5.1', 'RV5.3')),
     'a reversed GAIN CV depth pot': (r'GAIN CV depth pot: clockwise', swap('RV6.1', 'RV6.3')),
     'a wiper swapped with an end': (r'GAIN', swap('RV3.2', 'RV3.3')),
-    'a mounting tab off ground': (r'RES pot: a mounting tab', move(('RV2.4', 'VCC'))),
+    'a mounting tab off ground': (r'RES CV depth pot: a mounting tab', move(('RV5.4', 'VCC'))),
     'the CV jacks of two rows swapped': (r'CV depth pot|FREQ CV:', swap('J2.T', 'J3.T')),
     'swapped CV depth amplifier inputs': (r'FREQ CV depth: .*opamp\.in\+', swap('U5.2', 'U5.3')),
-    'the RES knob law resistor to ground': (r'RES knob law|\+5 V loads', move(('R204.2', 'GND'))),
+    'the RES law resistor to ground': (r'RES law|\+5 V loads', move(('R204.2', 'GND'))),
     'a reversed SCALE trimmer': (r'SCALE trimmer|FREQ sum', swap('RV7.1', 'RV7.3')),
     'an open SCALE wiper': (r'SCALE trimmer', move(('RV7.2', 'NOWHERE'))),
     'swapped inputs of the FREQ sum': (r'FREQ sum', swap('U6.2', 'U6.3')),
@@ -523,6 +549,16 @@ MUTATIONS = {
     'an input switch contact left open': (r'IN jack: switch contact', move(('J1.TN', 'NOWHERE'))),
     'a CV switch contact on its tip': (r'GAIN CV jack: switch contact', move(('J4.TN', 'J4.T'))),
     'a connected output switch contact': (r'BP jack: switch contact', move(('J6.TN', 'GND'))),
+    'a lamp the wrong way round': (r'RES lamp', swap('RV2.L', 'RV2.E')),
+    'exchanged lamps': (r'lamp', lambda n: (swap('RV2.L', 'RV3.L')(n), swap('RV2.E', 'RV3.E')(n))),
+    'a diode in the direction of the lamp': (r'GAIN lamp', swap('D503.1', 'D503.3')),
+    'a lamp without its current resistor': (r'GAIN lamp', move(('R509.1', 'GND'))),
+    'swapped inputs of a lamp driver': (r'RES lamp', swap('U8.5', 'U8.6')),
+    'a GAIN lamp that ignores the CV': (r'GAIN lamp|GAIN CV depth', move(('R508.1', 'GND'))),
+    'the FREQ lamp current to ground': (r'FREQ lamp', move(('R503.2', 'GND'))),
+    'the FREQ lamp straight on the control voltage': (r'FREQ control voltage', move(('R503.2', 'VCF'))),
+    'a FREQ lamp follower without feedback': (r'FREQ lamp', move(('U8.13', 'GND'))),
+    'pin B of a slider on ground': (r'pin B', move(('RV3.B', 'GND'))),
     'a sleeve off ground': (r'RES CV jack: sleeve', move(('J3.S', 'J3.T'))),
 }
 

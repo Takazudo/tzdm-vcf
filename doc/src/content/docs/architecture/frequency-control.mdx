@@ -4,7 +4,7 @@ description: "Exponential control voltage for 2164 cells with temperature compen
 sidebar_position: 3
 ---
 
-This block turns the FREQ knob and FREQ CV into the control voltage of the two integrators. Other modules with 2164 cells can copy it.
+This block turns the FREQ slider and FREQ CV into the control voltage of the two integrators. Other modules with 2164 cells can copy it.
 
 **It is simulated, not built.** Real tracking is a bench result that does not exist yet.
 
@@ -14,21 +14,21 @@ The gain of a 2164 cell follows its control voltage in decibels, so equal voltag
 
 ```mermaid
 flowchart LR
-  K["FREQ knob, 34 kΩ"] --> S["Sum, about −19 mV per octave"]
+  K["FREQ slider, 34 kΩ"] --> S["Sum, about −19 mV per octave"]
   C["FREQ CV after its depth, 63.4 kΩ + SCALE"] --> S
   N["−5 V, 33 kΩ"] --> S
   S --> A["× 10.09"] --> D["Diode, 470 Ω"] --> V["VCF"] --> U["Control pins of both integrators"]
 ```
 
 - **The highest cutoff is an exact stop.** The second amplifier can push `VCF` up only, because of the diode. The control pins pull it back to 0 V, and 0 V is the highest cutoff. A CV far above the range cannot drive the filter further.
-- **−5 V sets the lowest cutoff** when the knob is at zero.
+- **−5 V sets the lowest cutoff** when the slider is at zero.
 - **SCALE** is a trimmer in series with the CV resistor. It covers cells of 29.9 to 34.1 mV per dB.
 
 ## A resistor beside the chip corrects the temperature
 
 The slope of a 2164 grows with its absolute temperature: 0.33 % per degree. Without a correction, A at 440 Hz would drift by about 22 cents per degree.
 
-The feedback of the sum is therefore a nickel resistor, Vishay TFPT0603L1001FV, 1 kΩ with +4110 ppm per degree. 300 Ω in series lowers that to about +3150 ppm. This fits a chip that is about 20 K warmer than the board. **The whole control voltage goes through this resistor**, the knob and the −5 V part too, so the correction holds at every cutoff.
+The feedback of the sum is therefore a nickel resistor, Vishay TFPT0603L1001FV, 1 kΩ with +4110 ppm per degree. 300 Ω in series lowers that to about +3150 ppm. This fits a chip that is about 20 K warmer than the board. **The whole control voltage goes through this resistor**, the slider and the −5 V part too, so the correction holds at every cutoff.
 
 Only 0.2 V stands across the resistor. At 2 V its own heat would detune it. It must stand directly beside U1.
 
@@ -38,8 +38,8 @@ Only 0.2 V stands across the resistor. At 2 V its own heat would detune it. It m
 
 | Simulated, nominal parts | Result |
 | --- | --- |
-| Range of the knob | 19.6 Hz to 17.8 kHz (SSI2164), 18.9 Hz to 17.3 kHz (V2164) |
-| The same if the pot keeps 500 Ω at each end | 27.6 Hz to 12.3 kHz. A CV still reaches the full range |
+| Range of the slider | 19.6 Hz to 17.8 kHz (SSI2164), 18.9 Hz to 17.3 kHz (V2164) |
+| The same if the slider keeps 20 Ω at each end, its limit | 19.8 Hz to 17.6 kHz |
 | Spread of the cutoff over tolerances | 0.33 octaves if everything adds up |
 | Tracking of the oscillation after SCALE is set | within 3.5 cents from 55 Hz to 14 kHz |
 | The same with cells of 250 kHz or 1 MHz instead of 500 kHz | −42 or +24 cents at 14 kHz, within 20 cents up to 7 kHz |

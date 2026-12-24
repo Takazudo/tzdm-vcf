@@ -12,11 +12,13 @@ Takazudo Modular (tzdm) filter. One input feeds a filter with three outputs at t
 
 ## Three controls, each with its own CV
 
-| Row | Jack | Knob | Knob | What it does |
-| --- | --- | --- | --- | --- |
-| 1 | FREQ CV | FREQ | FREQ CV depth | Cutoff, about 20 Hz to 17 kHz |
-| 2 | RES CV | RES | RES CV depth | Resonance, up to a self-made sine wave |
-| 3 | GAIN CV | GAIN | GAIN CV depth | Volume of OUT only |
+Each column has a slider, a small CV depth pot below it, and a CV jack.
+
+| Column | Slider | What it does |
+| --- | --- | --- |
+| Left | FREQ | Cutoff, about 20 Hz to 17 kHz |
+| Middle | RES | Resonance, up to a self-made sine wave |
+| Right | GAIN | Volume of OUT only |
 
 | Jack | Signal |
 | --- | --- |
@@ -26,7 +28,8 @@ Takazudo Modular (tzdm) filter. One input feeds a filter with three outputs at t
 | BP | Band-pass: keeps what is around the cutoff |
 | HP | High-pass: keeps what is above the cutoff |
 
-- **A depth pot**, small and without a knob, adds its CV when turned right, ignores it in the middle, and subtracts it when turned left.
+- **The lamp in a lever** shows the slider and its CV together: brighter is more.
+- **A CV depth pot**, small and without a knob, adds its CV when turned right and subtracts it when turned left. It clicks in the middle, where the CV does nothing.
 - **GAIN does not touch LP, BP and HP.** This is the owner's decision.
 - **FREQ CV at full depth is meant for 1 V per octave.** One trimmer on the rear, SCALE, sets it: see [calibration](/docs/project/calibration/). Tracking is approximate and not measured.
 
@@ -35,6 +38,6 @@ Takazudo Modular (tzdm) filter. One input feeds a filter with three outputs at t
 | Format | Eurorack 3U, 8HP, one board |
 | Filter | LP and HP fall by 12 dB per octave |
 | Coupling | DC from IN to every output |
-| Power | 10-pin shrouded header, ±12 V, at most about 40 mA per rail by calculation |
+| Power | 10-pin shrouded header, ±12 V, at most about 50 mA from +12 V and 45 mA from −12 V by calculation |
 
 [How to use it](/docs/project/how-to-use/) has patches and the first power-up. The [architecture](/docs/architecture/) explains the circuit. The [verification](/docs/verification/) page lists the results, and [next actions](/docs/project/next-actions/) what is still open.

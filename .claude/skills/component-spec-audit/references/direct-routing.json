@@ -7,16 +7,12 @@
       "negative": "unrelated supplier 999999 item 10"
     },
     {
-      "line_id": "line-ptv09a-4025f-b103",
-      "negative": "unrelated supplier 999999 item 10"
+      "line_id": "line-ptl30-10r0-103b2",
+      "negative": "unrelated supplier 999999 slider 01"
     },
     {
-      "line_id": "line-ptv09a-4025f-b104",
-      "negative": "unrelated supplier 999999 item 10"
-    },
-    {
-      "line_id": "line-rv09af-40-25k-b100k",
-      "negative": "unrelated supplier 999999 small pot 01"
+      "line_id": "line-rv09af-40-25k-b100k-0c85",
+      "negative": "unrelated supplier 999999 part 01"
     },
     {
       "line_id": "line-tc33x-2-103e",
@@ -85,6 +81,10 @@
     {
       "line_id": "line-rc0603fr-071k5l",
       "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-rc0603fr-072k2l",
+      "negative": "unrelated supplier 999999 part 01"
     },
     {
       "line_id": "line-rc0603fr-074k7l",
@@ -159,8 +159,8 @@
       "negative": "unrelated supplier 999999 item 10"
     },
     {
-      "line_id": "line-rc0603fr-073m32l",
-      "negative": "unrelated supplier 999999 item 10"
+      "line_id": "line-rc0603fr-071m5l",
+      "negative": "unrelated supplier 999999 part 01"
     },
     {
       "line_id": "line-rc1206fr-7w1k5l",

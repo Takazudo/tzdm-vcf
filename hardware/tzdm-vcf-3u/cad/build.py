@@ -44,36 +44,36 @@ def draw_board():
 
 # Names of the panel parts, the trimmer and the compensation resistor, each beside or behind its part: (text, x, y, angle)
 LABELS = [
-    ('IN', 7.22, 78.45, 0),
-    ('FREQ CV', 5.48, 17.7, 0),
-    ('RES CV', 4.1, 37.35, 0),
-    ('GAIN CV', 5.55, 57.15, 0),
-    ('LP', 7.2, 95.85, 0),
-    ('BP', 20.2, 95.4, 0),
-    ('HP', 33.12, 95.85, 0),
-    ('OUT', 32.92, 78.3, 0),
-    ('FREQ', 18.1, 17.7, 0),
-    ('RES', 18.23, 37.5, 0),
-    ('GAIN', 16, 54, 90),
-    ('FREQ CV depth', 33, 17.68, 90),
-    ('RES CV depth', 34, 40.25, 0),
-    ('GAIN CV depth', 34.3, 57.65, 90),
-    ('SCALE', 34.98, 50.7, 0),
-    ('CW +', 37.2, 47.68, 90),
-    ('PTC', 26.85, 64.1, 90),
-    ('tzdm-vcf-3u r1', 10.8, 59.35, 90),
+    ('IN', 7.08, 90.6, 0),
+    ('FREQ CV', 5.92, 75.9, 0),
+    ('RES CV', 20.9, 78, 0),
+    ('GAIN CV', 33.9, 78.9, 0),
+    ('LP', 7.05, 103.95, 0),
+    ('BP', 20.2, 103.35, 0),
+    ('HP', 33.28, 104.25, 0),
+    ('OUT', 33.22, 93, 0),
+    ('FREQ', 7, 32.85, 0),
+    ('RES', 23.18, 23.1, 0),
+    ('GAIN', 32.85, 31.7, 90),
+    ('FREQ CV depth', 7.5, 61.18, 90),
+    ('RES CV depth', 20.1, 61.15, 90),
+    ('GAIN CV depth', 33.3, 61.25, 90),
+    ('SCALE', 15.32, 65.25, 0),
+    ('CW +', 11.85, 67.18, 90),
+    ('PTC', 20.15, 83.7, 0),
+    ('tzdm-vcf-3u r1', 19.6, 54.9, 0),
 ]
 # Test points are existing pads. A short line leads from the name to its pad: (x, y, angle, line start, line end)
 TEST_POINTS = {
-    'VCC': (32.88, 107.5, 0, (31.07, 106.89), (30.79, 106.78)),
-    'VEE': (4, 26, 0, (5.42, 26.85), (5.47, 27.12)),
-    '+5V': (27.12, 94.2, 0, (28.73, 95.05), (28.77, 95.32)),
-    '-5V': (16.77, 60.7, 0, (18.65, 61.37), (18.92, 61.54)),
-    'GND': (20.02, 32.05, 0, (21.10, 32.91), (21.10, 33.16)),
-    'VCF': (25.45, 35.72, 90, (24.60, 34.92), (24.29, 34.92)),
-    'VCR': (37.08, 73.9, 0, (35.85, 73.05), (35.85, 72.73)),
-    'VCG': (1.9, 30.02, 90, (2.54, 31.82), (2.67, 32.10)),
-    'D': (22.65, 86.55, 0, (23.3, 86.75), (23.6, 86.75)),
+    'VCC': (6.08, 24.2, 0, (7.89, 24.81), (8.21, 24.93)),
+    'VEE': (9.15, 34.8, 0, (10.88, 35.33), (11.22, 35.37)),
+    '+5V': (36.98, 74.65, 0, (35.05, 75.18), (34.73, 75.22)),
+    '-5V': (36.22, 80.75, 0, (35.50, 81.61), (35.50, 81.92)),
+    'GND': (33.17, 50.1, 0, (34.78, 49.25), (34.82, 48.93)),
+    'VCF': (12.22, 84.75, 0, (10.46, 85.18), (10.13, 85.18)),
+    'VCR': (26.3, 83.62, 90, (26.52, 85.46), (26.52, 85.81)),
+    'VCG': (20.15, 29.92, 90, (19.30, 31.14), (18.96, 31.14)),
+    'D': (37.25, 85.85, 0, (37.40, 86.70), (37.40, 87.02)),
 }
 
 
@@ -87,13 +87,14 @@ def silk(board):
     for chip in ('U1', 'U2'):               # under the body: read before the chip is soldered by hand
         x, y, turn = L.PARTS[chip]
         T.text(board, f'{chip} SSI2164', x, y, angle=(turn + 90) % 180)
-    x, y = 25.7, 10.4
+    x, y = 15.22, 10.1
     T.text(board, 'PANEL', x, y + 2.1)
     T.text(board, 'TOP', x, y + 3.6)
     for wing in (-0.7, 0.7):
         T.line(board, rear, (x, y), (x + wing, y + 0.9))
     # The pin 1 ring of the header stands between RED and STRIPE.
-    T.text(board, '-12 V RED', 20.05, 109.035)
+    T.text(board, '-12 V', 13.7, 107.35)
+    T.text(board, 'RED', 17.1, 109.01)
     T.text(board, 'STRIPE', 12.05, 109.01)
     T.text(board, '+12 V', 27.85, 109.01)
 
@@ -103,8 +104,11 @@ def draw_panel():
         raise SystemExit('FAIL panel print: ' + '; '.join(faults))
     panel = T.new_board(L.PANEL_T, f'{L.VARIANT} panel', L.REVISION)
     T.outline(panel, 0, 0, L.PANEL_W, L.PANEL_H)
-    for ref, (x, y, _) in L.FRONT.items():
-        T.npth(panel, f'B{ref}', x, y, L.BORES[T.spec.placed()[ref]['footprint']], ref)
+    for part in FACE.parts:
+        if part.window:
+            A.window_on(panel, part)
+        else:
+            T.npth(panel, f'B{part.ref}', part.x, part.y, L.JACK_BORE_D if part.ref in L.JACKS else L.POT_BORE_D, part.ref)
     A.screws_on(panel, FACE)
     A.print_on(panel, FACE)
     return panel

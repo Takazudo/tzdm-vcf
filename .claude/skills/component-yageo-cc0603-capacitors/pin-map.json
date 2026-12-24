@@ -173,14 +173,14 @@
           "name": "1",
           "footprint_pad": "1",
           "function": "terminal, no polarity",
-          "net": "C110/C112/C206/C304/C406/C408: VCC, C111/C113/C207/C305/C407/C409: GND"
+          "net": "C110/C112/C206/C304/C406/C408/C501: VCC, C111/C113/C207/C305/C407/C409/C502: GND"
         },
         {
           "symbol_pin": "2",
           "name": "2",
           "footprint_pad": "2",
           "function": "terminal, no polarity",
-          "net": "C110/C112/C206/C304/C406/C408: GND, C111/C113/C207/C305/C407/C409: VEE"
+          "net": "C110/C112/C206/C304/C406/C408/C501: GND, C111/C113/C207/C305/C407/C409/C502: VEE"
         }
       ],
       "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"

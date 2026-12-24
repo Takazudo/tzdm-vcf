@@ -1,6 +1,6 @@
 # tzdm-vcf-3u
 
-Voltage-controlled filter and dry amplifier for Eurorack 3U, 8HP. J1 is IN, J2 FREQ CV, J3 RES CV, J4 GAIN CV, J5 LP, J6 BP, J7 HP and J8 OUT. RV1 to RV3 are FREQ, RES and GAIN, RV4 to RV6 their CV depth knobs. RV7 SCALE is a trimmer on the rear. The power header is shrouded. Digital work on physical hold.
+Voltage-controlled filter and dry amplifier for Eurorack 3U, 8HP. J1 is IN, J2 FREQ CV, J3 RES CV, J4 GAIN CV, J5 LP, J6 BP, J7 HP and J8 OUT. RV1 to RV3 are the FREQ, RES and GAIN sliders with a lamp in the lever, RV4 to RV6 their CV depth pots with a click in the middle. RV7 SCALE is a trimmer on the rear. The power header is shrouded. Digital work on physical hold.
 
 - `cad/layout.py` is the only source of the board and panel geometry, including every track and via. After a change, run `/usr/bin/python3 cad/build.py` (KiCad 10.0.9, trimesh), `python3 cad/width_study.py` and `/usr/bin/python3 test/stray.py` (ngspice 42, about a minute), then commit every file they write. `cad/build.py --renders DIR` also writes pictures to look at.
 - `cad/panel.py` holds the names on the panel and the signal path of its lines. Positions come from `layout.py`, the look from `hardware/shared/panel/`.

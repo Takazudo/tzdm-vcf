@@ -95,7 +95,7 @@ BO iout 0 I=-v(h)*1e-4-{ios}
 CO iout 0 5p
 .ends'''
 FUSE_R = 4.5                       # 1206L016 R1max, one hour after reflow or a trip
-END = {'10k': 0.05, '100k': 0.01}   # end resistance of a pot as a share of its value: Bourns prints 500 ohm or 1 %, whichever is more
+END = {'10k': 0.002, '100k': 0.01}  # end resistance as a share of the value: 20 ohm for the slider, 1 % for the small pot
 PTC = (0.90014, 3.87235e-3, 4.86825e-6, 1.37559e-9)     # Vishay TFPT data sheet 33017: R / R25 against degrees Celsius
 
 
@@ -165,9 +165,10 @@ JACK = {name: ref for ref, (name, _) in spec.JACKS.items()}
 HOME = {'FREQ': 0.5, 'RES': 0.0, 'GAIN': 0.0, 'FREQ CV depth': 0.5, 'RES CV depth': 0.5, 'GAIN CV depth': 0.5, 'SCALE': 0.5}
 CELL_OF = {place: name for name, place in spec.CELLS.items()}
 SHEETS = {s: {(p.ref, p.unit) for name, p in spec.parts(spec.BOARD) if name == s} for s in {name for name, _ in spec.parts(spec.BOARD)}}
+SHEETS['lamps'] |= {(ref, 1) for ref in spec.LAMPS}
 SHEETS['inverter'] = {(p.ref, p.unit) for name, p in spec.parts(spec.BOARD) if name == 'power' and 'N5V_FB' in map(spec.plain, filter(None, p.pins.values()))}
 for _key in 'FRG':              # each CV depth stage alone, into a summing node held at 0 V
-    SHEETS[f'depth{_key}'] = {(p.ref, p.unit) for _, p in spec.parts(spec.BOARD) if {spec.plain(net or '') for net in p.pins.values()} & {f'CVD{_key}', f'CVD{_key}_FB', f'CVD{_key}_P', f'DEPTH{_key}_W'}}
+    SHEETS[f'depth{_key}'] = {(p.ref, p.unit) for name, p in spec.parts(spec.BOARD) if name != 'lamps' and {spec.plain(net or '') for net in p.pins.values()} & {f'CVD{_key}', f'CVD{_key}_FB', f'CVD{_key}_P', f'DEPTH{_key}_W'}}
 FILTER = ('core', 'resonance', 'frequency')         # everything that LP, BP and HP depend on
 SECTIONS = {'OPA4197IPWR': spec.QUAD, 'OPA2197IDR': spec.DUAL}
 MIN_BUS, MAX_BUS = 11.4, 12.6
@@ -191,7 +192,7 @@ def deck(control: str, knobs=None, sources=None, bus=12.0, celsius=25.0, chip='S
         rail = bus - 0.4
         lines += [f'V_{name} {name} 0 DC {volt:g}' for name, volt in (('vcc', rail), ('vee', -rail), ('p5v', 5), *((('n5v', -5),) if 'inverter' not in sheets else ()))]
         inside = {at(ref, p) for ref, u in used for (r, p) in NETS if r == ref}
-        given = {'scale_a': 'DC 0', 'sr': 'DC 0', 'sg': 'DC 0', 'bp': 'DC 0', 'inn': 'DC 0', 'd': 'DC 0', 'vcf': 'DC 1'}
+        given = {'scale_a': 'DC 0', 'sr': 'DC 0', 'sg': 'DC 0', 'bp': 'DC 0', 'inn': 'DC 0', 'd': 'DC 0', 'vcf': 'DC 1', 'cvdr': 'DC 0', 'cvdg': 'DC 0'}
         made = {o for ref, u in used if PLACED[ref]['MPN'] in SECTIONS and u in SECTIONS[PLACED[ref]['MPN']] for o in [at(ref, SECTIONS[PLACED[ref]['MPN']][u][0])]}
         made |= {'vcf', 'scale_a'} if 'frequency' in sheets else set()
         made |= {at(ref, spec.VCA[u][2]) for ref, u in used if u in spec.VCA and PLACED[ref]['MPN'] == 'SSI2164S-TU'}
@@ -221,6 +222,8 @@ def deck(control: str, knobs=None, sources=None, bus=12.0, celsius=25.0, chip='S
             stop = max(END[p['value'].split()[0]] if end is None else end, 1e-6)
             travel = min(max(travel, stop), 1 - stop)
             lines += [f'R{ref}A {one} {two} {total * travel:g}', f'R{ref}B {two} {at(ref, "3")} {total * (1 - travel):g}']
+            if ref in spec.LAMPS and (not sheets or 'lamps' in sheets):
+                lines.append(f'D{ref} {at(ref, "L")} {at(ref, "E")} D_LAMP')
         elif ref == 'P1':
             continue
         elif kind == 'TFPT0603L1001FV':
@@ -392,7 +395,8 @@ def tone(hertz: float, cycles: int = 60, steps: int = 200, kick: float = 0.1, ou
 
 
 FAMILY = {'servog': ('gain',), 'cvdg': ('depthG',), 'drive': ('gain',), 'servor': ('resonance',), 'cvdr': ('depthR',), 'd': ('resonance',),
-          'fsum': ('frequency',), 'vcf_drv': ('frequency',), 'cvdf': ('depthF',), 'n5v': ('inverter',)}
+          'fsum': ('frequency',), 'vcf_drv': ('frequency',), 'cvdf': ('depthF',), 'n5v': ('inverter',),
+          **dict.fromkeys(('freq_l', 'res_l', 'gain_l', 'vcf_b'), ('lamps',))}
 
 
 def margin(out: str, **kw) -> float:
@@ -402,9 +406,23 @@ def margin(out: str, **kw) -> float:
     kw = {'sheets': FAMILY.get(out, ('core',))} | kw
     # The TI model misses some operating points. Another bus voltage or CV of a few tenths of a volt finds one and leaves the loop as it is.
     nudge = lambda v: {'sources': {f'{n} CV': f'DC {v}' for n in ('FREQ', 'RES', 'GAIN')}} if out.startswith('cvd') else {}
-    for shift in (0, 0.1, 0.3, -0.2, 0.5, -0.4, 1.0):
+    # Around a lamp the voltages of the simple model are the start, and the slider moves instead of the CV.
+    hint = ''
+    if kw['sheets'] == ('lamps',):
+        nets = [f'{n.lower()}_{x}' for n in ('FREQ', 'RES', 'GAIN') for x in 'lem'] + ['vcf_b']
+        volts = point(' '.join(f'v({n})' for n in nets), **{k: v for k, v in kw.items() if k != 'strays'})
+        hint = '.nodeset ' + ' '.join(f'v({n})={v:.6g}' for n, v in [*zip(nets, volts), (f'{out}_amp', volts[nets.index(out)])]) + '\n'
+    for shift, start in itertools.product((0, 0.1, 0.3, -0.2, 0.5, -0.4, 1.0), (hint, '') if hint else ('',)):
         try:
-            a, b = spice(deck(control, loop=out, exact={out}, **{'bus': 12 + shift / 2} | nudge(shift) | kw), 12)
+            moved = {'knobs': {k: v + shift / 10 for k, v in kw['knobs'].items()}} if hint and 'knobs' in kw else {}
+            text = deck(control, loop=out, exact={out}, **{'bus': 12 + shift / 2} | nudge(shift) | kw | moved)
+            if hint:            # the second operating point search of one run does not start from the hint, so each injection gets its own run
+                text = text.replace('.control', f'{start}.control', 1)
+                one, two = control.split('\nalter vinj ac=0\nalter iinj ac=1\n')
+                a = spice(text.replace(control, one), 12)[0]
+                b = spice(re.sub(r'(?m)^(IINJ .* AC) 0$', r'\1 1', re.sub(r'(?m)^(VINJ .* AC) 1$', r'\1 0', text.replace(control, two))), 12)[0]
+            else:
+                a, b = spice(text, 12)
             break
         except (RuntimeError, subprocess.TimeoutExpired):
             continue
@@ -444,10 +462,10 @@ FULL = {'RES': 1.0}
 CAPS = [r for r in R if value(PLACED[r]['value']) == 180e-12]
 
 
-@gate('cutoff with the FREQ knob and no CV: 20 Hz or less to 17 kHz or more, nominal parts, both chips; the spread over tolerances and pot ends is reported')
+@gate('cutoff with the FREQ slider and no CV: 20 Hz or less to 17 kHz or more, nominal parts, both chips; the spread over tolerances and track ends is reported')
 def cutoff_range(run):
     ends = {chip: run(lambda x: cutoff(chip=chip, end=0, knobs={'FREQ': x}), (0.0, 1.0)) for chip in CHIPS}
-    # Each tolerance alone, in octaves at mid knob; then added, and added in squares.
+    # Each tolerance alone, in octaves at mid travel; then added, and added in squares.
     freq, bias = _find('freq_w', 'sf'), _find('n5v', 'sf')
     ptc_ref = next(r for r, p in PLACED.items() if p['MPN'].startswith('TFPT'))
     causes = {'180 pF, 5 %': {'tweaks': {c: 0.95 for c in CAPS}}, 'compensation resistor, 1 %': {'tweaks': {ptc_ref: 0.99}},
@@ -457,8 +475,8 @@ def cutoff_range(run):
     spread = dict(zip(causes, run(lambda kw: math.log2(cutoff(points=300, knobs={'FREQ': 0.5}, **kw) / base), causes.values())))
     stop = run(lambda x: cutoff(knobs={'FREQ': x}), (0.0, 1.0))
     return max(e[0] for e in ends.values()) <= 20 and min(e[1] for e in ends.values()) >= 17e3, {
-        'lowest and highest cutoff, Hz': {c: round_all(e) for c, e in ends.items()}, 'with 500 ohm left at both ends of the pot, Hz': round_all(stop),
-        'shift at mid knob by each tolerance, octaves': {k: round(v, 3) for k, v in spread.items()},
+        'lowest and highest cutoff, Hz': {c: round_all(e) for c, e in ends.items()}, 'with 20 ohm left at both ends of the track, Hz': round_all(stop),
+        'shift at mid travel by each tolerance, octaves': {k: round(v, 3) for k, v in spread.items()},
         'sum of all, octaves': round(sum(map(abs, spread.values())), 2), 'sum of squares, octaves': round(math.sqrt(sum(v * v for v in spread.values())), 2)}
 
 
@@ -482,13 +500,13 @@ def q_zero(**kw) -> float:
     return centre(f, bp)[1]
 
 
-@gate('RES at zero: Q 0.45 to 0.55 over tolerances and with 500 ohm left at the end of the pot')
+@gate('RES at zero: Q 0.45 to 0.55 over tolerances and with 20 ohm left at the end of the track')
 def res_zero(run):
     summing, dead, pull = _find('res_w', 'sr'), _find('n5v', 'sr'), _find('p5v', 'res_w')
     worst = {summing: 0.99, dead: 1.01, pull: 0.99}
     cases = [(chip, end, t) for chip in CHIPS for end, t in ((0, {}), (None, {}), (None, worst))]
     rows = run(lambda c: q_zero(chip=c[0], end=c[1], tweaks=c[2]), cases)
-    return 0.45 <= min(rows) and max(rows) <= 0.55, {'Q, nominal': round(rows[0], 3), 'with 500 ohm left': round(rows[1], 3), 'and 1 % resistors in the worst direction': round(max(rows), 3),
+    return 0.45 <= min(rows) and max(rows) <= 0.55, {'Q, nominal': round(rows[0], 3), 'with 20 ohm left': round(rows[1], 3), 'and 1 % resistors in the worst direction': round(max(rows), 3),
                                                      'gain of the RES CV depth at its centre': 'a CV can still open the resonance'}
 
 
@@ -720,7 +738,7 @@ def gain_law(run):
                                    'GAIN, worst case of resistors and matching, % of full scale': {c: round(100 * w, 2) for c, w in zip(CHIPS, worst)}}
 
 
-@gate('GAIN 0.97 to 1.03 at full knob and far above the limit, over tolerances and pot end resistance')
+@gate('GAIN 0.97 to 1.03 with the slider fully up and far above the limit, over tolerances and track end resistance')
 def limit_one(run):
     def one(c):
         chip, side, cv = c
@@ -753,14 +771,14 @@ def silence(run):
 def depth(run):
     def one(c):
         chip, name, level_, travel = c
-        return [float(g) for g in amp_sweep(name, 0, 5, 5, level_, travel, chip=chip, end=0.01)[1]]
+        return [float(g) for g in amp_sweep(name, 0, 5, 5, level_, travel, chip=chip)[1]]
     cases = [(chip, n, *c) for chip in CHIPS for n in AMPLIFIER for c in ((0.0, 1.0), (1.0, 0.0), (0.5, 0.5))]
     rows = dict(zip(cases, run(one, cases)))
     top = {'GAIN': 0.97, 'RES': 2.05}
     centre_ = max(abs(r[1] - r[0]) for c, r in rows.items() if c[3] == 0.5)
     fine = all(r[1] >= top[c[1]] and r[0] <= 1e-4 for c, r in rows.items() if c[3] == 1.0) and all(r[0] >= top[c[1]] and r[1] <= 1e-4 for c, r in rows.items() if c[3] == 0.0)
     return fine and centre_ <= 0.01, {f'{n}, depth right, gain at 0 and 5 V': round_all(rows['SSI2164', n, 0.0, 1.0], 3) for n in AMPLIFIER} | {
-        f'{n}, depth left and knob full, gain at 0 and 5 V': round_all(rows['SSI2164', n, 1.0, 0.0], 3) for n in AMPLIFIER} | {'change at the centre': round(centre_, 5)}
+        f'{n}, depth left and slider full, gain at 0 and 5 V': round_all(rows['SSI2164', n, 1.0, 0.0], 3) for n in AMPLIFIER} | {'change at the centre': round(centre_, 5)}
 
 
 @gate('GAIN CV steps over the whole range, also from far below and above it, settle to 90 % within 100 us; gain never above 1.1, no oscillation')
@@ -880,7 +898,8 @@ def noise(run):
 
 STRAYS = {('mbp', '0'): 10e-12, ('mlp', '0'): 10e-12, ('sh', '0'): 5e-12, ('ph', '0'): 5e-12, ('sd', '0'): 10e-12, ('mout', '0'): 10e-12, ('sf', '0'): 5e-12,
           ('inn_fb', '0'): 5e-12, ('vcf', '0'): 20e-12, ('vcf_fb', '0'): 5e-12, ('n5v_fb', '0'): 5e-12,
-          **{(f'cvd{k}_fb', '0'): 5e-12 for k in 'frg'}, **{(f'cvd{k}_p', '0'): 5e-12 for k in 'frg'}}
+          **{(f'cvd{k}_fb', '0'): 5e-12 for k in 'frg'}, **{(f'cvd{k}_p', '0'): 5e-12 for k in 'frg'},
+          **{(f'{k}_e', '0'): 10e-12 for k in ('freq', 'res', 'gain')}}
 
 
 def servo_margins(run, strays=(5e-12, 60e-12), extra=None) -> dict:
@@ -909,9 +928,14 @@ def signal_margins(run, strays=None) -> dict:
     cases |= {f'{n} with 10 nF at the jacks': (n.lower(), {'cable': 1e-8}) for n in ('HP', 'BP', 'LP')}
     cases |= {'D, RES full': ('d', {'knobs': FULL}), 'D, limiter on': ('d', {'knobs': FULL, 'drive': {'bp': 'DC 4.5'}}), 'D, limiter on, other half': ('d', {'knobs': FULL, 'drive': {'bp': 'DC -4.5'}})}
     cases |= {f'{n} CV depth, knob at {w:.0%}': (f'cvd{n[0].lower()}', {'knobs': {f'{n} CV depth': w}}) for n in ('FREQ', 'RES', 'GAIN') for w in (0.0, 0.5, 1.0)}
-    cases |= {f'FREQ sum, knob at {x:.0%}': ('fsum', {'knobs': {'FREQ': x}, 'end': 0}) for x in (0.0, 0.5, 1.0)}
-    cases |= {f'FREQ amplifier, {chip}, knob at {x:.0%}': ('vcf_drv', {'knobs': {'FREQ': x}, 'chip': chip, 'end': 0}) for chip in CHIPS for x in (0.0, 0.5, 0.9, 1.0)}
+    cases |= {f'FREQ sum, slider at {x:.0%}': ('fsum', {'knobs': {'FREQ': x}, 'end': 0}) for x in (0.0, 0.5, 1.0)}
+    cases |= {f'FREQ amplifier, {chip}, slider at {x:.0%}': ('vcf_drv', {'knobs': {'FREQ': x}, 'chip': chip, 'end': 0}) for chip in CHIPS for x in (0.0, 0.5, 0.9, 1.0)}
     cases |= {f'OUT, {c * 1e9:g} nF': ('drive', {'cable': c, 'knobs': {'GAIN': 1.0}}) for c in (0, 1e-10, 1e-9, 1e-8)} | {'OUT into 1 k': ('drive', {'load': 1e3, 'knobs': {'GAIN': 1.0}}), '-5 V reference': ('n5v', {})}
+    # The model finds no operating point of the follower below 0.7 V. Its loop hardly depends on the voltage.
+    dark = {'sources': {}, 'drive': {'cvdr': 'DC -4', 'cvdg': 'DC -4', 'vcf': 'DC 3'}}
+    cases |= {f'{n} lamp, {state}': (f'{n.lower()}_l', kw) for n in ('FREQ', 'RES', 'GAIN')
+              for state, kw in (('lit', {'knobs': {'RES': 0.6, 'GAIN': 0.6}, 'drive': {'vcf': 'DC 0.5'}}), ('dark', dark))}
+    cases |= {f'FREQ lamp, follower at {v} V': ('vcf_b', {'drive': {'vcf': f'DC {v}'}}) for v in (0.8, 1.5, 2.2)}
     return dict(zip(cases, run(lambda c: round(margin(c[0], strays=strays, **c[1]), 1), cases.values())))
 
 
@@ -1003,6 +1027,21 @@ def faults(run):
     return (against < 65e-3 and against ** 2 * ohm < 0.5 and into_opamp < 10e-3 and into_cell < 1e-3 and max(r[0] for r in rows) < 9.5 and min(r[1] for r in rows) > -0.05 and max(r[2] for r in rows) < 0.75), found
 
 
+@gate('lamps: 0.8 to 1.5 mA with a slider fully up, 0.05 mA or less at its lower end and with a negative CV there; each follows its CV; 10 mA or less at every extreme')
+def lamps(run):
+    ohm = {name: R[_find(f'{name.lower()}_e', 'vcf_b' if name == 'FREQ' else '0')] for name in ('FREQ', 'RES', 'GAIN')}
+    def one(c):
+        name, travel, cv = c
+        low, foot = point(f'v({name.lower()}_e) ' + ('v(vcf_b)' if name == 'FREQ' else 'v(p5v)'), knobs={name: travel, f'{name} CV depth': 1.0}, sources={f'{name} CV': f'DC {cv}'})
+        return 1e3 * (low - (foot if name == 'FREQ' else 0)) / ohm[name]
+    cases = list(itertools.product(ohm, ((1.0, 0), (0.5, 0), (0.0, 0), (0.0, -5), (0.0, 5), (1.0, 12))))
+    rows = dict(zip([(n, *c) for n, c in cases], run(lambda c: one((c[0], *c[1])), cases)))
+    up, down = [rows[n, 1.0, 0] for n in ohm], [max(rows[n, 0.0, 0], rows[n, 0.0, -5]) for n in ohm]
+    return 0.8 <= min(up) and max(up) <= 1.5 and max(down) <= 0.05 and min(rows[n, 0.0, 5] for n in ohm) >= 0.4 and max(rows.values()) <= 10, {
+        f'{n}, mA': {'up, middle, down': round_all((rows[n, 1.0, 0], rows[n, 0.5, 0], rows[n, 0.0, 0]), 3), 'down with a CV of -5 and 5 V': round_all((rows[n, 0.0, -5], rows[n, 0.0, 5]), 3),
+                     'up with a CV of 12 V': round(rows[n, 1.0, 12], 2)} for n in ohm}
+
+
 @gate('70 mA or less per rail by data sheet maxima, below the 120 mA hold current of the fuse at 50 C')
 def supply_current(run):
     count = lambda mpn: sum(p['MPN'] == mpn for p in PLACED.values())
@@ -1010,9 +1049,12 @@ def supply_current(run):
     load = 1e3 * float(point('i(vrefi)', end=0, knobs={'FREQ': 1.0, 'RES': 1.0, 'GAIN': 1.0})[0])
     minus5 = 5e3 * sum(1 / R[r] for r in R if r[0] == 'R' and 'n5v' in (at(r, '1'), at(r, '2')))
     typical = 6.0 * count('SSI2164S-TU') + 1.0 * (4 * count('OPA4197IPWR') + 2 * count('OPA2197IDR'))
-    plus, minus = quiet + 1.5 + load, quiet + minus5
+    top = point('v(freq_e) v(vcf_b) v(res_e) v(gain_e)', end=0, knobs={'FREQ': 1.0, 'RES': 1.0, 'GAIN': 1.0})
+    lit = 1e3 * (max(top[0] - top[1], 0) / R[_find('freq_e', 'vcf_b')] + top[2] / R[_find('res_e', '0')] + top[3] / R[_find('gain_e', '0')])
+    plus, minus = quiet + 1.5 + load + lit, quiet + minus5 + 1
     drop = lambda ma: ma * 1e-3 * FUSE_R + 0.35
-    return max(plus, minus) <= 70, {'+12 V, mA': round(plus, 1), '-12 V, mA': round(minus, 1), 'typical, mA': [round(typical + 1.0 + load, 1), round(typical + minus5, 1)],
+    # The follower of the FREQ lamp passes its current, 1 mA, to the negative rail.
+    return max(plus, minus) <= 70, {'+12 V, mA': round(plus, 1), '-12 V, mA': round(minus, 1), 'typical, mA': [round(typical + 1.0 + load + lit, 1), round(typical + minus5 + 1, 1)], 'of that the three lamps fully lit, mA': round(lit, 1),
                                     'fuse and Schottky at the highest fuse resistance, V': round(drop(max(plus, minus)), 2),
                                     'note': 'without signal and load current; each shorted output adds up to 8 mA to one rail'}
 

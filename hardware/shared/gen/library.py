@@ -26,18 +26,17 @@ from core import block  # noqa: E402
 
 LIBDIR = HERE.parent / 'lib'
 FOLDER = 'hardware/shared/lib'
-SOURCES = {'tzdm-mix4': '206954c946e6b12f65245ddc3a856bcd42a0e29d', 'tzdm-ar': '9916d8d1e23715ba974fc1822440f42d1b92caeb', 'tzdm-osc': '87f8784da3b4b57fe1f4a2c9a7a963c74fe0aa1e',
-           'tzdm-central': '889b09c55b233bce86bba1597c8affa99267cc2b',
+SOURCES = {'tzdm-mix4': '206954c946e6b12f65245ddc3a856bcd42a0e29d', 'tzdm-ar': '159e7277c2c278470143f7b6ede975831af47c1e', 'tzdm-osc': '87f8784da3b4b57fe1f4a2c9a7a963c74fe0aa1e',
            'tzdm-scopes': '726d8d6a9d676d1aa53a7fc83476d1d98c22b80e'}
 SYM, RECEIPT = f'{spec.LIB}.kicad_sym', 'library-receipts.json'
 SYMBOLS = {**dict.fromkeys(('WQP518MA', 'OPA4197IPWR', 'OPA2197IDR', 'SSI2164', 'D_Schottky', '1N4148W', 'BAV99', 'Conn_02x05_Odd_Even', 'Polyfuse', 'R', 'C',
-                            'PTV09A', 'PWR_FLAG'), 'tzdm-mix4'), 'TC33X': 'tzdm-ar', 'REF5050AIDGKR': 'tzdm-osc', 'RV09AF': 'tzdm-scopes'}
+                            'PWR_FLAG'), 'tzdm-mix4'), 'TC33X': 'tzdm-ar', 'PTL30': 'tzdm-ar', 'REF5050AIDGKR': 'tzdm-osc', 'RV09AF': 'tzdm-scopes'}
 FOOTPRINTS = sorted({fp for _, _, fp, *_ in spec.LINES.values()})
 MESHES = [fp for fp in FOOTPRINTS if fp not in spec.THROUGH_FP | {spec.TRIM_FP}]
 WRLS = ('IC_SOIC-16_3.9x9.9', 'IC_SOIC-8_3.9x4.9', 'IC_SOT-23', 'IC_TSSOP-14_4.4x5.0', 'D_SOD-123')
 # Files that do not come from tzdm-mix4.
 ORIGIN = {spec.TRIM_FP: 'tzdm-ar', 'MSOP-8_3x3mm_P0.65mm': 'tzdm-osc',
-          spec.POT_FP: 'tzdm-central', spec.SMALL_FP: 'tzdm-scopes'}
+          spec.SLIDER_FP: 'tzdm-ar', spec.SMALL_FP: 'tzdm-scopes'}
 
 
 def sha(data: bytes) -> str:

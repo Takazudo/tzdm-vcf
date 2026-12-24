@@ -1,6 +1,6 @@
 """The circuit: the only maintained electrical source.
 
-Blocks that another module can copy are functions of their own: frequency_control() turns a knob and a CV into the control voltage of
+Blocks that another module can copy are functions of their own: frequency_control() turns a slider and a CV into the control voltage of
 two 2164 cells, amplifier() is the linear 2164 amplifier of tzdm-mix4, cv_depth() a bipolar CV knob. Every pin of every part is listed;
 None is a deliberate no-connect. Orderable identities live here once; the evidence for them is in the component owner bundles.
 """
@@ -14,13 +14,14 @@ FOLDER = {BOARD: f'hardware/{BOARD}'}
 GND, VCC, VEE, P5V, N5V = 'GND', 'VCC', 'VEE', '+5V', '-5V'
 
 R0603, R1206, C0603, C1206 = 'R_0603_1608Metric', 'R_1206_3216Metric', 'C_0603_1608Metric', 'C_1206_3216Metric'
-JACK_FP, POT_FP = 'Jack_3.5mm_QingPu_WQP518MA', 'PTV09A-4020F'
+JACK_FP = 'Jack_3.5mm_QingPu_WQP518MA'
 SMALL_FP = 'Potentiometer_Alpha_RV09AF-40'                  # the small potentiometer: its knurled shaft is the knob
-POT_FPS = (POT_FP, SMALL_FP)
+SLIDER_FP = 'Slider_Bourns_PTL30'
+POT_FPS = (SMALL_FP,)
 POWER_FP, TRIM_FP = 'IDC-Header_2x05_XUNPU_Vertical', 'Potentiometer_Bourns_TC33X_Vertical'
 
 # Parts that stand on the front of the board. Everything else stands on the rear.
-FRONT_FP = {JACK_FP, *POT_FPS}
+FRONT_FP = {JACK_FP, SLIDER_FP, *POT_FPS}
 THROUGH_FP = FRONT_FP | {POWER_FP}
 
 
@@ -31,9 +32,8 @@ def _r(value, mpn, lcsc, fp=R0603):
 # kind: (symbol, value, footprint, MPN, manufacturer, LCSC code; empty = none adopted)
 LINES = {
     'jack': ('WQP518MA', 'WQP518MA', JACK_FP, 'WQP518MA', 'Qingpu', ''),
-    'pot10k': ('PTV09A', '10k linear', POT_FP, 'PTV09A-4025F-B103', 'Bourns', 'C7262626'),
-    'pot100k': ('PTV09A', '100k linear', POT_FP, 'PTV09A-4025F-B104', 'Bourns', 'C5830005'),
-    'small100k': ('RV09AF', '100k linear', SMALL_FP, 'RV09AF-40-25K-B100K', 'Alpha', ''),
+    'slider': ('PTL30', '10k linear, red lamp', SLIDER_FP, 'PTL30-10R0-103B2', 'Bourns', 'C17590043'),
+    'small100k': ('RV09AF', '100k linear, centre click', SMALL_FP, 'RV09AF-40-25K-B100K-0C85', 'Alpha', ''),
     'trim': ('TC33X', '10k', TRIM_FP, 'TC33X-2-103E', 'Bourns', 'C719176'),
     'power': ('Conn_02x05_Odd_Even', 'IDC2.54-01-05PZS', POWER_FP, 'IDC2.54-01-05PZS', 'XUNPU', 'C7501626'),
     'vca': ('SSI2164', 'SSI2164', 'SOIC-16_3.9x9.9mm_P1.27mm', 'SSI2164S-TU', 'Sound Semiconductor', ''),
@@ -48,7 +48,7 @@ LINES = {
     '1.2R': _r('1.2 1%', 'RC0603FR-071R2L', 'C137771'), '300R': _r('300 0.1%', 'RT0603BRD07300RL', 'C705763'),
     '470R': _r('470 1%', 'RC0603FR-07470RL', 'C114669'), '499R': _r('499 1%', 'RC0603FR-07499RL', 'C137714'),
     '1k': _r('1k 0.1%', 'RT0603BRD071KL', 'C110776'), '1.5k': _r('1.5k 1%', 'RC0603FR-071K5L', 'C114668'),
-    '4.7k': _r('4.7k 1%', 'RC0603FR-074K7L', 'C99782'), '5.6k': _r('5.6k 1%', 'RC0603FR-075K6L', 'C114627'),
+    '2.2k': _r('2.2k 1%', 'RC0603FR-072K2L', 'C114662'), '4.7k': _r('4.7k 1%', 'RC0603FR-074K7L', 'C99782'), '5.6k': _r('5.6k 1%', 'RC0603FR-075K6L', 'C114627'),
     '9.09k': _r('9.09k 0.1%', 'RT0603BRD079K09L', 'C861611'), '10k': _r('10k 1%', 'RC0603FR-0710KL', 'C98220'),
     '15k': _r('15k 1%', 'RC0603FR-0715KL', 'C114661'), '30k': _r('30k 0.1%', 'RT0603BRD0730KL', 'C723585'),
     '30.1k': _r('30.1k 0.1%', 'RT0603BRD0730K1L', 'C705764'), '33k': _r('33k 0.1%', 'RT0603BRD0733KL', 'C705768'),
@@ -56,7 +56,7 @@ LINES = {
     '50k': _r('50k 0.1%', 'RT0603BRD0750KL', 'C861451'), '51k': _r('51k 0.1%', 'RT0603BRD0751KL', 'C861458'),
     '60.4k': _r('60.4k 0.1%', 'RT0603BRD0760K4L', 'C861495'), '63.4k': _r('63.4k 0.1%', 'RT0603BRD0763K4L', 'C326723'),
     '100k': _r('100k 1%', 'RC0603FR-07100KL', 'C14675'), '110k': _r('110k 0.1%', 'RT0603BRD07110KL', 'C326736'),
-    '499k': _r('499k 1%', 'RC0603FR-07499KL', 'C131054'), '3.32M': _r('3.32M 1%', 'RC0603FR-073M32L', 'C327396'), '1.5k-out': _r('1.5k 1% 0.5W', 'RC1206FR-7W1K5L', 'C4049550', R1206),
+    '499k': _r('499k 1%', 'RC0603FR-07499KL', 'C131054'), '1.5M': _r('1.5M 1%', 'RC0603FR-071M5L', 'C137773'), '1.5k-out': _r('1.5k 1% 0.5W', 'RC1206FR-7W1K5L', 'C4049550', R1206),
     '4.7p': ('C', '4.7p 50V C0G', C0603, 'CC0603CRNPO9BN4R7', 'YAGEO', 'C282071'),
     '15p': ('C', '15p 50V C0G', C0603, 'CC0603JRNPO9BN150', 'YAGEO', 'C107037'),
     '22p': ('C', '22p 50V C0G', C0603, 'CC0603JRNPO9BN220', 'YAGEO', 'C105620'),
@@ -74,10 +74,12 @@ JACKS = {'J1': ('IN', 'IN'), 'J2': ('FREQ CV', 'FREQ_CV'), 'J3': ('RES CV', 'RES
          'J5': ('LP', 'LP_J'), 'J6': ('BP', 'BP_J'), 'J7': ('HP', 'HP_J'), 'J8': ('OUT', 'OUT')}
 OUTPUTS = ('J5', 'J6', 'J7', 'J8')
 INPUTS = tuple(j for j in JACKS if j not in OUTPUTS)
-# reference: (name, kind, counter-clockwise end, wiper, clockwise end)
-POTS = {'RV1': ('FREQ', 'pot10k', GND, 'FREQ_W', P5V), 'RV2': ('RES', 'pot10k', GND, 'RES_W', P5V), 'RV3': ('GAIN', 'pot100k', GND, 'GAIN_W', P5V),
+# reference: (name, kind, counter-clockwise or lower end, wiper, clockwise or upper end)
+POTS = {'RV1': ('FREQ', 'slider', GND, 'FREQ_W', P5V), 'RV2': ('RES', 'slider', GND, 'RES_W', P5V), 'RV3': ('GAIN', 'slider', GND, 'GAIN_W', P5V),
         'RV4': ('FREQ CV depth', 'small100k', GND, 'DEPTHF_W', 'FREQ_CV'), 'RV5': ('RES CV depth', 'small100k', GND, 'DEPTHR_W', 'RES_CV'),
         'RV6': ('GAIN CV depth', 'small100k', GND, 'DEPTHG_W', 'GAIN_CV')}
+# Lamp in the lever of a slider: (anode, cathode). The data sheet names the pins L and E but not their polarity: L as anode is an open check.
+LAMPS = {'RV1': ('FREQ_L', 'FREQ_E'), 'RV2': ('RES_L', 'RES_E'), 'RV3': ('GAIN_L', 'GAIN_E')}
 TRIMMER = 'RV7'                    # SCALE, on the rear
 
 # OPA4197 TSSOP-14 sections: (output, inverting, non-inverting); section 5 is the supply pair 4 and 11.
@@ -94,7 +96,8 @@ UNUSED_CELLS = (('U2', 3), ('U2', 4))
 AMPS = {'HP': ('U3', 1), 'BP': ('U3', 2), 'LP': ('U3', 3), 'D': ('U3', 4),
         'INN': ('U4', 1), 'DRIVE': ('U4', 2), 'SERVOG': ('U4', 3), 'CVDG': ('U4', 4),
         'CVDF': ('U5', 1), 'CVDR': ('U5', 2), 'SERVOR': ('U5', 3), N5V: ('U5', 4),
-        'FSUM': ('U6', 1), 'VCF_DRV': ('U6', 2)}
+        'FSUM': ('U6', 1), 'VCF_DRV': ('U6', 2),
+        'FREQ_L': ('U8', 1), 'RES_L': ('U8', 2), 'GAIN_L': ('U8', 3), 'VCF_B': ('U8', 4)}
 
 
 class _Builder:
@@ -141,7 +144,17 @@ class _Builder:
                 self.add('jack', {'T': net, 'S': GND, 'TN': GND if ref in INPUTS else None}, name, ref)
             else:
                 name, kind, low, wiper, high = POTS[ref]
-                self.add(kind, {'1': low, '2': wiper, '3': high, '4': GND, '5': GND}, name, ref)
+                rest = {'L': LAMPS[ref][0], 'E': LAMPS[ref][1], 'B': None} if ref in LAMPS else {'4': GND, '5': GND}
+                self.add(kind, {'1': low, '2': wiper, '3': high, **rest}, name, ref)
+
+    def lamp(self, slider, source, foot=GND):
+        """Current through the lamp of a slider: the voltage from foot to source over 2.2k. The diode carries the current while that voltage
+        is negative, so the lamp stays dark, sees no reverse voltage, and the amplifier keeps its loop closed. Taken from tzdm-fold."""
+        anode, cathode = LAMPS[slider]
+        name = POTS[slider][0]
+        self.amp(anode, cathode, source, f'{name} lamp driver')
+        self.add('2.2k', (cathode, foot), f'{name} lamp current')
+        self.add('diodes', (cathode, None, anode), f'{name} lamp: carries the current of negative voltages; second diode unused')
 
     def flags(self, *nets):
         for net in nets:
@@ -170,7 +183,7 @@ def cv_depth(b: _Builder, cv: str, wiper: str, out: str) -> None:
 
 
 def amplifier(b: _Builder, chip: str, cells: tuple[int, int], control: tuple[str, ...], source: str, out: str, key: str,
-              ohms: str = '46.4k', dead: str = '3.32M') -> None:
+              ohms: str = '46.4k', dead: str = '1.5M') -> None:
     """Gain = (sum of the control voltages / ohms - 5 V / dead) / (5 V / 51 k), limited to 0 and 1, of a current into the node out.
 
     cells: (reference, audio) of one chip. The servo turns the reference cell until its current equals the current into S, and the
@@ -198,9 +211,9 @@ def frequency_control(b: _Builder, wiper: str, cv: str, out: str) -> None:
 
     The slope of a 2164 follows its absolute temperature. The first amplifier therefore has a nickel resistor in its feedback, with 300 ohm
     in series: about +3150 ppm/K, for a chip that is about 20 K warmer than the board. All of the control voltage goes through it, the
-    knob and the constant part too. Only 0.2 V stands across it, so that it does not heat itself. The second amplifier multiplies by 10.09
+    slider and the constant part too. Only 0.2 V stands across it, so that it does not heat itself. The second amplifier multiplies by 10.09
     and drives the cells through a diode, with its feedback behind the diode: the cells and the divider pull to GND, so the voltage
-    cannot go below 0 V, where the filter would leave its safe range. Nothing else may pull at this net."""
+    cannot go below 0 V, where the filter would leave its safe range. Nothing else may pull at this net: the FREQ lamp reads it through a follower."""
     b.add('34k', (wiper, 'SF'), 'FREQ to the sum')
     b.add('33k', (N5V, 'SF'), 'lowest cutoff, with FREQ at zero')
     b.add('63.4k', (cv, 'SCALE_A'), 'FREQ CV to the sum, one octave per volt with SCALE')
@@ -259,9 +272,9 @@ def _resonance() -> Sheet:
     b = _Builder(200)
     b.panel('J3', 'RV2', 'RV5')
     cv_depth(b, 'RES_CV', 'DEPTHR_W', 'CVDR')
-    b.add('5.6k', ('RES_W', P5V), 'spreads the upper range of the knob')
+    b.add('5.6k', ('RES_W', P5V), 'spreads the upper range of the slider')
     (chip, reference), (_, audio) = CELLS['RES reference'], CELLS['RES audio']
-    # The pots of 10 k may keep 500 ohm at their end. With the pull-up that is 0.6 V, so RES needs a wider dead zone than GAIN.
+    # The dead zone of RES still covers 500 ohm at the end of the track, 0.4 V with the pull-up. The slider keeps 20 ohm or less.
     amplifier(b, chip, (reference, audio), ('RES_W', 'CVDR'), 'BP', 'SD', 'R', '41.2k', '499k')
     b.amp('D', 'SD', GND, 'resonance')
     b.add('110k', ('D', 'SD'), 'resonance feedback: 2.157 at full RES, oscillation above 2')
@@ -301,6 +314,22 @@ def _gain() -> Sheet:
     return b.sheet('gain', 'GAIN: CV depth, linear 2164 amplifier and OUT')
 
 
+def _lamps() -> Sheet:
+    b = _Builder(500)
+    # FREQ: the control voltage falls by 0.19 V per octave, so the lamp current rises with the cutoff: 2 V minus the control voltage.
+    b.add('15k', (P5V, 'FREQ_M'), 'FREQ lamp: 2 V')
+    b.add('10k', ('FREQ_M', GND), 'FREQ lamp: 2 V')
+    b.amp('VCF_B', 'VCF_B', 'VCF', 'FREQ lamp: follower of the control voltage')
+    b.lamp('RV1', 'FREQ_M', 'VCF_B')
+    # RES and GAIN: the mean of the slider and its CV
+    for slider, key, cv in (('RV2', 'RES', 'CVDR'), ('RV3', 'GAIN', 'CVDG')):
+        b.add('100k', (f'{key}_W', f'{key}_M'), f'{key} lamp: slider')
+        b.add('100k', (cv, f'{key}_M'), f'{key} lamp: CV')
+        b.lamp(slider, f'{key}_M')
+    b.supply('opamp', 'U8', 5, ('4', '11'))
+    return b.sheet('lamps', 'Lamps in the sliders: cutoff, resonance and gain, each with its CV')
+
+
 def _power() -> Sheet:
     b = _Builder(0)
     b.add('power', ('NEG_RAW',) * 2 + (GND,) * 6 + ('POS_RAW',) * 2, 'Eurorack 10-pin: 1-2 -12 V (red stripe), 3-8 GND, 9-10 +12 V', 'P1')
@@ -311,7 +340,7 @@ def _power() -> Sheet:
     b.add('fuse', ('NEG_D', VEE), '-12 V resettable fuse')
     b.add('10u', (GND, VEE), 'VEE bulk')
     b.add('schottky', (GND, VEE), 'keeps VEE from going above GND when only +12 V is present: needed by the V2164')
-    b.add('reference', {'1': None, '2': VCC, '3': None, '4': GND, '5': 'REF_NR', '6': P5V, '7': None, '8': None}, '5 V reference for the knobs and cells', 'U7')
+    b.add('reference', {'1': None, '2': VCC, '3': None, '4': GND, '5': 'REF_NR', '6': P5V, '7': None, '8': None}, '5 V reference for the controls and cells', 'U7')
     b.add('10u', (VCC, GND), 'reference input')
     b.add('1u', ('REF_NR', GND), 'reference noise filter')
     b.add('1.2R', (P5V, 'REF_ESR'), 'series resistance of the reference output capacitor')
@@ -324,7 +353,7 @@ def _power() -> Sheet:
     return b.sheet('power', 'Power entry, 5 V reference and -5 V')
 
 
-BOARDS = {BOARD: ('tzdm-vcf-3u: voltage-controlled filter and amplifier', (_power(), _core(), _resonance(), _frequency(), _gain()))}
+BOARDS = {BOARD: ('tzdm-vcf-3u: voltage-controlled filter and amplifier', (_power(), _core(), _resonance(), _frequency(), _gain(), _lamps()))}
 
 
 def parts(board: str) -> list[tuple[str, Part]]:

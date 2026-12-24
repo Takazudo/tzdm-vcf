@@ -7,3 +7,5 @@
 .model D_1N4148W_MAXVF D (IS=5.0438e-10 N=1.92 RS=1.92 EG=1.11 XTI=3 CJO=2p M=0.3 TT=4n BV=100 IBV=1u)
 * BAV99, one diode: fit to the typical curves of the Nexperia data sheet of 1 July 2022, Fig. 1. Copied from Takazudo/tzdm-fold@08468df.
 .model D_BAV99_TYP D (IS=4.147e-09 N=1.886 RS=2.47 EG=1.145 XTI=3 CJO=1.5p M=0.33 VJ=0.6 TT=4n BV=100 IBV=0.5u)
+* Red lamp in the slider: 1.8 V at 20 mA is printed; the current is set by an amplifier, so only its headroom depends on this. Copied from Takazudo/tzdm-ar.
+.model D_LAMP D (IS=1e-17 N=2.3 RS=2 CJO=20p)

@@ -926,83 +926,6 @@
       ]
     },
     {
-      "coverage_id": "cov-rc0603fr-073m32l-exact-orderable-identity",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "exact orderable identity",
-      "status": "COVERED",
-      "reason": "The manufacturer document states these facts for the exact part.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-manufacturer",
-        "fact-rc0603fr-073m32l-code",
-        "fact-rc0603fr-073m32l-lcsc-identity"
-      ],
-      "blocking_fact_ids": []
-    },
-    {
-      "coverage_id": "cov-rc0603fr-073m32l-electrical-limits",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "electrical limits",
-      "status": "COVERED",
-      "reason": "The manufacturer document states these facts for the exact part.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-resistance",
-        "fact-rc0603fr-073m32l-tolerance",
-        "fact-rc0603fr-073m32l-tcr",
-        "fact-rc0603fr-073m32l-power",
-        "fact-rc0603fr-073m32l-working-voltage",
-        "fact-rc0603fr-073m32l-rcwv-squared"
-      ],
-      "blocking_fact_ids": []
-    },
-    {
-      "coverage_id": "cov-rc0603fr-073m32l-package-and-land",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "package and land",
-      "status": "COVERED",
-      "reason": "The manufacturer document states these facts for the exact part.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-dimensions"
-      ],
-      "blocking_fact_ids": []
-    },
-    {
-      "coverage_id": "cov-rc0603fr-073m32l-project-operating-point",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "project operating point",
-      "status": "OPEN",
-      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-application"
-      ],
-      "blocking_fact_ids": []
-    },
-    {
-      "coverage_id": "cov-rc0603fr-073m32l-procurement",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "procurement",
-      "status": "OPEN",
-      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-procurement"
-      ],
-      "blocking_fact_ids": [
-        "fact-rc0603fr-073m32l-procurement"
-      ]
-    },
-    {
-      "coverage_id": "cov-rc0603fr-073m32l-mechanical-fit",
-      "record_id": "rec-rc0603fr-073m32l",
-      "domain": "mechanical fit",
-      "status": "OPEN",
-      "reason": "No assembled board exists.",
-      "fact_ids": [
-        "fact-rc0603fr-073m32l-mechanical-fit"
-      ],
-      "blocking_fact_ids": [
-        "fact-rc0603fr-073m32l-mechanical-fit"
-      ]
-    },
-    {
       "coverage_id": "cov-rc1206fr-7w1k5l-exact-orderable-identity",
       "record_id": "rec-rc1206fr-7w1k5l",
       "domain": "exact orderable identity",
@@ -1077,6 +1000,160 @@
       ],
       "blocking_fact_ids": [
         "fact-rc1206fr-7w1k5l-mechanical-fit"
+      ]
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-exact-orderable-identity",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-manufacturer",
+        "fact-rc0603fr-072k2l-code",
+        "fact-rc0603fr-072k2l-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-electrical-limits",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-resistance",
+        "fact-rc0603fr-072k2l-tolerance",
+        "fact-rc0603fr-072k2l-tcr",
+        "fact-rc0603fr-072k2l-power",
+        "fact-rc0603fr-072k2l-working-voltage",
+        "fact-rc0603fr-072k2l-rcwv-squared"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-package-and-land",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-dimensions"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-project-operating-point",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-procurement",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-rc0603fr-072k2l-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-rc0603fr-072k2l-mechanical-fit",
+      "record_id": "rec-rc0603fr-072k2l",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-rc0603fr-072k2l-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-rc0603fr-072k2l-mechanical-fit"
+      ]
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-exact-orderable-identity",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-manufacturer",
+        "fact-rc0603fr-071m5l-code",
+        "fact-rc0603fr-071m5l-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-electrical-limits",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-resistance",
+        "fact-rc0603fr-071m5l-tolerance",
+        "fact-rc0603fr-071m5l-tcr",
+        "fact-rc0603fr-071m5l-power",
+        "fact-rc0603fr-071m5l-working-voltage",
+        "fact-rc0603fr-071m5l-rcwv-squared"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-package-and-land",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-dimensions"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-project-operating-point",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-procurement",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-rc0603fr-071m5l-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-rc0603fr-071m5l-mechanical-fit",
+      "record_id": "rec-rc0603fr-071m5l",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-rc0603fr-071m5l-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-rc0603fr-071m5l-mechanical-fit"
       ]
     }
   ]

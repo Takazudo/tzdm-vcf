@@ -5,7 +5,7 @@
     "orderable_lines": 51,
     "fitted_lines": 51,
     "dnp_or_hand_fit_lines": 0,
-    "fitted_placements": 134,
+    "fitted_placements": 149,
     "dnp_placements": 0
   },
   "exclusions": [],
@@ -65,16 +65,16 @@
       ]
     },
     {
-      "line_id": "line-ptv09a-4025f-b103",
-      "mpn": "PTV09A-4025F-B103",
+      "line_id": "line-ptl30-10r0-103b2",
+      "mpn": "PTL30-10R0-103B2",
       "manufacturer": "Bourns",
-      "lcsc": "C7262626",
-      "package": "9 mm potentiometer, rear mount, 25 mm flat shaft (THT)",
+      "lcsc": "C17590043",
+      "package": "30 mm slide potentiometer, 45 x 9 mm body, 10 mm lever (THT)",
       "dnp": false,
-      "owner_skill": "component-bourns-ptv09a-4025f-b103",
+      "owner_skill": "component-bourns-ptl30-10r0-103b2",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "10 k linear panel potentiometer",
+      "function": "10 k linear 30 mm slide potentiometer with a red lamp in the lever",
       "placements": [
         {
           "board": "tzdm-vcf-3u",
@@ -85,21 +85,7 @@
           "board": "tzdm-vcf-3u",
           "refdes": "RV2",
           "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-ptv09a-4025f-b104",
-      "mpn": "PTV09A-4025F-B104",
-      "manufacturer": "Bourns",
-      "lcsc": "C5830005",
-      "package": "9 mm potentiometer, rear mount, 25 mm flat shaft (THT)",
-      "dnp": false,
-      "owner_skill": "component-bourns-ptv09a-4025f-b104",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "100 k linear panel potentiometer",
-      "placements": [
+        },
         {
           "board": "tzdm-vcf-3u",
           "refdes": "RV3",
@@ -108,16 +94,16 @@
       ]
     },
     {
-      "line_id": "line-rv09af-40-25k-b100k",
-      "mpn": "RV09AF-40-25K-B100K",
+      "line_id": "line-rv09af-40-25k-b100k-0c85",
+      "mpn": "RV09AF-40-25K-B100K-0C85",
       "manufacturer": "Alpha",
       "lcsc": "",
-      "package": "9 mm potentiometer, rear mount, 25 mm knurled shaft with a white line (THT)",
+      "package": "9 mm potentiometer, rear mount, 25 mm knurled shaft with a white line, centre click (THT)",
       "dnp": false,
-      "owner_skill": "component-alpha-rv09af-40-25k-b100k",
+      "owner_skill": "component-alpha-rv09af-40-25k-b100k-0c85",
       "identity_state": "UNRESOLVED",
       "source_state": "AVAILABLE",
-      "function": "small 100 k linear panel potentiometer without a knob",
+      "function": "small 100 k linear panel potentiometer with a centre click without a knob",
       "placements": [
         {
           "board": "tzdm-vcf-3u",
@@ -224,6 +210,11 @@
           "board": "tzdm-vcf-3u",
           "refdes": "U5",
           "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "U8",
+          "dnp": false
         }
       ]
     },
@@ -319,6 +310,21 @@
         {
           "board": "tzdm-vcf-3u",
           "refdes": "D402",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D501",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D502",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "D503",
           "dnp": false
         }
       ]
@@ -540,6 +546,35 @@
       ]
     },
     {
+      "line_id": "line-rc0603fr-072k2l",
+      "mpn": "RC0603FR-072K2L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114662",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "2.2 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R503",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R506",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R509",
+          "dnp": false
+        }
+      ]
+    },
+    {
       "line_id": "line-rc0603fr-074k7l",
       "mpn": "RC0603FR-074K7L",
       "manufacturer": "YAGEO",
@@ -637,6 +672,11 @@
           "board": "tzdm-vcf-3u",
           "refdes": "R403",
           "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R502",
+          "dnp": false
         }
       ]
     },
@@ -660,6 +700,11 @@
         {
           "board": "tzdm-vcf-3u",
           "refdes": "R216",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R501",
           "dnp": false
         }
       ]
@@ -960,6 +1005,26 @@
           "board": "tzdm-vcf-3u",
           "refdes": "R402",
           "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R504",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R505",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R507",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "R508",
+          "dnp": false
         }
       ]
     },
@@ -1002,16 +1067,16 @@
       ]
     },
     {
-      "line_id": "line-rc0603fr-073m32l",
-      "mpn": "RC0603FR-073M32L",
+      "line_id": "line-rc0603fr-071m5l",
+      "mpn": "RC0603FR-071M5L",
       "manufacturer": "YAGEO",
-      "lcsc": "C327396",
+      "lcsc": "C137773",
       "package": "0603",
       "dnp": false,
       "owner_skill": "component-yageo-rc-l-resistors",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "3.32 M 1 % resistor",
+      "function": "1.5 M 1 % resistor",
       "placements": [
         {
           "board": "tzdm-vcf-3u",
@@ -1337,6 +1402,16 @@
         {
           "board": "tzdm-vcf-3u",
           "refdes": "C409",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C501",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-vcf-3u",
+          "refdes": "C502",
           "dnp": false
         }
       ]
