@@ -1,5 +1,5 @@
 {
- "circuit_sha256": "18fdb779cd25ff20d88e494f447fc0e6e5d7083a999aefa74a700e0fb2a39ecf",
+ "circuit_sha256": "31a0ee69f3322bb103495e8a32fe5532bc36a2d968493f84611651ec35386cda",
  "models": [
   {
    "part": "OPA4197IPWR and OPA2197IDR (the model covers OPAx197)",
@@ -297,7 +297,7 @@
    "status": "PASS",
    "found": {
     "largest change of LP, BP or HP, dB": 0.00021,
-    "OUT with GAIN at zero, dB": -98.9,
+    "OUT with GAIN at zero, dB": -99.0,
     "note": "the model has a floor of -100 dB, the listed maximum attenuation; stray coupling is not in it"
    }
   },
@@ -307,7 +307,7 @@
    "found": {
     "largest error, % of full scale": 0.0,
     "GAIN, worst case of resistors and matching, % of full scale": {
-     "SSI2164": 2.09,
+     "SSI2164": 2.08,
      "V2164": 2.08
     }
    }
@@ -337,7 +337,7 @@
    "limit": "OUT 80 dB or more down with GAIN at zero (1 % end resistance, depth centred) and with a CV that pulls below zero",
    "status": "PASS",
    "found": {
-    "GAIN at zero, dB": -97.7,
+    "GAIN at zero, dB": -97.8,
     "CV below zero, dB": -97.9
    }
   },
@@ -368,10 +368,10 @@
    "limit": "GAIN CV steps over the whole range, also from far below and above it, settle to 90 % within 100 us; gain never above 1.1, no oscillation",
    "status": "PASS",
    "found": {
-    "0 to 5 V, 90 %, us": 16.1,
-    "5 to 0 V, 90 %, us": 22.9,
+    "0 to 5 V, 90 %, us": 16.7,
+    "5 to 0 V, 90 %, us": 22.1,
     "-5 to 10 V, 90 %, us": 10.8,
-    "10 to -5 V, 90 %, us": 12.6,
+    "10 to -5 V, 90 %, us": 12.5,
     "highest gain": 1.025
    }
   },
@@ -557,7 +557,7 @@
    "found": {
     "lowest, degrees": 69.2,
     "at": "GAIN, V2164, 500 kHz, 5 pF, gain 0.99",
-    "highest, degrees": 76.5,
+    "highest, degrees": 77.3,
     "cases": 96
    }
   },

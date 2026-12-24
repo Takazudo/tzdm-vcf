@@ -56,7 +56,7 @@ LINES = {
     '50k': _r('50k 0.1%', 'RT0603BRD0750KL', 'C861451'), '51k': _r('51k 0.1%', 'RT0603BRD0751KL', 'C861458'),
     '60.4k': _r('60.4k 0.1%', 'RT0603BRD0760K4L', 'C861495'), '63.4k': _r('63.4k 0.1%', 'RT0603BRD0763K4L', 'C326723'),
     '100k': _r('100k 1%', 'RC0603FR-07100KL', 'C14675'), '110k': _r('110k 0.1%', 'RT0603BRD07110KL', 'C326736'),
-    '499k': _r('499k 1%', 'RC0603FR-07499KL', 'C131054'), '3.32M': _r('3.32M 1%', 'RC0603FR-073M32L', 'C327396'), '1.5k-out': _r('1.5k 1% 0.5W', 'RC1206FR-7W1K5L', 'C4049550', R1206),
+    '499k': _r('499k 1%', 'RC0603FR-07499KL', 'C131054'), '1.5M': _r('1.5M 1%', 'RC0603FR-071M5L', 'C137773'), '1.5k-out': _r('1.5k 1% 0.5W', 'RC1206FR-7W1K5L', 'C4049550', R1206),
     '4.7p': ('C', '4.7p 50V C0G', C0603, 'CC0603CRNPO9BN4R7', 'YAGEO', 'C282071'),
     '15p': ('C', '15p 50V C0G', C0603, 'CC0603JRNPO9BN150', 'YAGEO', 'C107037'),
     '22p': ('C', '22p 50V C0G', C0603, 'CC0603JRNPO9BN220', 'YAGEO', 'C105620'),
@@ -183,7 +183,7 @@ def cv_depth(b: _Builder, cv: str, wiper: str, out: str) -> None:
 
 
 def amplifier(b: _Builder, chip: str, cells: tuple[int, int], control: tuple[str, ...], source: str, out: str, key: str,
-              ohms: str = '46.4k', dead: str = '3.32M') -> None:
+              ohms: str = '46.4k', dead: str = '1.5M') -> None:
     """Gain = (sum of the control voltages / ohms - 5 V / dead) / (5 V / 51 k), limited to 0 and 1, of a current into the node out.
 
     cells: (reference, audio) of one chip. The servo turns the reference cell until its current equals the current into S, and the

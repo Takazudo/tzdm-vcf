@@ -771,7 +771,7 @@ def silence(run):
 def depth(run):
     def one(c):
         chip, name, level_, travel = c
-        return [float(g) for g in amp_sweep(name, 0, 5, 5, level_, travel, chip=chip, end=0.01)[1]]
+        return [float(g) for g in amp_sweep(name, 0, 5, 5, level_, travel, chip=chip)[1]]
     cases = [(chip, n, *c) for chip in CHIPS for n in AMPLIFIER for c in ((0.0, 1.0), (1.0, 0.0), (0.5, 0.5))]
     rows = dict(zip(cases, run(one, cases)))
     top = {'GAIN': 0.97, 'RES': 2.05}

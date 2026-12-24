@@ -21739,7 +21739,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "3.32M 1%"
+		(property "Value" "1.5M 1%"
 			(at 0 -1.43 180)
 			(layer "B.Fab")
 			(uuid "dcd65013-3b17-5a9e-8b46-6808f97eb189")
@@ -21788,7 +21788,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0603FR-073M32L"
+		(property "MPN" "RC0603FR-071M5L"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -21810,7 +21810,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C327396"
+		(property "LCSC" "C137773"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
