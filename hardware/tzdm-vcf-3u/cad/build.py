@@ -54,10 +54,10 @@ LABELS = [
     ('OUT', 32.92, 78.3, 0),
     ('FREQ', 18.1, 17.7, 0),
     ('RES', 18.23, 37.5, 0),
-    ('GAIN', 17.85, 57.8, 90),
+    ('GAIN', 16, 54, 90),
     ('FREQ CV depth', 33, 17.68, 90),
-    ('RES CV depth', 33.55, 29.7, 0),
-    ('GAIN CV depth', 33, 57.65, 90),
+    ('RES CV depth', 34, 40.25, 0),
+    ('GAIN CV depth', 34.3, 57.65, 90),
     ('SCALE', 34.98, 50.7, 0),
     ('CW +', 37.2, 47.68, 90),
     ('PTC', 26.85, 64.1, 90),
@@ -105,8 +105,7 @@ def draw_panel():
     T.outline(panel, 0, 0, L.PANEL_W, L.PANEL_H)
     for ref, (x, y, _) in L.FRONT.items():
         T.npth(panel, f'B{ref}', x, y, L.BORES[T.spec.placed()[ref]['footprint']], ref)
-    for ref, (x, y) in L.FIX.items():
-        A.slot_on(panel, ref, x, y, L.FIX_L, L.FIX_D)
+    A.screws_on(panel, FACE)
     A.print_on(panel, FACE)
     return panel
 

@@ -15,10 +15,12 @@ GND, VCC, VEE, P5V, N5V = 'GND', 'VCC', 'VEE', '+5V', '-5V'
 
 R0603, R1206, C0603, C1206 = 'R_0603_1608Metric', 'R_1206_3216Metric', 'C_0603_1608Metric', 'C_1206_3216Metric'
 JACK_FP, POT_FP = 'Jack_3.5mm_QingPu_WQP518MA', 'PTV09A-4020F'
+SMALL_FP = 'Potentiometer_Alpha_RV09AF-40'                  # the small potentiometer: its knurled shaft is the knob
+POT_FPS = (POT_FP, SMALL_FP)
 POWER_FP, TRIM_FP = 'IDC-Header_2x05_XUNPU_Vertical', 'Potentiometer_Bourns_TC33X_Vertical'
 
 # Parts that stand on the front of the board. Everything else stands on the rear.
-FRONT_FP = {JACK_FP, POT_FP}
+FRONT_FP = {JACK_FP, *POT_FPS}
 THROUGH_FP = FRONT_FP | {POWER_FP}
 
 
@@ -31,6 +33,7 @@ LINES = {
     'jack': ('WQP518MA', 'WQP518MA', JACK_FP, 'WQP518MA', 'Qingpu', ''),
     'pot10k': ('PTV09A', '10k linear', POT_FP, 'PTV09A-4025F-B103', 'Bourns', 'C7262626'),
     'pot100k': ('PTV09A', '100k linear', POT_FP, 'PTV09A-4025F-B104', 'Bourns', 'C5830005'),
+    'small100k': ('RV09AF', '100k linear', SMALL_FP, 'RV09AF-40-25K-B100K', 'Alpha', ''),
     'trim': ('TC33X', '10k', TRIM_FP, 'TC33X-2-103E', 'Bourns', 'C719176'),
     'power': ('Conn_02x05_Odd_Even', 'IDC2.54-01-05PZS', POWER_FP, 'IDC2.54-01-05PZS', 'XUNPU', 'C7501626'),
     'vca': ('SSI2164', 'SSI2164', 'SOIC-16_3.9x9.9mm_P1.27mm', 'SSI2164S-TU', 'Sound Semiconductor', ''),
@@ -73,8 +76,8 @@ OUTPUTS = ('J5', 'J6', 'J7', 'J8')
 INPUTS = tuple(j for j in JACKS if j not in OUTPUTS)
 # reference: (name, kind, counter-clockwise end, wiper, clockwise end)
 POTS = {'RV1': ('FREQ', 'pot10k', GND, 'FREQ_W', P5V), 'RV2': ('RES', 'pot10k', GND, 'RES_W', P5V), 'RV3': ('GAIN', 'pot100k', GND, 'GAIN_W', P5V),
-        'RV4': ('FREQ CV depth', 'pot100k', GND, 'DEPTHF_W', 'FREQ_CV'), 'RV5': ('RES CV depth', 'pot100k', GND, 'DEPTHR_W', 'RES_CV'),
-        'RV6': ('GAIN CV depth', 'pot100k', GND, 'DEPTHG_W', 'GAIN_CV')}
+        'RV4': ('FREQ CV depth', 'small100k', GND, 'DEPTHF_W', 'FREQ_CV'), 'RV5': ('RES CV depth', 'small100k', GND, 'DEPTHR_W', 'RES_CV'),
+        'RV6': ('GAIN CV depth', 'small100k', GND, 'DEPTHG_W', 'GAIN_CV')}
 TRIMMER = 'RV7'                    # SCALE, on the rear
 
 # OPA4197 TSSOP-14 sections: (output, inverting, non-inverting); section 5 is the supply pair 4 and 11.
