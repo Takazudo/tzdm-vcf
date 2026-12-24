@@ -1,5 +1,5 @@
 {
- "circuit_sha256": "34fe243bb750518b51a70f4b93eb2c794f89eacd1f1558ffa959cf9274034344",
+ "circuit_sha256": "18fdb779cd25ff20d88e494f447fc0e6e5d7083a999aefa74a700e0fb2a39ecf",
  "models": [
   {
    "part": "OPA4197IPWR and OPA2197IDR (the model covers OPAx197)",
@@ -15,7 +15,7 @@
  "conditions": "Digital simulation; nothing was measured. The op amps are a simple 10 MHz model except in the phase margin gates, where the amplifier under test uses the TI model. The diodes are fits to the data sheets.",
  "gates": {
   "cutoff_range": {
-   "limit": "cutoff with the FREQ knob and no CV: 20 Hz or less to 17 kHz or more, nominal parts, both chips; the spread over tolerances and pot ends is reported",
+   "limit": "cutoff with the FREQ slider and no CV: 20 Hz or less to 17 kHz or more, nominal parts, both chips; the spread over tolerances and track ends is reported",
    "status": "PASS",
    "found": {
     "lowest and highest cutoff, Hz": {
@@ -28,11 +28,11 @@
       17331.4
      ]
     },
-    "with 500 ohm left at both ends of the pot, Hz": [
-     27.6,
-     12285.9
+    "with 20 ohm left at both ends of the track, Hz": [
+     19.8,
+     17569.5
     ],
-    "shift at mid knob by each tolerance, octaves": {
+    "shift at mid travel by each tolerance, octaves": {
      "180 pF, 5 %": 0.065,
      "compensation resistor, 1 %": 0.044,
      "resistors of the FREQ sum, 0.1 %": -0.015,
@@ -66,12 +66,12 @@
    }
   },
   "res_zero": {
-   "limit": "RES at zero: Q 0.45 to 0.55 over tolerances and with 500 ohm left at the end of the pot",
+   "limit": "RES at zero: Q 0.45 to 0.55 over tolerances and with 20 ohm left at the end of the track",
    "status": "PASS",
    "found": {
     "Q, nominal": 0.5,
-    "with 500 ohm left": 0.528,
-    "and 1 % resistors in the worst direction": 0.53,
+    "with 20 ohm left": 0.5,
+    "and 1 % resistors in the worst direction": 0.5,
     "gain of the RES CV depth at its centre": "a CV can still open the resonance"
    }
   },
@@ -296,7 +296,7 @@
    "limit": "GAIN moves LP, BP and HP by 0.01 dB or less, and OUT is 80 dB or more down at zero",
    "status": "PASS",
    "found": {
-    "largest change of LP, BP or HP, dB": 0.00017,
+    "largest change of LP, BP or HP, dB": 0.00021,
     "OUT with GAIN at zero, dB": -98.9,
     "note": "the model has a floor of -100 dB, the listed maximum attenuation; stray coupling is not in it"
    }
@@ -307,18 +307,18 @@
    "found": {
     "largest error, % of full scale": 0.0,
     "GAIN, worst case of resistors and matching, % of full scale": {
-     "SSI2164": 2.06,
-     "V2164": 2.06
+     "SSI2164": 2.09,
+     "V2164": 2.08
     }
    }
   },
   "limit_one": {
-   "limit": "GAIN 0.97 to 1.03 at full knob and far above the limit, over tolerances and pot end resistance",
+   "limit": "GAIN 0.97 to 1.03 with the slider fully up and far above the limit, over tolerances and track end resistance",
    "status": "PASS",
    "found": {
     "lowest and highest": {
      "SSI2164": [
-      0.9999,
+      1.005,
       1.0254
      ],
      "V2164": [
@@ -330,14 +330,14 @@
      "SSI2164": 1.0151,
      "V2164": 0.9805
     },
-    "control voltage at the limit, mV": 1.32
+    "control voltage at the limit, mV": 0.07
    }
   },
   "silence": {
    "limit": "OUT 80 dB or more down with GAIN at zero (1 % end resistance, depth centred) and with a CV that pulls below zero",
    "status": "PASS",
    "found": {
-    "GAIN at zero, dB": -97.6,
+    "GAIN at zero, dB": -97.7,
     "CV below zero, dB": -97.9
    }
   },
@@ -353,11 +353,11 @@
      0.0,
      2.233
     ],
-    "GAIN, depth left and knob full, gain at 0 and 5 V": [
+    "GAIN, depth left and slider full, gain at 0 and 5 V": [
      1.015,
      0.0
     ],
-    "RES, depth left and knob full, gain at 0 and 5 V": [
+    "RES, depth left and slider full, gain at 0 and 5 V": [
      2.233,
      0.0
     ],
@@ -368,11 +368,11 @@
    "limit": "GAIN CV steps over the whole range, also from far below and above it, settle to 90 % within 100 us; gain never above 1.1, no oscillation",
    "status": "PASS",
    "found": {
-    "0 to 5 V, 90 %, us": 15.8,
-    "5 to 0 V, 90 %, us": 23.6,
-    "-5 to 10 V, 90 %, us": 10.5,
+    "0 to 5 V, 90 %, us": 16.1,
+    "5 to 0 V, 90 %, us": 22.9,
+    "-5 to 10 V, 90 %, us": 10.8,
     "10 to -5 V, 90 %, us": 12.6,
-    "highest gain": 1.024
+    "highest gain": 1.025
    }
   },
   "ramp": {
@@ -438,7 +438,7 @@
      "RES 0.7": 0.0,
      "RES 1": 5.086
     },
-    "largest mean value then, V": 0.126,
+    "largest mean value then, V": 0.118,
     "the peak at BP loses 1 % from this input at the cutoff, V peak": {
      "RES 0": 11,
      "RES 0.5": 4,
@@ -517,7 +517,7 @@
     "RES at zero, LP, BP, HP, uV": {
      "SSI2164": [
       219.2,
-      126.4,
+      126.3,
       225.5
      ],
      "V2164": [
@@ -528,14 +528,14 @@
     },
     "Q 10, LP, BP, HP, uV": {
      "SSI2164": [
-      413.3,
-      409.4,
-      418.5
+      399.4,
+      395.0,
+      404.8
      ],
      "V2164": [
-      368.8,
-      365.3,
-      373.5
+      356.4,
+      352.5,
+      361.2
      ]
     },
     "OUT with GAIN full and at zero, uV": {
@@ -557,7 +557,7 @@
    "found": {
     "lowest, degrees": 69.2,
     "at": "GAIN, V2164, 500 kHz, 5 pF, gain 0.99",
-    "highest, degrees": 76.1,
+    "highest, degrees": 76.5,
     "cases": 96
    }
   },
@@ -577,7 +577,7 @@
     "BP with 10 nF at the jacks": 62.6,
     "LP with 10 nF at the jacks": 62.4,
     "D, RES full": 79.2,
-    "D, limiter on": 65.5,
+    "D, limiter on": 65.7,
     "D, limiter on, other half": 65.5,
     "FREQ CV depth, knob at 0%": 74.2,
     "FREQ CV depth, knob at 50%": 75.9,
@@ -588,23 +588,32 @@
     "GAIN CV depth, knob at 0%": 74.2,
     "GAIN CV depth, knob at 50%": 75.9,
     "GAIN CV depth, knob at 100%": 76.5,
-    "FREQ sum, knob at 0%": 67.0,
-    "FREQ sum, knob at 50%": 67.0,
-    "FREQ sum, knob at 100%": 67.0,
-    "FREQ amplifier, SSI2164, knob at 0%": 129.4,
-    "FREQ amplifier, SSI2164, knob at 50%": 130.1,
-    "FREQ amplifier, SSI2164, knob at 90%": 132.0,
-    "FREQ amplifier, SSI2164, knob at 100%": 135.5,
-    "FREQ amplifier, V2164, knob at 0%": 131.9,
-    "FREQ amplifier, V2164, knob at 50%": 132.0,
-    "FREQ amplifier, V2164, knob at 90%": 133.1,
-    "FREQ amplifier, V2164, knob at 100%": 135.2,
+    "FREQ sum, slider at 0%": 67.0,
+    "FREQ sum, slider at 50%": 67.0,
+    "FREQ sum, slider at 100%": 67.0,
+    "FREQ amplifier, SSI2164, slider at 0%": 129.4,
+    "FREQ amplifier, SSI2164, slider at 50%": 130.1,
+    "FREQ amplifier, SSI2164, slider at 90%": 132.0,
+    "FREQ amplifier, SSI2164, slider at 100%": 135.5,
+    "FREQ amplifier, V2164, slider at 0%": 131.9,
+    "FREQ amplifier, V2164, slider at 50%": 132.0,
+    "FREQ amplifier, V2164, slider at 90%": 133.1,
+    "FREQ amplifier, V2164, slider at 100%": 135.2,
     "OUT, 0 nF": 72.0,
     "OUT, 0.1 nF": 75.6,
     "OUT, 1 nF": 75.8,
     "OUT, 10 nF": 75.8,
     "OUT into 1 k": 74.4,
-    "-5 V reference": 74.6
+    "-5 V reference": 74.6,
+    "FREQ lamp, lit": 63.6,
+    "FREQ lamp, dark": 62.9,
+    "RES lamp, lit": 68.2,
+    "RES lamp, dark": 68.8,
+    "GAIN lamp, lit": 68.2,
+    "GAIN lamp, dark": 68.8,
+    "FREQ lamp, follower at 0.8 V": 65.2,
+    "FREQ lamp, follower at 1.5 V": 65.2,
+    "FREQ lamp, follower at 2.2 V": 65.1
    }
   },
   "whole": {
@@ -620,8 +629,8 @@
    "status": "PASS",
    "found": {
     "load, mA": [
-     1.21,
-     2.24
+     1.91,
+     2.89
     ],
     "capacitor with tolerances, uF": [
      6.1,
@@ -636,8 +645,8 @@
    "status": "PASS",
    "found": {
     "largest difference from the settled state, mV": 0.0,
-    "settled after the end of the ramp, ms": 1.2,
-    "lowest control voltage, mV": -4.6,
+    "settled after the end of the ramp, ms": 1.1,
+    "lowest control voltage, mV": -4.57,
     "note": "the models of the chips are ideal below their supply range: real start-up, brown-out and one missing rail stay bench items"
    }
   },
@@ -659,17 +668,60 @@
     "depth pot, mW": 1.44
    }
   },
+  "lamps": {
+   "limit": "lamps: 0.8 to 1.5 mA with a slider fully up, 0.05 mA or less at its lower end and with a negative CV there; each follows its CV; 10 mA or less at every extreme",
+   "status": "PASS",
+   "found": {
+    "FREQ, mA": {
+     "up, middle, down": [
+      0.88,
+      0.414,
+      0.007
+     ],
+     "down with a CV of -5 and 5 V": [
+      -0.42,
+      0.435
+     ],
+     "up with a CV of 12 V": 0.91
+    },
+    "RES, mA": {
+     "up, middle, down": [
+      1.133,
+      0.708,
+      0.006
+     ],
+     "down with a CV of -5 and 5 V": [
+      -1.108,
+      1.12
+     ],
+     "up with a CV of 12 V": 3.76
+    },
+    "GAIN, mA": {
+     "up, middle, down": [
+      1.133,
+      0.533,
+      0.002
+     ],
+     "down with a CV of -5 and 5 V": [
+      -1.112,
+      1.116
+     ],
+     "up with a CV of 12 V": 3.75
+    }
+   }
+  },
   "supply_current": {
    "limit": "70 mA or less per rail by data sheet maxima, below the 120 mA hold current of the fuse at 50 C",
    "status": "PASS",
    "found": {
-    "+12 V, mA": 40.2,
-    "-12 V, mA": 38.0,
+    "+12 V, mA": 50.1,
+    "-12 V, mA": 45.0,
     "typical, mA": [
-     28.7,
-     27.0
+     36.6,
+     32.0
     ],
-    "fuse and Schottky at the highest fuse resistance, V": 0.53,
+    "of that the three lamps fully lit, mA": 3.2,
+    "fuse and Schottky at the highest fuse resistance, V": 0.58,
     "note": "without signal and load current; each shorted output adds up to 8 mA to one rail"
    }
   }

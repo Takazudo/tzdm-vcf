@@ -2,9 +2,9 @@
   "receipt_version": 1,
   "identity": {
     "asset_id": "geom-rv09af-40-25k",
-    "record_id": "rec-rv09af-40-25k-b100k",
+    "record_id": "rec-rv09af-40-25k-b100k-0c85",
     "manufacturer": "Alpha",
-    "mpn": "RV09AF-40-25K-B100K",
+    "mpn": "RV09AF-40-25K-B100K-0C85",
     "package": "Potentiometer_Alpha_RV09AF-40",
     "variant_notes": "Parametric geometry for fit checks and views; not vendor CAD"
   },
@@ -37,7 +37,7 @@
   "derivation": {
     "derived": true,
     "input_sha256": {
-      "src-rv09af-40-25k-b100k-ds": "a3d0411d0741e40db88ee6cdf95141637552b7b5e7eda0ca84b715ace147c9ec",
+      "src-rv09af-40-25k-b100k-0c85-ds": "a3d0411d0741e40db88ee6cdf95141637552b7b5e7eda0ca84b715ace147c9ec",
       "hardware/shared/lib/tzdm-vcf.pretty/Potentiometer_Alpha_RV09AF-40.kicad_mod": "d5c034c403cb1e60748b2fcf7820ce7636b564057184954814b4a0f911eda9f3"
     },
     "tool": "hardware/shared/gen/model_geometry.py",

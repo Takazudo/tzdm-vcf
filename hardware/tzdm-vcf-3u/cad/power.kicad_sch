@@ -1807,7 +1807,7 @@
     (property "MPN" "REF5050AIDGKR" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
     (property "Manufacturer" "Texas Instruments" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
     (property "LCSC" "C194571" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
-    (property "Role" "5 V reference for the knobs and cells" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "5 V reference for the controls and cells" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
     (pin "1" (uuid "c8dca000-c7b9-546a-8a5d-f441956ccb58"))
     (pin "2" (uuid "9aed5c81-0a7e-5065-8335-0b6a8d422ca3"))
     (pin "3" (uuid "1e9d5661-c354-560a-8ab1-621d622b79d9"))

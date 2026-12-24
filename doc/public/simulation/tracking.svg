@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" font-family="system-ui, sans-serif" font-size="13">
 <title>Error of the oscillation against exact octaves, simulated</title>
-<desc>Simulated, not measured. Circuit 34fe243bb750518b51a70f4b93eb2c794f89eacd1f1558ffa959cf9274034344</desc>
+<desc>Simulated, not measured. Circuit 18fdb779cd25ff20d88e494f447fc0e6e5d7083a999aefa74a700e0fb2a39ecf</desc>
 <rect width="640" height="380" rx="6" fill="#ffffff"/>
 <text x="60.0" y="26.0" fill="#1f2328" font-weight="600">Oscillation at full RES, FREQ CV at one octave per volt</text>
 <line x1="60" x2="610" y1="320.0" y2="320.0" stroke="#d8dee4"/>
@@ -33,7 +33,7 @@
 <polyline points="69.2,158.5 136.0,164.0 202.9,164.7 269.7,164.0 336.5,164.4 403.4,169.0 470.2,182.8 537.1,214.1 603.9,274.5" fill="none" stroke="#c2571a" stroke-width="2" stroke-linejoin="round"/>
 <line x1="248.7" x2="266.7" y1="44" y2="44" stroke="#c2571a" stroke-width="3"/>
 <text x="272.7" y="48.0" fill="#1f2328">250 kHz cell</text>
-<polyline points="69.2,152.9 136.0,161.4 202.9,164.2 269.7,164.0 336.5,161.5 403.4,156.6 470.2,147.8 537.1,132.1 603.9,102.3" fill="none" stroke="#3a8a4d" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="69.2,152.9 136.0,161.4 202.9,164.2 269.7,164.0 336.5,161.5 403.4,156.6 470.2,147.9 537.1,132.1 603.9,102.3" fill="none" stroke="#3a8a4d" stroke-width="2" stroke-linejoin="round"/>
 <line x1="429.3" x2="447.3" y1="44" y2="44" stroke="#3a8a4d" stroke-width="3"/>
 <text x="453.3" y="48.0" fill="#1f2328">1000 kHz cell</text>
 </svg>
