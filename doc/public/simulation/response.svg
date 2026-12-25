@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" font-family="system-ui, sans-serif" font-size="13">
 <title>LP, BP and HP at a cutoff of 1 kHz with RES at zero, simulated</title>
-<desc>Simulated, not measured. Circuit 0db40c4c70a678c45baab9a2a4012733d09eaed05a320bd34fa46ce1a1466f1d</desc>
+<desc>Simulated, not measured. Circuit e633b3369c24dd12bc9a19181aec5410b4b4937749ce121b56b6dc70200de074</desc>
 <rect width="640" height="380" rx="6" fill="#ffffff"/>
 <text x="60.0" y="26.0" fill="#1f2328" font-weight="600">Cutoff 1 kHz, RES at zero</text>
 <line x1="60" x2="610" y1="320.0" y2="320.0" stroke="#d8dee4"/>
