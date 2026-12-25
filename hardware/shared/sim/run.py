@@ -296,7 +296,7 @@ def spice(text: str, seconds: float = 300) -> list:
 
 # --- measurements -------------------------------------------------------------------------------------------------------------------
 
-R = {r: value(p['value']) for r, p in PLACED.items() if r[0] in 'RC' and r[1] != 'V' and p['MPN'] != 'WQP518MA'}
+R = {r: value(p['value']) for r, p in PLACED.items() if r[0] in 'RC' and r[1] != 'V' and p['MPN'] != 'HYCW-PJ301CM-146B'}
 
 
 def _find(a: str, b: str) -> str:

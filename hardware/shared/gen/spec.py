@@ -14,7 +14,7 @@ FOLDER = {BOARD: f'hardware/{BOARD}'}
 GND, VCC, VEE, P5V, N5V = 'GND', 'VCC', 'VEE', '+5V', '-5V'
 
 R0603, R1206, C0603, C1206 = 'R_0603_1608Metric', 'R_1206_3216Metric', 'C_0603_1608Metric', 'C_1206_3216Metric'
-JACK_FP = 'Jack_3.5mm_QingPu_WQP518MA'
+JACK_FP = 'Jack_3.5mm_HOAUC_PJ301CM'
 SMALL_FP = 'Potentiometer_Alpha_RV09AF-40'                  # the small potentiometer: its knurled shaft is the knob
 SLIDER_FP = 'Slider_Bourns_PTL30'
 POT_FPS = (SMALL_FP,)
@@ -31,7 +31,7 @@ def _r(value, mpn, lcsc, fp=R0603):
 
 # kind: (symbol, value, footprint, MPN, manufacturer, LCSC code; empty = none adopted)
 LINES = {
-    'jack': ('WQP518MA', 'WQP518MA', JACK_FP, 'WQP518MA', 'Qingpu', ''),
+    'jack': ('PJ301CM', 'PJ301CM', JACK_FP, 'HYCW-PJ301CM-146B', 'HOAUC', 'C56407603'),
     'slider': ('PTL30', '10k linear, red lamp', SLIDER_FP, 'PTL30-10R0-103B2', 'Bourns', 'C17590043'),
     'small100k': ('RV09AF', '100k linear, centre click', SMALL_FP, 'RV09AF-40-25K-B100K-0C85', 'Alpha', ''),
     'trim': ('TC33X', '10k', TRIM_FP, 'TC33X-2-103E', 'Bourns', 'C719176'),

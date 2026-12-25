@@ -1,5 +1,9 @@
 {
   "sources": {
+    "tzdm-central": {
+      "repository": "https://github.com/Takazudo/tzdm-central",
+      "commit": "70f7b1be24107650977f50a60f91b6d41b603843"
+    },
     "tzdm-mix4": {
       "repository": "https://github.com/Takazudo/tzdm-mix4",
       "commit": "206954c946e6b12f65245ddc3a856bcd42a0e29d"
@@ -134,8 +138,8 @@
       "sha256": "40c266c39b18cb47b6c90a71e8337a636fad67e87665ba85df1dcfb8b4234edc",
       "generated_by": "hardware/shared/gen/model_geometry.py"
     },
-    "tzdm-vcf.3dshapes/Jack_3.5mm_QingPu_WQP518MA.wrl": {
-      "sha256": "987378ee053d05a1616b163e5b1b34d9805c0922c3e24326e3bff1375d03fe21",
+    "tzdm-vcf.3dshapes/Jack_3.5mm_HOAUC_PJ301CM.wrl": {
+      "sha256": "a4f97f33c113bfe59a792e533f8d9336822ed6a6e092e4881c125094d0fa21da",
       "generated_by": "hardware/shared/gen/model_geometry.py"
     },
     "tzdm-vcf.3dshapes/Potentiometer_Alpha_RV09AF-40.wrl": {
@@ -147,10 +151,11 @@
       "generated_by": "hardware/shared/gen/model_geometry.py"
     },
     "tzdm-vcf.kicad_sym": {
-      "sha256": "f9fe0c3ab811387f7fba249c10b9538f6917d742e0c438ba9d637cd176f302fd",
+      "sha256": "40fd85c063b575c68efcfcb4bfd893a9d3f88c6a6beeaaf87f16155d9d68c21b",
       "from": "symbols of the source repositories",
       "source_sha256": {
         "tzdm-ar: hardware/shared/lib/tzdm-ar.kicad_sym": "50b5c1547fdcce9ab7ec06e7101f585c2054c6d297ca7363de3e6b723b084247",
+        "tzdm-central: catalog/symbols/PJ301CM.kicad_sym": "d4b58b979c27fb46516cf642e64c9895b140e1aa42c5e3742135ed145b174ac7",
         "tzdm-mix4: hardware/shared/lib/tzdm-mix4.kicad_sym": "035974e9b332cae1451ec80add0af65994817cdb8a5afd8320d9b43da20a89d6",
         "tzdm-osc: hardware/shared/lib/tzdm-osc.kicad_sym": "54b14166dc2f4b27cac79dc7a37c57f27c691c01e1b40bde446fda3f0e7d4fb4",
         "tzdm-scopes: hardware/shared/lib/tzdm-scopes.kicad_sym": "0cf9823e970cd1b08525956f82442df23aab8a7f0967d28c477d671d63d670f2"
@@ -184,11 +189,11 @@
       "source_sha256": "6548c5010bf977503fa923a13aeee04aedf21a4cf7e7de771a3fd9817333d6af",
       "change": "library name only"
     },
-    "tzdm-vcf.pretty/Jack_3.5mm_QingPu_WQP518MA.kicad_mod": {
-      "sha256": "05d3543e05d8f45e109bc32bafe8344770d7e821d3ce19bb473d5d91aa9440ee",
-      "repository": "tzdm-mix4",
-      "from": "hardware/shared/lib/tzdm-mix4.pretty/Jack_3.5mm_QingPu_WQP518MA.kicad_mod",
-      "source_sha256": "6b332545cff3ef62ea00c4f7b4c5ea3b8d690c4ce8567e3face2225c00e8c267",
+    "tzdm-vcf.pretty/Jack_3.5mm_HOAUC_PJ301CM.kicad_mod": {
+      "sha256": "76d88ef6f6aed3eae837ac01bb8296ab535caba2d5a08c6998094d7fd4b1a44c",
+      "repository": "tzdm-central",
+      "from": "catalog/footprints/Jack_3.5mm_HOAUC_PJ301CM.kicad_mod",
+      "source_sha256": "54e98d358efac0b91c049ef4975e6bb1cbdffc0bea6418643366aabb75af535e",
       "change": "library name only"
     },
     "tzdm-vcf.pretty/MSOP-8_3x3mm_P0.65mm.kicad_mod": {
