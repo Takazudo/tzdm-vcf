@@ -223,7 +223,7 @@ def deck(control: str, knobs=None, sources=None, bus=12.0, celsius=25.0, chip='S
             travel = min(max(travel, stop), 1 - stop)
             lines += [f'R{ref}A {one} {two} {total * travel:g}', f'R{ref}B {two} {at(ref, "3")} {total * (1 - travel):g}']
             if ref in spec.LAMPS and (not sheets or 'lamps' in sheets):
-                lines.append(f'D{ref} {at(ref, "L")} {at(ref, "E")} D_LAMP')
+                lines.append(f'D{ref} {at(ref, "B")} {at(ref, "E")} D_LAMP')
         elif ref == 'P1':
             continue
         elif kind == 'TFPT0603L1001FV':
@@ -396,7 +396,7 @@ def tone(hertz: float, cycles: int = 60, steps: int = 200, kick: float = 0.1, ou
 
 FAMILY = {'servog': ('gain',), 'cvdg': ('depthG',), 'drive': ('gain',), 'servor': ('resonance',), 'cvdr': ('depthR',), 'd': ('resonance',),
           'fsum': ('frequency',), 'vcf_drv': ('frequency',), 'cvdf': ('depthF',), 'n5v': ('inverter',),
-          **dict.fromkeys(('freq_l', 'res_l', 'gain_l', 'vcf_b'), ('lamps',))}
+          **dict.fromkeys(('freq_b', 'res_b', 'gain_b', 'vcf_b'), ('lamps',))}
 
 
 def margin(out: str, **kw) -> float:
@@ -409,7 +409,7 @@ def margin(out: str, **kw) -> float:
     # Around a lamp the voltages of the simple model are the start, and the slider moves instead of the CV.
     hint = ''
     if kw['sheets'] == ('lamps',):
-        nets = [f'{n.lower()}_{x}' for n in ('FREQ', 'RES', 'GAIN') for x in 'lem'] + ['vcf_b']
+        nets = [f'{n.lower()}_{x}' for n in ('FREQ', 'RES', 'GAIN') for x in 'bem'] + ['vcf_b']
         volts = point(' '.join(f'v({n})' for n in nets), **{k: v for k, v in kw.items() if k != 'strays'})
         hint = '.nodeset ' + ' '.join(f'v({n})={v:.6g}' for n, v in [*zip(nets, volts), (f'{out}_amp', volts[nets.index(out)])]) + '\n'
     for shift, start in itertools.product((0, 0.1, 0.3, -0.2, 0.5, -0.4, 1.0), (hint, '') if hint else ('',)):
@@ -933,7 +933,7 @@ def signal_margins(run, strays=None) -> dict:
     cases |= {f'OUT, {c * 1e9:g} nF': ('drive', {'cable': c, 'knobs': {'GAIN': 1.0}}) for c in (0, 1e-10, 1e-9, 1e-8)} | {'OUT into 1 k': ('drive', {'load': 1e3, 'knobs': {'GAIN': 1.0}}), '-5 V reference': ('n5v', {})}
     # The model finds no operating point of the follower below 0.7 V. Its loop hardly depends on the voltage.
     dark = {'sources': {}, 'drive': {'cvdr': 'DC -4', 'cvdg': 'DC -4', 'vcf': 'DC 3'}}
-    cases |= {f'{n} lamp, {state}': (f'{n.lower()}_l', kw) for n in ('FREQ', 'RES', 'GAIN')
+    cases |= {f'{n} lamp, {state}': (f'{n.lower()}_b', kw) for n in ('FREQ', 'RES', 'GAIN')
               for state, kw in (('lit', {'knobs': {'RES': 0.6, 'GAIN': 0.6}, 'drive': {'vcf': 'DC 0.5'}}), ('dark', dark))}
     cases |= {f'FREQ lamp, follower at {v} V': ('vcf_b', {'drive': {'vcf': f'DC {v}'}}) for v in (0.8, 1.5, 2.2)}
     return dict(zip(cases, run(lambda c: round(margin(c[0], strays=strays, **c[1]), 1), cases.values())))

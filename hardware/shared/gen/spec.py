@@ -78,8 +78,8 @@ INPUTS = tuple(j for j in JACKS if j not in OUTPUTS)
 POTS = {'RV1': ('FREQ', 'slider', GND, 'FREQ_W', P5V), 'RV2': ('RES', 'slider', GND, 'RES_W', P5V), 'RV3': ('GAIN', 'slider', GND, 'GAIN_W', P5V),
         'RV4': ('FREQ CV depth', 'small100k', GND, 'DEPTHF_W', 'FREQ_CV'), 'RV5': ('RES CV depth', 'small100k', GND, 'DEPTHR_W', 'RES_CV'),
         'RV6': ('GAIN CV depth', 'small100k', GND, 'DEPTHG_W', 'GAIN_CV')}
-# Lamp in the lever of a slider: (anode, cathode). The data sheet names the pins L and E but not their polarity: L as anode is an open check.
-LAMPS = {'RV1': ('FREQ_L', 'FREQ_E'), 'RV2': ('RES_L', 'RES_E'), 'RV3': ('GAIN_L', 'GAIN_E')}
+# Lamp in the lever of a slider: (anode, cathode). Bourns PTL data sheet, page 4, Circuit: B is plus, E is minus, L is a dummy terminal.
+LAMPS = {'RV1': ('FREQ_B', 'FREQ_E'), 'RV2': ('RES_B', 'RES_E'), 'RV3': ('GAIN_B', 'GAIN_E')}
 TRIMMER = 'RV7'                    # SCALE, on the rear
 
 # OPA4197 TSSOP-14 sections: (output, inverting, non-inverting); section 5 is the supply pair 4 and 11.
@@ -97,7 +97,7 @@ AMPS = {'HP': ('U3', 1), 'BP': ('U3', 2), 'LP': ('U3', 3), 'D': ('U3', 4),
         'INN': ('U4', 1), 'DRIVE': ('U4', 2), 'SERVOG': ('U4', 3), 'CVDG': ('U4', 4),
         'CVDF': ('U5', 1), 'CVDR': ('U5', 2), 'SERVOR': ('U5', 3), N5V: ('U5', 4),
         'FSUM': ('U6', 1), 'VCF_DRV': ('U6', 2),
-        'FREQ_L': ('U8', 1), 'RES_L': ('U8', 2), 'GAIN_L': ('U8', 3), 'VCF_B': ('U8', 4)}
+        'FREQ_B': ('U8', 1), 'RES_B': ('U8', 2), 'GAIN_B': ('U8', 3), 'VCF_B': ('U8', 4)}
 
 
 class _Builder:
@@ -144,7 +144,7 @@ class _Builder:
                 self.add('jack', {'T': net, 'S': GND, 'TN': GND if ref in INPUTS else None}, name, ref)
             else:
                 name, kind, low, wiper, high = POTS[ref]
-                rest = {'L': LAMPS[ref][0], 'E': LAMPS[ref][1], 'B': None} if ref in LAMPS else {'4': GND, '5': GND}
+                rest = {'B': LAMPS[ref][0], 'E': LAMPS[ref][1], 'L': None} if ref in LAMPS else {'4': GND, '5': GND}
                 self.add(kind, {'1': low, '2': wiper, '3': high, **rest}, name, ref)
 
     def lamp(self, slider, source, foot=GND):

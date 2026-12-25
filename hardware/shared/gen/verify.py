@@ -45,7 +45,7 @@ PINS = {
     'schottky': {'1': 'k', '2': 'a'},                                                                                      # D_SMA footprint: pad 1 is the cathode band
     'trim': {'1': 'ccw', '2': 'wiper', '3': 'cw'},                                                                         # TC33X drawing
     'pot': {'1': 'ccw', '2': 'wiper', '3': 'cw', '4': 'tab', '5': 'tab'},                                                  # RV09AF drawing
-    'slider': {'1': 'low', '2': 'wiper', '3': 'high', 'L': 'lamp-a', 'E': 'lamp-k', 'B': 'free'},                          # PTL drawing; the polarity of L and E is a hold
+    'slider': {'1': 'low', '2': 'wiper', '3': 'high', 'L': 'free', 'E': 'lamp-k', 'B': 'lamp-a'},                          # PTL, page 4, Circuit: B (+), E (-), L dummy
     'jack': {'T': 'tip', 'TN': 'switch', 'S': 'sleeve'},
 }
 PINS['small100k'] = PINS.pop('pot')
@@ -383,7 +383,7 @@ def check_nets(board: str, nets: dict[str, set], kinds: dict[str, str] | None = 
     for ref, (name, *_) in spec.POTS.items():
         if kinds.get(ref) == 'slider':
             pot[name] = {n: t.pin(ref, n) for n in ('low', 'wiper', 'high', 'lamp-a', 'lamp-k')}
-            t.need(t.loose((ref, 'B')), f'{name} slider: pin B is connected')
+            t.need(t.loose((ref, 'L')), f'{name} slider: the dummy pin L is connected')
             t.need((pot[name]['low'], pot[name]['high']) == (gnd, spec.P5V), f'{name} slider: up is not +5 V')
         else:
             pot[name] = {n: t.pin(ref, n) for n in ('ccw', 'wiper', 'cw')}
@@ -549,8 +549,8 @@ MUTATIONS = {
     'an input switch contact left open': (r'IN jack: switch contact', move(('J1.TN', 'NOWHERE'))),
     'a CV switch contact on its tip': (r'GAIN CV jack: switch contact', move(('J4.TN', 'J4.T'))),
     'a connected output switch contact': (r'BP jack: switch contact', move(('J6.TN', 'GND'))),
-    'a lamp the wrong way round': (r'RES lamp', swap('RV2.L', 'RV2.E')),
-    'exchanged lamps': (r'lamp', lambda n: (swap('RV2.L', 'RV3.L')(n), swap('RV2.E', 'RV3.E')(n))),
+    'a lamp the wrong way round': (r'RES lamp', swap('RV2.B', 'RV2.E')),
+    'exchanged lamps': (r'lamp', lambda n: (swap('RV2.B', 'RV3.B')(n), swap('RV2.E', 'RV3.E')(n))),
     'a diode in the direction of the lamp': (r'GAIN lamp', swap('D503.1', 'D503.3')),
     'a lamp without its current resistor': (r'GAIN lamp', move(('R509.1', 'GND'))),
     'swapped inputs of a lamp driver': (r'RES lamp', swap('U8.5', 'U8.6')),
@@ -558,7 +558,8 @@ MUTATIONS = {
     'the FREQ lamp current to ground': (r'FREQ lamp', move(('R503.2', 'GND'))),
     'the FREQ lamp straight on the control voltage': (r'FREQ control voltage', move(('R503.2', 'VCF'))),
     'a FREQ lamp follower without feedback': (r'FREQ lamp', move(('U8.13', 'GND'))),
-    'pin B of a slider on ground': (r'pin B', move(('RV3.B', 'GND'))),
+    'the dummy pin L of a slider on ground': (r'dummy pin L', move(('RV3.L', 'GND'))),
+    'a lamp on the dummy pin L': (r'dummy pin L', swap('RV3.B', 'RV3.L')),
     'a sleeve off ground': (r'RES CV jack: sleeve', move(('J3.S', 'J3.T'))),
 }
 

@@ -10,7 +10,7 @@
         "fact-ptl30-10r0-103b2-lamp-pins",
         "fact-ptl30-10r0-103b2-lamp"
       ],
-      "conditions": "About 0.9 mA at full FREQ and 1.1 mA at full RES and GAIN, if L is the anode. If E is the anode, the lamps stay dark. Measure one real part before the board is ordered, then judge the brightness.",
+      "conditions": "About 0.9 mA at full FREQ and 1.1 mA at full RES and GAIN, with plus at B and minus at E. Light the lamp of one real part before the board is ordered, then judge the brightness.",
       "verdict": "NEEDS BENCH"
     },
     {

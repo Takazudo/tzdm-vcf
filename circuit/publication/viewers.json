@@ -5,12 +5,12 @@
   "variants": [
     {
       "id": "tzdm-vcf-3u",
-      "sha256": "693ed62869297eedd381bb0b07478327e3ac5de7c00edaed3b8850728387ab17",
+      "sha256": "b8bb55f916e28e1c27b0cef7379dba82d314fc4c42380edb80b6caec586a76e2",
       "bytes": 4205804,
       "sources": {
-        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u.kicad_pcb": "3721db4160ec6c3df1fdf46b7fce1621708ab1d4636127af3ddcae7f6fffced1",
+        "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u.kicad_pcb": "0828be59ffbbb9bf91bfd238862607ebd27d12f30b9baf55dcb5574dc211236d",
         "hardware/tzdm-vcf-3u/cad/tzdm-vcf-3u-panel.kicad_pcb": "d5e4bdeb2b8f12097fbcfe6caba575f0e47264fff5176591907af62b73905dde",
-        "hardware/shared/gen/model_geometry.py": "f5181276608089d673f462e31d82b5513db202f2b5473800a57a7de4855139d6"
+        "hardware/shared/gen/model_geometry.py": "616952d1a6db8d10f855644d23fb20ae58fd846cfb16c41b43c0232c65541dfa"
       }
     }
   ]

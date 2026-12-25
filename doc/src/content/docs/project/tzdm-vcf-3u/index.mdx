@@ -54,10 +54,10 @@ U1 holds the four cells of the filter and stands below the CV jacks. Its op amp 
 | `/power/NEG_RAW` | P1.1, P1.2, D2.1 | −12 V from the cable |
 | `/power/POS_RAW` | P1.9, P1.10, D1.2 | +12 V from the cable |
 | `GND` | All sleeves, TN of every input jack, P1.3 to P1.8, pin 1 of every slider and pot, potentiometer tabs | Ground copper on both sides |
-| `FREQ_L`, `FREQ_E` | RV1.L, RV1.E, U8, D501, R503 | Lamp in FREQ |
-| `RES_L`, `RES_E` | RV2.L, RV2.E, U8, D502, R506 | Lamp in RES |
-| `GAIN_L`, `GAIN_E` | RV3.L, RV3.E, U8, D503, R509 | Lamp in GAIN |
-| none | TN of J5, J6, J7 and J8, pin B of RV1, RV2 and RV3 | |
+| `FREQ_B`, `FREQ_E` | RV1.B, RV1.E, U8, D501, R503 | Lamp in FREQ |
+| `RES_B`, `RES_E` | RV2.B, RV2.E, U8, D502, R506 | Lamp in RES |
+| `GAIN_B`, `GAIN_E` | RV3.B, RV3.E, U8, D503, R509 | Lamp in GAIN |
+| none | TN of J5, J6, J7 and J8, pin L of RV1, RV2 and RV3 | |
 
 `VCC`, `VEE`, `+5V`, `-5V` and `GND` have marked test points too. The [architecture](/docs/architecture/) page explains the other nets.
 
@@ -105,7 +105,7 @@ There is **11.1 mm between the slider levers**, and 8.0 mm between a lever at it
 | Slider lever in its slot | 0.475 mm on each side, 0.175 mm left after tolerances |
 | Shaft of a small pot to a Ø8 mm plug | 8.7 mm, and 7.3 mm to the same module next door |
 | Ø10 mm plugs, reported only | 3.1 mm between plugs, 7.7 mm to a shaft |
-| 10 N on a depth pot | The board bends back 0.3 mm. The shaft stays inside its hole |
+| 10 N on a depth pot | The board bends back 0.1 mm. The shaft stays inside its hole |
 
 The checks also reject 77 deliberate faults, such as swapped ends of a potentiometer, a cut integrator input, or the compensation resistor far from its chip.
 
@@ -142,7 +142,7 @@ Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/r
 | Hold | Settled by |
 | --- | --- |
 | Jack pad drills | Measure jacks on the [tzdm-ao fit coupon](https://github.com/Takazudo/tzdm-ao/tree/ba6106f16a77505a587bb8daa672a2745f8407d5/hardware/coupons/wqp518ma-fit) |
-| **Which lamp pin of the slider is the anode.** The data sheet does not say. The board takes L; a wrong reading keeps all three lamps dark | Measure the lamp of one slider before a board is ordered |
+| No lamp of a real slider was lit yet. The board follows the data sheet: B plus, E minus, L a dummy that stays free | Light the lamp of one slider with plus at B and minus at E before a board is ordered |
 | JLCPCB mounting the sliders by wave soldering | Ask JLCPCB, or solder them by hand |
 | How far the clicks of the CV depth pots are from the electrical zero | Measure a few loose pots |
 | Lugs of the small pots in their slots, and the direction of the white line | Try one real pot |

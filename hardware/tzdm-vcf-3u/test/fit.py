@@ -207,12 +207,12 @@ def reach(d: dict, nets) -> float:
 def push(d: dict, ref: str) -> tuple[float, float]:
     """(mm the board bends back, mm the shaft moves sideways at the panel front) with PUSH on a knob.
 
-    A cantilever from the jack of the same row, which its nut holds; the jacks below help as well but do not count. The load spreads at 45 degrees from the body.
+    A cantilever from the jack of the same column, which its nut holds; the jacks below help as well but do not count. The load spreads at 45 degrees from the body.
     """
     p, jacks = d['parts'][ref], [q for q in d['parts'].values() if q['footprint'] == spec.JACK_FP]
-    arm = p['x'] - min(jacks, key=lambda j: abs(j['y'] - p['y']))['x']
+    arm = abs(min(jacks, key=lambda j: (round(abs(j['x'] - p['x'])), abs(j['y'] - p['y'])))['y'] - p['y'])
     half = SMALL['body_w'] / 2 + arm / 2
-    width = min(half, p['y'] - d['card'][2]) + min(half, d['card'][4] - p['y'])
+    width = min(half, p['x'] - d['card'][1]) + min(half, d['card'][3] - p['x'])
     stiff = FR4_E * width * d['card_t'] ** 3 / 12
     return PUSH * arm ** 3 / (3 * stiff), PUSH * arm ** 2 / (2 * stiff) * (G.FRONT_Z + d['panel_t'])
 
@@ -339,9 +339,9 @@ def measure(d: dict) -> list[tuple[str, float, float, str]]:
     row('clockwise end of every potentiometer at the right, terminals down',
         min(middle(pad(p, '3'))[0] - middle(pad(p, '1'))[0] if middle(pad(p, '2'))[1] > p['y'] and (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] else -1.0 for r, p in pots.items()),
         0.0, 'seen from the front, clockwise moves the wiper to terminal 3: +5 V or the CV jack; terminal 1 is on GND')
-    row('sliders with their high end at the top and the lamp anode at pin L',
-        min(middle(pad(p, '1'))[1] - middle(pad(p, '3'))[1] if (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] and last(p, 'L').endswith('_L') and last(p, 'E').endswith('_E') and 'unconnected' in p['nets']['B']
-            else -1.0 for r, p in sliders.items()), 0.0, 'terminal 1 is on GND, so up is more; B stays free')
+    row('sliders with their high end at the top and the lamp anode at pin B',
+        min(middle(pad(p, '1'))[1] - middle(pad(p, '3'))[1] if (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] and last(p, 'B').endswith('_B') and last(p, 'E').endswith('_E') and 'unconnected' in p['nets']['L']
+            else -1.0 for r, p in sliders.items()), 0.0, 'terminal 1 is on GND, so up is more; the dummy pin L stays free')
     trim = parts[spec.TRIMMER]
     row('SCALE trimmer: clockwise shortens it, more octaves per volt', 0.0 if (last(trim, '1'), last(trim, '2'), last(trim, '3')) == ('SCALE_A', 'SCALE_A', 'SF') else -1.0, 0.0,
         'wiper towards terminal 3, Bourns drawing')

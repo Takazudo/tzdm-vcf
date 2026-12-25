@@ -43,7 +43,7 @@ An op amp drives each lamp and holds the voltage at its 2.2 kΩ resistor equal t
 | RES | The mean of the slider and RES CV × depth, through 100 kΩ each | 0.01, 0.71, 1.13 mA |
 | GAIN | The mean of the slider and GAIN CV × depth, through 100 kΩ each | 0.00, 0.53, 1.13 mA |
 
-A BAV99 across each lamp takes the current when the sum is negative, so the lamp never sees more than about 0.7 V in reverse. The data sheet of the slider does not say which pin is the anode; that is a [hold](/docs/project/next-actions/).
+A BAV99 across each lamp takes the current when the sum is negative, so the lamp never sees more than about 0.7 V in reverse. Plus of the lamp is pin B and minus is pin E; pin L is a dummy terminal (Bourns PTL data sheet, page 4, figure Circuit). No real slider was lit yet; that is a [hold](/docs/project/next-actions/).
 
 ## A soft limiter sets the level of the oscillation
 
@@ -93,10 +93,10 @@ The 15 pF and the 1.5 kΩ correct the delay of the 2164 cells. They keep the res
 | `SR`, `SG` | Servo inputs of RES and GAIN | Summing nodes of the control, held at 0 V |
 | `VCR`, `VCG` | U1.14 with U1.11, U2.3 with U2.6 | Control voltage of RES and GAIN. 0 V is the maximum |
 | `MOUT`, `DRIVE`, `OUT` | U2.5 with U4.6, U4.7, J8 | GAIN output |
-| `FREQ_L`, `RES_L`, `GAIN_L` | U8.1, U8.7, U8.8, pin L of RV1 to RV3 | Lamp anodes, if L is the anode. The nets on `_E` lead back to U8 |
+| `FREQ_B`, `RES_B`, `GAIN_B` | U8.1, U8.7, U8.8, pin B of RV1 to RV3 | Lamp anodes. The nets on `_E` lead back to U8 |
 | `VCC`, `VEE` | Supply pins | Rails behind the diodes and fuses |
 | `+5V`, `-5V` | U7.6, U5.14 | References |
-| none | MODE of U1 and U2, U7 pins 1, 3, 7, 8, switch contacts of J5 to J8, pin B of RV1 to RV3 | Explicit no-connects. MODE open is class AB |
+| none | MODE of U1 and U2, U7 pins 1, 3, 7, 8, switch contacts of J5 to J8, pin L of RV1 to RV3 | Explicit no-connects. MODE open is class AB |
 
 `hardware/shared/gen/spec.py` is the complete list.
 
