@@ -339,9 +339,9 @@ def measure(d: dict) -> list[tuple[str, float, float, str]]:
     row('clockwise end of every potentiometer at the right, terminals down',
         min(middle(pad(p, '3'))[0] - middle(pad(p, '1'))[0] if middle(pad(p, '2'))[1] > p['y'] and (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] else -1.0 for r, p in pots.items()),
         0.0, 'seen from the front, clockwise moves the wiper to terminal 3: +5 V or the CV jack; terminal 1 is on GND')
-    row('sliders with their high end at the top and the lamp anode at pin L',
-        min(middle(pad(p, '1'))[1] - middle(pad(p, '3'))[1] if (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] and last(p, 'L').endswith('_L') and last(p, 'E').endswith('_E') and 'unconnected' in p['nets']['B']
-            else -1.0 for r, p in sliders.items()), 0.0, 'terminal 1 is on GND, so up is more; B stays free')
+    row('sliders with their high end at the top and the lamp anode at pin B',
+        min(middle(pad(p, '1'))[1] - middle(pad(p, '3'))[1] if (last(p, '1'), last(p, '2'), last(p, '3')) == spec.POTS[r][2:] and last(p, 'B').endswith('_B') and last(p, 'E').endswith('_E') and 'unconnected' in p['nets']['L']
+            else -1.0 for r, p in sliders.items()), 0.0, 'terminal 1 is on GND, so up is more; the dummy pin L stays free')
     trim = parts[spec.TRIMMER]
     row('SCALE trimmer: clockwise shortens it, more octaves per volt', 0.0 if (last(trim, '1'), last(trim, '2'), last(trim, '3')) == ('SCALE_A', 'SCALE_A', 'SF') else -1.0, 0.0,
         'wiper towards terminal 3, Bourns drawing')

@@ -30,24 +30,24 @@
         },
         {
           "symbol_pin": "L",
-          "name": "LAMP L",
+          "name": "L",
           "footprint_pad": "L",
-          "function": "lamp, read as the anode",
-          "net": "RV1: FREQ_L, RV2: RES_L, RV3: GAIN_L"
+          "function": "dummy terminal, left free",
+          "net": "not connected"
         },
         {
           "symbol_pin": "E",
-          "name": "LAMP E",
+          "name": "LAMP MINUS",
           "footprint_pad": "E",
-          "function": "lamp, read as the cathode",
+          "function": "lamp, minus (cathode)",
           "net": "RV1: FREQ_E, RV2: RES_E, RV3: GAIN_E"
         },
         {
           "symbol_pin": "B",
-          "name": "B",
+          "name": "LAMP PLUS",
           "footprint_pad": "B",
-          "function": "not explained in the data sheet, left free",
-          "net": "not connected"
+          "function": "lamp, plus (anode)",
+          "net": "RV1: FREQ_B, RV2: RES_B, RV3: GAIN_B"
         }
       ],
       "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with a kicad-cli netlist export"

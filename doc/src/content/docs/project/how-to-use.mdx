@@ -74,7 +74,7 @@ The assembly order is on the [board page](/docs/project/tzdm-vcf-3u/#jlcpcb-asse
 | 2. Rails | Switch on ±12 V. Measure `VCC` and `VEE` | At least 11.3 V each way |
 | 3. Current | Read both rails with nothing patched | About 32 to 37 mA, at most 50 mA from +12 V and 45 mA from −12 V |
 | 4. References | Measure `+5V` and `-5V` | 4.99 to 5.01 V, and the same value negative within 1 % |
-| 5. Cutoff voltage | Measure `VCF` with FREQ down, in the middle, up | About 2.0 V, 1.1 V, and below 0.15 V. Never below 0 V. The lamp in FREQ grows brighter on the way up. If it stays dark, look at the [hold on the lamp pins](/docs/project/next-actions/) |
+| 5. Cutoff voltage | Measure `VCF` with FREQ down, in the middle, up | About 2.0 V, 1.1 V, and below 0.15 V. Never below 0 V. The lamp in FREQ grows brighter on the way up. If it stays dark, look at the [hold on the slider lamps](/docs/project/next-actions/) |
 | 6. Amplifier voltages | Measure `VCR` and `VCG` with RES and GAIN down, then up | Up: 0 V within 10 mV. Down: `VCG` about 3 to 4 V (V2164) or 5 to 6 V (SSI2164), `VCR` about 0.8 V or more |
 | 7. OUT | ±5 V sine into IN, GAIN up | The same sine at OUT, same polarity, within 3 % |
 | 8. LP, BP, HP | 1 kHz sine, move FREQ through its range | LP gets quieter on the way down, HP on the way up, BP is loudest in between |

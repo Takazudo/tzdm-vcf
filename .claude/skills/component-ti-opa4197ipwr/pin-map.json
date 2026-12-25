@@ -12,7 +12,7 @@
           "name": "OUT A",
           "footprint_pad": "1",
           "function": "OUT A (TI PW pin 1)",
-          "net": "U3: HP, U4: INN, U5: CVDF, U8: FREQ_L"
+          "net": "U3: HP, U4: INN, U5: CVDF, U8: FREQ_B"
         },
         {
           "symbol_pin": "2",
@@ -54,14 +54,14 @@
           "name": "OUT B",
           "footprint_pad": "7",
           "function": "OUT B (TI PW pin 7)",
-          "net": "U3: BP, U4: DRIVE, U5: CVDR, U8: RES_L"
+          "net": "U3: BP, U4: DRIVE, U5: CVDR, U8: RES_B"
         },
         {
           "symbol_pin": "8",
           "name": "OUT C",
           "footprint_pad": "8",
           "function": "OUT C (TI PW pin 8)",
-          "net": "U3: LP, U4: SERVOG, U5: SERVOR, U8: GAIN_L"
+          "net": "U3: LP, U4: SERVOG, U5: SERVOR, U8: GAIN_B"
         },
         {
           "symbol_pin": "9",

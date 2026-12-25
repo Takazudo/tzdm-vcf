@@ -97,7 +97,7 @@ MODELS = {
     'small': ('geom-rv09af-40-25k', 'rec-rv09af-40-25k-b100k-0c85', 'Alpha', 'RV09AF-40-25K-B100K-0C85', ['src-rv09af-40-25k-b100k-0c85-ds'],
               ['fit of one real part in the drilled holes', 'shaft wobble in the panel hole']),
     'slider': ('geom-ptl30-10r0-103b2', 'rec-ptl30-10r0-103b2', 'Bourns', 'PTL30-10R0-103B2', ['src-ptl30-10r0-103b2-ds'],
-               ['which of the pins L and E is the anode, and what B is', 'terminal fit in the drilled holes', 'lever in the panel slot', 'brightness at about 1 mA']),
+               ['lamp lit with plus at B and minus at E', 'terminal fit in the drilled holes', 'lever in the panel slot', 'brightness at about 1 mA']),
     'power': ('geom-idc2-54-01-05pzs', 'rec-idc2-54-01-05pzs', 'XUNPU', 'IDC2.54-01-05PZS', ['src-idc2-54-01-05pzs-drawing', 'src-61201023021-ds'],
               ['side of the key slot against pin 1', 'height of a mated cable']),
 }

@@ -26,7 +26,7 @@ from core import block  # noqa: E402
 
 LIBDIR = HERE.parent / 'lib'
 FOLDER = 'hardware/shared/lib'
-SOURCES = {'tzdm-mix4': '206954c946e6b12f65245ddc3a856bcd42a0e29d', 'tzdm-ar': '159e7277c2c278470143f7b6ede975831af47c1e', 'tzdm-osc': '87f8784da3b4b57fe1f4a2c9a7a963c74fe0aa1e',
+SOURCES = {'tzdm-mix4': '206954c946e6b12f65245ddc3a856bcd42a0e29d', 'tzdm-ar': '4aa363bd57974b4f38a6c7af1dca574870dfb565', 'tzdm-osc': '87f8784da3b4b57fe1f4a2c9a7a963c74fe0aa1e',
            'tzdm-scopes': '726d8d6a9d676d1aa53a7fc83476d1d98c22b80e'}
 SYM, RECEIPT = f'{spec.LIB}.kicad_sym', 'library-receipts.json'
 SYMBOLS = {**dict.fromkeys(('WQP518MA', 'OPA4197IPWR', 'OPA2197IDR', 'SSI2164', 'D_Schottky', '1N4148W', 'BAV99', 'Conn_02x05_Odd_Even', 'Polyfuse', 'R', 'C',

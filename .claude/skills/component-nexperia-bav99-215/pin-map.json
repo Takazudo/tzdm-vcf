@@ -26,7 +26,7 @@
           "name": "K1/A2",
           "footprint_pad": "3",
           "function": "common of both diodes",
-          "net": "D202: SR, D203: SD, D402: SG, D501: FREQ_L, D502: RES_L, D503: GAIN_L"
+          "net": "D202: SR, D203: SD, D402: SG, D501: FREQ_B, D502: RES_B, D503: GAIN_B"
         }
       ],
       "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
