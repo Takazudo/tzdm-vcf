@@ -207,12 +207,12 @@ def reach(d: dict, nets) -> float:
 def push(d: dict, ref: str) -> tuple[float, float]:
     """(mm the board bends back, mm the shaft moves sideways at the panel front) with PUSH on a knob.
 
-    A cantilever from the jack of the same row, which its nut holds; the jacks below help as well but do not count. The load spreads at 45 degrees from the body.
+    A cantilever from the jack of the same column, which its nut holds; the jacks below help as well but do not count. The load spreads at 45 degrees from the body.
     """
     p, jacks = d['parts'][ref], [q for q in d['parts'].values() if q['footprint'] == spec.JACK_FP]
-    arm = p['x'] - min(jacks, key=lambda j: abs(j['y'] - p['y']))['x']
+    arm = abs(min(jacks, key=lambda j: (round(abs(j['x'] - p['x'])), abs(j['y'] - p['y'])))['y'] - p['y'])
     half = SMALL['body_w'] / 2 + arm / 2
-    width = min(half, p['y'] - d['card'][2]) + min(half, d['card'][4] - p['y'])
+    width = min(half, p['x'] - d['card'][1]) + min(half, d['card'][3] - p['x'])
     stiff = FR4_E * width * d['card_t'] ** 3 / 12
     return PUSH * arm ** 3 / (3 * stiff), PUSH * arm ** 2 / (2 * stiff) * (G.FRONT_Z + d['panel_t'])
 
